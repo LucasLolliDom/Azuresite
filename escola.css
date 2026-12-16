@@ -1,8 +1,8 @@
 /* construHUB Escola. A base (abertura verde, frase com fotos, abas, parte cinza, cadastro) vem de comunidade.css;
-   daqui saem a aula no celular, as tarefas de cada trilha, a escada dos níveis, o painel do gerente e as ofertas. */
-.lesson,.coach,.offer{--tone:light;background:#fff;color:var(--ink-2);padding-inline:var(--wrap)}
-:is(.lesson,.coach,.offer,.tracks,.mentor) :focus-visible{outline-color:#171719}
-.mono{font:400 12px/1 "IBM Plex Mono",monospace}
+   daqui saem o aplicativo (computador e celular), as tarefas de cada trilha, a escada dos níveis, o especialista,
+   o painel do gerente e o convite do final. */
+.lesson,.coach{--tone:light;background:#fff;color:var(--ink-2);padding-inline:var(--wrap)}
+:is(.lesson,.coach,.tracks,.mentor) :focus-visible{outline-color:#171719}
 
 /* O aplicativo: o título, a tela do computador com o celular na frente, e os quatro passos embaixo */
 .lesson{padding-top:20px;padding-bottom:150px}
@@ -147,19 +147,20 @@
 .board-pair .is-dark em{color:#7fe39b}
 .board-note{margin-top:14px;text-align:right}
 
-/* A assinatura e as outras duas portas */
-.offer{padding-top:0;padding-bottom:140px}
-.offer-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:44px 0 0;padding:0;list-style:none}
-.offer-grid li{display:flex;flex-direction:column;min-height:280px;padding:30px;border-radius:var(--r);background:#f4f4f6;font-size:15px;line-height:22px;letter-spacing:-.015em;color:var(--soft);text-wrap:pretty}
-.offer-grid small{font:400 12px/1 "IBM Plex Mono",monospace;color:var(--soft)}
-.offer-grid b{display:block;margin:64px 0 12px;font:300 27px/1.15 var(--display);letter-spacing:-.03em;color:var(--ink-2);text-wrap:balance}
-.offer-grid .plan{background:#171719;color:rgba(255,255,255,.7)}
-.offer-grid .plan small{color:#7fe39b}
-.offer-grid .plan b{color:#fff}
-.plan-list{display:grid;gap:10px;margin:24px 0 28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14)}
-.plan-list span{position:relative;padding-left:28px;color:#fff}
-.plan-list span::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:#7fe39b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230b1a13' stroke-width='1.8'%3E%3Cpath d='m4.5 8.2 2.3 2.3 4.7-5'/%3E%3C/svg%3E") center/12px no-repeat}
-.plan .pill{align-self:start;margin-top:auto}
+/* O final: o convite para fechar, com a foto da equipe ao lado */
+.close{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:80px;align-items:center;padding:140px var(--wrap);background:#080808;color:#fff}
+.close-text h2{max-width:11em;margin-top:30px;font-size:52px;color:#fff}
+.close-text>p:not(.hub-logo){max-width:30em;margin-top:22px;font-size:17px;line-height:26px;letter-spacing:-.02em;color:rgba(255,255,255,.72);text-wrap:pretty}
+.close-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
+.close .go{margin:0;text-decoration:none}
+.go.is-light{background:#fff;color:#080808}
+.go.is-light span{background:#080808}
+.go.is-light svg{stroke:#fff}
+.close-contact{display:inline-flex;align-items:center;height:46px;padding:0 22px;border:1px solid rgba(255,255,255,.4);border-radius:99px;color:#fff;font:400 15px/1 var(--display);text-decoration:none;transition:background-color .2s,border-color .2s}
+.close-photo{aspect-ratio:3/4;border-radius:var(--r);overflow:hidden}
+.close-photo img{width:100%;height:100%;object-fit:cover}
+.close :focus-visible{outline-color:#fff}
+@media (hover:hover){.close-contact:hover{background:rgba(255,255,255,.1);border-color:#fff}}
 
 @media (max-width:1180px){
   .devices{padding-right:210px}
@@ -187,13 +188,12 @@
   .mentor .banner{grid-template-columns:minmax(0,1fr);padding:24px}
   .mentor .banner{align-content:space-between;gap:120px}
   .mentor .banner::after{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.3) 40%,rgba(0,0,0,.55))}
-  .offer-grid{grid-template-columns:minmax(0,1fr)}
   .ladder{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px;margin-top:50px}
   .ladder::before{display:none}
   .coach{padding-top:90px;padding-bottom:90px}
-  .offer{padding-bottom:90px}
-  .offer-grid li{min-height:0}
-  .offer-grid b{margin-top:40px}
+  .close{grid-template-columns:minmax(0,1fr);gap:50px;padding-block:90px}
+  .close-text h2{font-size:38px}
+  .close-photo{aspect-ratio:4/3}
   .tracks .stage-text{max-width:none}
 }
 @media (max-width:600px){
