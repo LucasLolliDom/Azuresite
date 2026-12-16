@@ -5,7 +5,8 @@
   const core = section.querySelector('.ericka-core');
   const narrow = matchMedia('(max-width: 880px)');
   // Outra página pode trazer as próprias palavras, na ordem das duplas: data-words="Compras|Estoque|...".
-  const words = field.dataset.words?.split('|');
+  // Sem #ericka-field a abertura fica só com o fundo, sem a malha e as etiquetas.
+  const words = field?.dataset.words?.split('|');
 
   // Posições medidas na referência, a partir do centro da tela: meias colunas para os lados e linhas para cima ou para baixo.
   // Cada linha da malha diz em quais colunas há quadrado; o meio fica livre para o texto.
@@ -130,10 +131,12 @@
     if (isVisible) stage.classList.add('is-live');
   }
 
-  build();
-  narrow.addEventListener('change', build);
-  new ResizeObserver(clearText).observe(core);
-  new ResizeObserver(clearText).observe(field);
+  if (field) {
+    build();
+    narrow.addEventListener('change', build);
+    new ResizeObserver(clearText).observe(core);
+    new ResizeObserver(clearText).observe(field);
+  }
   new IntersectionObserver(([entry]) => {
     isVisible = entry.isIntersecting;
     sync();
