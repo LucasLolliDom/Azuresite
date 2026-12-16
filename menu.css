@@ -50,3 +50,9 @@
   .mega-cards{display:grid;gap:22px;margin-top:18px}
   .mega-card b{font-size:16px}
 }
+
+/* construHUB: as quatro frentes. Compras e Vendas ainda não abriram. */
+@media (min-width:881px){
+  .mega-hub{grid-template-columns:minmax(0,1fr) clamp(290px,32vw,460px)}
+}
+.mega .is-soon{opacity:.55}

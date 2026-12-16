@@ -1,0 +1,170 @@
+/* construHUB Comunidade. A abertura verde vem de ericka.css + construhub.css; daqui para baixo é branco e ar,
+   títulos finos, fotos grandes com o texto por cima e uma parte escura no cinza da Ericka. */
+.com{--wrap:max(var(--gutter),calc((100vw - 1320px)/2));--r:6px;--muted:#a1a1a6;--soft:#6e6e73;--ink-2:#171719}
+.hub-logo{display:flex;align-items:baseline;gap:14px}
+.hub-logo span{font:300 30px/1 var(--display);letter-spacing:-.04em;color:#7fe39b}
+.com-sub{max-width:34em;margin:22px auto 0;font-size:17px;line-height:26px;letter-spacing:-.02em;color:rgba(255,255,255,.78);text-wrap:balance}
+.com .ericka-cta{margin-top:30px}
+
+.say,.daily,.events,.monthly{--tone:light;background:#fff;color:var(--ink-2);padding-inline:var(--wrap)}
+.com h2{font:300 40px/1.15 var(--display);letter-spacing:-.035em;text-wrap:balance}
+.com h3{font-weight:300}
+.com img{display:block}
+
+/* Etiqueta em fonte de máquina com o quadradinho, por cima das fotos */
+.label{display:inline-flex;align-items:center;gap:8px;height:26px;padding:0 9px 0 4px;background:#fff;color:#171719;font:400 13px/1 "IBM Plex Mono",monospace;letter-spacing:-.01em}
+.label i{width:18px;height:18px;background:#080808;position:relative}
+.label i::after{content:"";position:absolute;inset:6px;background:#fff}
+.label.is-dark{background:rgba(255,255,255,.92)}
+
+/* Foto que preenche o cartão, com um véu embaixo para o texto */
+.shot,.stage,.tile,.banner,.card.is-photo{position:relative;overflow:hidden;border-radius:var(--r);isolation:isolate;background:#1b1b1d;color:#fff}
+:is(.shot,.stage,.tile,.banner,.card.is-photo)>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+:is(.shot,.stage,.tile,.banner,.card.is-photo)::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,0) 45%,rgba(0,0,0,.55))}
+
+/* A frase */
+.say{padding-top:140px;padding-bottom:120px}
+.say h2{max-width:24em;margin-inline:auto;text-align:center;color:var(--muted)}
+.say h2 b{font-weight:300;color:var(--ink-2)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:90px 0 0;padding:0;list-style:none}
+.shot{display:block;aspect-ratio:3/4;text-decoration:none}
+.shot-text{position:absolute;left:22px;right:22px;bottom:22px;font:300 22px/1.2 var(--display);letter-spacing:-.025em;text-wrap:balance}
+
+/* Resumo do dia */
+.daily{padding-top:40px;padding-bottom:140px;text-align:center}
+.tabs{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:2px;margin-top:40px;padding:3px;border-radius:99px;background:#f2f2f3}
+.tabs button{height:34px;padding:0 16px;border:0;border-radius:99px;background:none;color:var(--soft);font:400 14px/1 var(--text);letter-spacing:-.02em;cursor:pointer;transition:background-color .2s,color .2s}
+.tabs [aria-selected=true]{background:#fff;color:var(--ink-2);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.stage{display:block;max-width:1200px;aspect-ratio:12/5.6;margin:34px auto 0;text-align:left}
+.stage[hidden]{display:none}
+.stage .label{position:absolute;left:24px;top:24px}
+.stage-text{position:absolute;left:40px;bottom:40px;max-width:min(620px,60%)}
+.stage h3{font:300 44px/1.08 var(--display);letter-spacing:-.04em;text-wrap:balance}
+.pill{display:inline-flex;align-items:center;height:34px;margin-top:20px;padding:0 16px;border-radius:99px;background:#fff;color:#171719;font:400 14px/1 var(--text);letter-spacing:-.02em;text-decoration:none}
+.pill.is-soon{background:rgba(255,255,255,.2);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.note{position:absolute;right:24px;bottom:24px;width:300px;padding:14px 16px;border-radius:10px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);font-size:14px;line-height:20px;letter-spacing:-.015em;color:#fff;text-wrap:pretty}
+.note small{display:block;margin-bottom:6px;font:400 11px/1 "IBM Plex Mono",monospace;opacity:.8}
+.daily-foot{margin-top:26px;font-size:15px;letter-spacing:-.02em;color:var(--soft)}
+.daily-foot a{color:var(--ink-2);text-underline-offset:3px}
+
+/* O grupo, no cinza */
+.group{position:relative;isolation:isolate;overflow:hidden;padding:130px var(--wrap) 70px;background:#3d4045;color:#fff;text-align:center}
+.group-bg{position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(12,13,15,.15),rgba(12,13,15,.55) 75%,#0d0e10),url(ericka/grao.webp),url(comunidade/fundo.webp) center/cover}
+.group h2{margin-top:26px;color:#fafafa}
+.float{position:relative;height:330px;max-width:1100px;margin:30px auto 0}
+.msg{position:absolute;width:300px;padding:13px 15px;border-radius:10px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);font-size:14px;line-height:20px;letter-spacing:-.015em;text-align:left;color:#fff}
+.msg span{display:block;margin-bottom:4px;font:400 11px/1.2 "IBM Plex Mono",monospace;color:rgba(255,255,255,.7)}
+.msg.is-team{background:#fff;color:#171719;border-color:#fff}
+.msg.is-team span{color:#6e6e73}
+.m1{left:2%;top:20px}
+.m2{left:28%;top:150px}
+.m3{right:24%;top:40px}
+.m4{right:0;top:190px}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin:50px 0 0;padding:26px 0 0;border-top:1px solid rgba(255,255,255,.16);list-style:none;text-align:left}
+.rules li{font-size:14px;line-height:20px;letter-spacing:-.015em;color:rgba(255,255,255,.6);text-wrap:pretty}
+.rules b{display:block;margin-bottom:6px;font:300 19px/1.2 var(--display);letter-spacing:-.02em;color:#fff}
+
+/* Encontros */
+.events{padding-top:140px;padding-bottom:60px}
+.head{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.head p{max-width:24em;font-size:16px;line-height:24px;letter-spacing:-.02em;color:var(--soft)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:50px 0 0;padding:0;list-style:none}
+.tile{aspect-ratio:16/11}
+.tile .label{position:absolute;left:20px;top:20px}
+.tile h3{position:absolute;left:0;right:0;bottom:32px;font:300 28px/1.15 var(--display);letter-spacing:-.03em;text-align:center}
+
+/* Lojas do mês */
+.monthly{padding-top:8px;padding-bottom:140px}
+.banner{display:grid;grid-template-columns:minmax(0,1fr) 380px;align-items:end;gap:40px;min-height:540px;padding:40px}
+.banner::after{background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.1) 55%)}
+.banner>img{object-position:70% 40%}
+.shot>img.is-right{object-position:80% 50%}
+.banner-text h2{max-width:12em;margin-top:22px;color:#fff;font-size:44px}
+.rank{display:grid;gap:6px;margin:0;padding:10px;border-radius:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);list-style:none}
+.rank li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:12px;align-items:center;padding:11px 12px;border-radius:8px}
+.rank li:first-child{background:#fff;color:#171719}
+.rank span{grid-row:1/3;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.2);font:400 12px/1 "IBM Plex Mono",monospace}
+.rank li:first-child span{background:#171719;color:#fff}
+.rank b{font-size:15px;font-weight:400;letter-spacing:-.02em}
+.rank small{grid-column:2;font-size:12px;opacity:.7}
+.rank em{grid-row:1/3;grid-column:3;font:400 13px/1 "IBM Plex Mono",monospace;font-style:normal}
+.points{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin:44px 0 0;padding:0;list-style:none}
+.points li{font-size:14px;line-height:20px;letter-spacing:-.015em;color:var(--soft)}
+.points b{display:block;margin-bottom:8px;font:300 34px/1 var(--display);letter-spacing:-.04em;color:var(--ink-2)}
+
+/* Entrar */
+.join{position:relative;isolation:isolate;overflow:hidden;padding:140px var(--wrap) 120px;background:#080808;color:#fff}
+.join-bg{position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(8,8,8,.35),rgba(8,8,8,.7) 55%,#080808),url(ericka/grao.webp),url(comunidade/fundo.webp) center/cover}
+.join .head p{color:rgba(255,255,255,.7)}
+.join-pair{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;margin-top:50px}
+.card{position:relative;border-radius:var(--r)}
+.join-form{--tone:light;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;align-content:start;padding:36px;background:#fff;color:#171719}
+.join-form h3{grid-column:1/-1;margin-bottom:8px;font:300 28px/1.15 var(--display);letter-spacing:-.03em}
+.join-form label{display:grid;gap:6px}
+.join-form label span{font-size:13px;color:var(--soft)}
+.join-form input{height:40px;padding:0;border:0;border-bottom:1px solid #cfcfd3;border-radius:0;background:none;color:#171719;font:400 17px/1 var(--text);outline:none}
+.join-form input:focus{border-bottom-color:#171719}
+.go{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:14px;height:46px;margin-top:10px;padding:0 6px 0 20px;border:0;border-radius:99px;background:#080808;color:#fff;font:400 15px/1 var(--display);cursor:pointer}
+.go span,.arrow{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff}
+.go svg,.arrow svg{width:15px;fill:none;stroke:#080808;stroke-width:1.5}
+.join-status{grid-column:1/-1;font-size:14px;line-height:20px}
+.join-status:empty{display:none}
+.join-status a{color:inherit;text-underline-offset:3px}
+.join-form [hidden]{display:none}
+.card.is-photo{display:block;min-height:420px;text-decoration:none}
+.card-text{position:absolute;left:30px;bottom:30px;font:300 28px/1.15 var(--display);letter-spacing:-.03em}
+.card-text small{display:block;margin-bottom:8px;font:400 13px/1 "IBM Plex Mono",monospace;opacity:.8}
+.card.is-photo .arrow{position:absolute;right:26px;bottom:30px;background:rgba(255,255,255,.92)}
+
+@media (hover:hover){
+  :is(.shot,.card.is-photo):hover>img{transform:scale(1.04)}
+  .tabs button:hover{color:var(--ink-2)}
+}
+@media (max-width:1180px){
+  .com h2{font-size:34px}
+  .stage h3{font-size:36px}
+  .float{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .msg{position:static;width:auto}
+  .banner{grid-template-columns:minmax(0,1fr) 340px}
+  .banner-text h2{font-size:36px}
+}
+@media (max-width:880px){
+  .say{padding-top:90px;padding-bottom:80px}
+  .shots{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:50px}
+  .tabs{flex-wrap:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:none;justify-content:start}
+  .tabs button{flex:none}
+  .stage{aspect-ratio:auto;min-height:520px}
+  .stage-text{left:22px;right:22px;bottom:150px;max-width:none}
+  .note{left:22px;right:22px;width:auto}
+  .rules,.points{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .head{flex-direction:column;align-items:start;gap:14px}
+  .events{padding-top:90px}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .banner{grid-template-columns:minmax(0,1fr);padding:24px}
+  .join-pair{grid-template-columns:minmax(0,1fr)}
+  .card.is-photo{min-height:300px}
+  .daily,.monthly{padding-bottom:90px}
+  .group,.join{padding-top:90px}
+}
+@media (max-width:600px){
+  .com h2,.banner-text h2{font-size:29px}
+  .hub-logo span{font-size:24px}
+  .com-sub{font-size:15px;line-height:22px}
+  .shot{aspect-ratio:4/5}
+  .shot-text{left:14px;right:14px;bottom:14px;font-size:17px}
+  .stage h3{font-size:28px}
+  .float,.rules,.points,.join-form{grid-template-columns:minmax(0,1fr)}
+  .tile h3{font-size:23px}
+  .join-form{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){:is(.shot,.stage,.tile,.banner,.card.is-photo)>img{transition:none}}
+.stage::after{background:linear-gradient(20deg,rgba(0,0,0,.62),rgba(0,0,0,0) 55%)}
+.rank-note{position:absolute;right:40px;top:40px;font:400 12px/1 "IBM Plex Mono",monospace;color:rgba(255,255,255,.85)}
+.card-text{right:84px}
+@media (max-width:880px){
+  .stage{display:flex;flex-direction:column;justify-content:flex-end;gap:16px;padding:80px 22px 22px}
+  .stage-text,.note{position:static}
+  .rank-note{right:24px;top:28px}
+}
+.card.is-photo::after{background:linear-gradient(rgba(0,0,0,0) 35%,rgba(0,0,0,.65))}
+@media (max-width:880px){.stage::after{background:linear-gradient(rgba(0,0,0,0) 25%,rgba(0,0,0,.72) 70%)}}

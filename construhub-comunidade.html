@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>construHUB Comunidade, os lojistas juntos | Azure Sistemas</title>
+<meta name="description" content="A comunidade dos lojistas de material de construção: resumo do dia do setor, grupo de lojistas por região, encontros trimestrais e as lojas do mês no podcast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="ericka.css">
+<link rel="stylesheet" href="construhub.css">
+<link rel="stylesheet" href="comunidade.css">
+<link rel="stylesheet" href="familia.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="#entrar">
+    <span class="notice-text">construHUB Comunidade: turma fundadora aberta</span>
+    <span class="notice-go">Entrar <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="integracoes.html">Azure Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-hub">construHUB</button>
+        <div class="mega mega-hub" id="mega-hub">
+          <ul role="list"><li><a href="construhub-comunidade.html">Comunidade<small>Lojistas ajudando lojistas</small></a></li><li><a href="construhub.html">Educação<small>Podcast e conteúdo do setor</small></a></li><li><a class="is-soon" href="construhub.html">Canal de Vendas<small>Em breve: novos clientes para a sua loja</small></a></li><li><a class="is-soon" href="construhub.html">Canal de Compras<small>Em breve: compra em grupo com desconto</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="construhub-comunidade.html"><span class="mega-shot"><img src="familia/construhub.webp" width="660" height="1100" alt="" fetchpriority="low" decoding="async"></span><b>Entre para a comunidade dos lojistas de material de construção</b><span class="mega-action">Conhecer a Comunidade</span></a></div>
+        </div>
+      </div>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main class="com" style="--color:url(fundos/construhub.webp);--hue:#7fe39b;--hue-ink:#0b1a13">
+<div class="ericka-stage hub-stage" id="ericka-stage">
+  <div class="ericka-bg" aria-hidden="true"><i class="ericka-silk"></i><i class="ericka-grain"></i></div>
+  <section class="ericka" id="ericka" aria-labelledby="page-title">
+    <div class="ericka-field" id="ericka-field" data-words="Reforma tributária|Jurídico|Contábil|Tecnologia|Demanda|Fornecedores|Indústrias|Lojistas|Podcast|Encontros" aria-hidden="true"></div>
+    <div class="ericka-core" id="ericka-core">
+      <p class="hub-logo"><img src="familia/logo-construhub.svg" width="1790" height="243" alt="construHUB"><span>Comunidade</span></p>
+      <h1 id="page-title">Os lojistas de material de construção, juntos</h1>
+      <p class="com-sub">Notícia do setor todo dia, um grupo para trocar com quem vive o mesmo balcão e encontros para conhecer fornecedores, indústrias e tecnologia.</p>
+      <a class="btn ericka-cta" href="#entrar">Quero entrar<span class="ericka-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span></a>
+    </div>
+  </section>
+</div>
+
+<!-- A frase que resume o que a loja recebe, e um cartão de foto para cada parte. -->
+<section class="say" aria-labelledby="say-title">
+  <h2 id="say-title">Ao entrar, a sua loja recebe <b>o resumo do setor toda manhã</b>, <b>um grupo com os lojistas da sua região</b>, <b>um encontro por trimestre</b> com quem fabrica e <b>um lugar no podcast</b>.</h2>
+  <ul class="shots" role="list">
+    <li><a class="shot" href="#resumo"><img src="comunidade/manha.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">O resumo do dia, com o número que importa</span></a></li>
+    <li><a class="shot" href="#grupo"><img src="comunidade/grupo.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">Um grupo de lojistas perto de você</span></a></li>
+    <li><a class="shot" href="#encontros"><img src="comunidade/amostras.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">Encontros com indústrias e fornecedores</span></a></li>
+    <li><a class="shot" href="#lojas-do-mes"><img class="is-right" src="comunidade/podcast.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"><span class="shot-text">As lojas do mês gravam o podcast</span></a></li>
+  </ul>
+</section>
+
+<!-- Resumo do dia: cada assunto mostra um texto do blog, que é o mesmo tipo de conteúdo que chega no WhatsApp. -->
+<section class="daily" id="resumo" aria-labelledby="daily-title">
+  <h2 id="daily-title">O que mudou no setor,<br>toda manhã no seu WhatsApp</h2>
+  <div class="tabs" role="tablist" aria-label="Assuntos do resumo">
+    <button type="button" role="tab" id="tab-reforma" aria-controls="painel-reforma" aria-selected="true">Reforma tributária</button>
+    <button type="button" role="tab" id="tab-ia" aria-controls="painel-ia" aria-selected="false" tabindex="-1">Tecnologia e IA</button>
+    <button type="button" role="tab" id="tab-demanda" aria-controls="painel-demanda" aria-selected="false" tabindex="-1">Demanda do consumidor</button>
+    <button type="button" role="tab" id="tab-juridico" aria-controls="painel-juridico" aria-selected="false" tabindex="-1">Jurídico</button>
+    <button type="button" role="tab" id="tab-contabil" aria-controls="painel-contabil" aria-selected="false" tabindex="-1">Contábil</button>
+  </div>
+
+  <div class="stage" role="tabpanel" id="painel-reforma" aria-labelledby="tab-reforma">
+    <img src="blog/congresso.webp" width="2400" height="1587" alt="" loading="lazy" decoding="async">
+    <p class="label"><i></i>Reforma tributária</p>
+    <div class="stage-text"><h3>Em janeiro, o seu estoque pode virar crédito</h3><a class="pill" href="blog-reforma-tributaria.html">Ler no blog</a></div>
+    <p class="note"><small>Resumo do dia · 7:00</small>A CBS começa a valer em janeiro. Quem conferir o cadastro agora entra no ano usando o crédito do estoque.</p>
+  </div>
+  <div class="stage" role="tabpanel" id="painel-ia" aria-labelledby="tab-ia" hidden>
+    <img src="comunidade/ia.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+    <p class="label"><i></i>Tecnologia e IA</p>
+    <div class="stage-text"><h3>Metade já usa IA. E a sua loja?</h3><a class="pill" href="blog-ia-na-loja.html">Ler no blog</a></div>
+    <p class="note"><small>Resumo do dia · 7:00</small>Orçamento por áudio, cobrança no WhatsApp e reposição: onde a IA já economiza horas no balcão.</p>
+  </div>
+  <div class="stage" role="tabpanel" id="painel-demanda" aria-labelledby="tab-demanda" hidden>
+    <img src="comunidade/demanda.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+    <p class="label"><i></i>Demanda do consumidor</p>
+    <div class="stage-text"><h3>Onde a procura por material está subindo</h3><a class="pill" href="dados.html">Ver no Azure Dados</a></div>
+    <p class="note"><small>Resumo do dia · 7:00</small>O mapa de preços e o índice de inflação de material, em uma linha por dia, com a sua região em destaque.</p>
+  </div>
+  <div class="stage" role="tabpanel" id="painel-juridico" aria-labelledby="tab-juridico" hidden>
+    <img src="comunidade/juridico.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+    <p class="label"><i></i>Jurídico</p>
+    <div class="stage-text"><h3>Troca de material com defeito: o prazo do cliente e o direito da loja</h3><span class="pill is-soon">Em breve no blog</span></div>
+    <p class="note"><small>Resumo do dia · 7:00</small>Para produto durável, o cliente tem 90 dias para reclamar de defeito aparente. Deixe a regra escrita no balcão.</p>
+  </div>
+  <div class="stage" role="tabpanel" id="painel-contabil" aria-labelledby="tab-contabil" hidden>
+    <img src="comunidade/contabil.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+    <p class="label"><i></i>Contábil</p>
+    <div class="stage-text"><h3>Fechamento do ano no Simples: o que levar ao contador</h3><span class="pill is-soon">Em breve no blog</span></div>
+    <p class="note"><small>Resumo do dia · 7:00</small>O teto do Simples é R$ 4,8 milhões no ano. Some de janeiro a novembro antes de fechar dezembro.</p>
+  </div>
+  <p class="daily-foot">Todo dia chega um resumo curto como esse, com o link para o texto inteiro. <a href="blog.html">Ver o blog</a></p>
+</section>
+
+<!-- O grupo: fundo cinza da Ericka, mensagens de exemplo soltas na tela e as regras da casa. -->
+<section class="group" id="grupo" aria-labelledby="group-title">
+  <div class="group-bg" aria-hidden="true"></div>
+  <p class="label is-dark"><i></i>Interior de SP · 214 lojas</p>
+  <h2 id="group-title">Lojista ajudando lojista,<br>perto de você</h2>
+  <div class="float" aria-label="Exemplo de conversa no grupo">
+    <p class="msg m1"><span>Marcos · Sorocaba</span>Alguém tem fornecedor de telha esmaltada que entregue em menos de 10 dias?</p>
+    <p class="msg m2"><span>Ana · Itu</span>Trabalho com um de Tatuí. Entrega em uma semana. Te passo o contato.</p>
+    <p class="msg m3"><span>Rafael · Jundiaí</span>Alguém já mudou o cadastro para a reforma? Travei no NCM do porcelanato.</p>
+    <p class="msg m4 is-team"><span>Time construHUB</span>Amanhã às 19h um contador responde ao vivo aqui no grupo.</p>
+  </div>
+  <ol class="rules" role="list">
+    <li><b>Lojista ajuda lojista</b>Pergunta boa não fica sem resposta.</li>
+    <li><b>Aqui não se combina preço</b>Nem se divide cliente ou região. É proibido pela lei de concorrência.</li>
+    <li><b>Fornecedor não vende no grupo</b>Indústria e fornecedor aparecem nos encontros.</li>
+    <li><b>Só loja confirmada entra</b>Uma loja por CNPJ, com moderação do construHUB.</li>
+  </ol>
+</section>
+
+<!-- Encontros: um por trimestre, cada um com um tema. Patrocinados por indústrias e fornecedores. -->
+<section class="events" id="encontros" aria-labelledby="events-title">
+  <div class="head">
+    <h2 id="events-title">Um encontro por trimestre,<br>cada um para conhecer alguém novo</h2>
+    <p>Online e presencial, sem custo para a loja. Quem paga são as indústrias e os fornecedores que vêm apresentar.</p>
+  </div>
+  <ul class="pair" role="list">
+    <li class="tile"><img src="comunidade/fabrica.webp" width="1024" height="688" alt="" loading="lazy" decoding="async"><p class="label"><i></i>Março</p><h3>Novas indústrias<br>e fornecedores</h3></li>
+    <li class="tile"><img src="comunidade/pix.webp" width="1024" height="688" alt="" loading="lazy" decoding="async"><p class="label"><i></i>Junho</p><h3>Novas tecnologias<br>no balcão</h3></li>
+    <li class="tile"><img src="comunidade/cafe.webp" width="1872" height="1248" alt="" loading="lazy" decoding="async"><p class="label"><i></i>Setembro</p><h3>Lojistas de outras<br>regiões</h3></li>
+    <li class="tile"><img src="comunidade/encontro.webp" width="1872" height="1248" alt="" loading="lazy" decoding="async"><p class="label"><i></i>Dezembro</p><h3>O encontro do ano<br>e as lojas do ano</h3></li>
+  </ul>
+</section>
+
+<!-- Lojas do mês: quem mais participa vai para o podcast. Os nomes são exemplos. -->
+<section class="monthly" id="lojas-do-mes" aria-labelledby="monthly-title">
+  <div class="banner">
+    <img src="comunidade/podcast.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+    <div class="banner-text">
+      <p class="label is-dark"><i></i>Lojas do mês</p>
+      <h2 id="monthly-title">Quem mais ajuda no mês grava um episódio do podcast</h2>
+    </div>
+    <p class="rank-note">Novembro · exemplo</p>
+    <ol class="rank" role="list" aria-label="Exemplo de ranking de novembro">
+      <li><span>1</span><b>Depósito Exemplo</b><small>Itu</small><em>540</em></li>
+      <li><span>2</span><b>Casa do Construtor Exemplo</b><small>Sorocaba</small><em>470</em></li>
+      <li><span>3</span><b>Materiais Exemplo</b><small>Jundiaí</small><em>395</em></li>
+    </ol>
+  </div>
+  <ul class="points" role="list">
+    <li><b>+10</b>Responder a dúvida de outro lojista</li>
+    <li><b>+20</b>Ter a resposta marcada como a que resolveu</li>
+    <li><b>+15</b>Ir a um encontro</li>
+    <li><b>+30</b>Trazer uma loja que entra na comunidade</li>
+  </ul>
+</section>
+
+<!-- Entrar: o formulário manda para o endereço de content.js; sem endereço, oferece o WhatsApp com os dados escritos. -->
+<section class="join" id="entrar" aria-labelledby="join-title">
+  <div class="join-bg" aria-hidden="true"></div>
+  <div class="head">
+    <h2 id="join-title">Entre na turma fundadora</h2>
+    <p>As primeiras 100 lojas ajudam a escolher os temas dos encontros de 2027. Sem custo, cliente Azure ou não.</p>
+  </div>
+  <div class="join-pair">
+    <form class="card join-form" id="join-form" novalidate>
+      <h3>Quero entrar na comunidade</h3>
+      <label><span>Seu nome</span><input name="nome" autocomplete="name" maxlength="80" required></label>
+      <label><span>Nome da loja</span><input name="loja" autocomplete="organization" maxlength="100" required></label>
+      <label><span>Cidade</span><input name="cidade" autocomplete="address-level2" maxlength="80" required></label>
+      <label><span>WhatsApp</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required></label>
+      <button class="go" type="submit">Quero entrar<span aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span></button>
+      <p class="join-status" id="join-status" role="status" tabindex="-1"></p>
+    </form>
+    <a class="card is-photo" href="https://api.whatsapp.com/send?phone=5511999585000" target="_blank" rel="noopener">
+      <img src="comunidade/paletes.webp" width="1280" height="1920" alt="" loading="lazy" decoding="async">
+      <span class="card-text"><small>Indústria ou fornecedor</small>Apresente nos encontros</span>
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="family" aria-labelledby="family-title">
+  <div class="family-inner">
+    <h2 id="family-title">Conheça também</h2>
+    <ul role="list">
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/sistemas.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Sistemas</span></h3>
+        <p>Modernize sua operação com um sistema feito para a sua loja, já com IA.</p>
+        <a class="btn btn-solid" href="sistemas.html" aria-label="Conhecer: Azure Sistemas">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(ericka/fundo.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Ericka</span></h3>
+        <p>A inteligência que responde com os dados da sua loja.</p>
+        <a class="btn btn-solid" href="ericka.html" aria-label="Conhecer: Azure Ericka">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/dados.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Dados</span></h3>
+        <p>Mapa de preços para a loja e previsão de demanda para a indústria.</p>
+        <a class="btn btn-solid" href="dados.html" aria-label="Conhecer: Azure Dados">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/agentes.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Agentes</span></h3>
+        <p>Um agente personalizado que automatiza o que a sua empresa quiser.</p>
+        <a class="btn btn-solid" href="agentes.html" aria-label="Conhecer: Azure Agentes">Conhecer</a>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="integracoes.html">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="ericka.js"></script>
+<script src="comunidade.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
