@@ -9,6 +9,7 @@
 .kin::after{content:"";position:absolute;inset:50% 0 0;z-index:-1;background:linear-gradient(transparent,rgba(8,8,8,.3) 50%,rgba(8,8,8,.22))}
 .kin h3{position:absolute;inset:40% 0 auto;display:flex;align-items:baseline;justify-content:center;gap:.3em;transform:translateY(-50%);font:300 clamp(15px,9.2cqw,23px)/1.2 var(--display);letter-spacing:-.045em}
 .kin h3 svg{width:3.48em;height:.456em;fill:currentColor}
+.kin h3.is-torq svg{width:3.05em}
 .kin h3.is-whole{font-size:clamp(18px,11.2cqw,28px)}
 .kin p{max-width:232px;margin-top:auto;font-size:14px;line-height:20px;letter-spacing:-.02em;text-wrap:balance}
 .kin .btn{height:36px;margin-top:14px;padding:0 16px;font-size:14px;letter-spacing:-.02em}
@@ -39,9 +40,9 @@
 .family.is-light{--tone:light;background:#fff;color:#393939}
 .is-light .family-inner{padding-block:96px 0}
 .is-light h2{font-size:min(34px,3.5vw);line-height:1.2;letter-spacing:-.035em;color:#171719}
-.is-light ul{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:48px}
+.is-light ul{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:48px}
 .is-light .kin{--tone:dark;color:#fff}
 @media (max-width:880px){.is-light .family-inner{padding-top:64px}.is-light h2{font-size:min(32px,6.9vw);text-wrap:balance}.is-light ul{margin-top:32px}}
-/* São cinco: no tablet e no celular o primeiro ocupa a linha toda. */
-@media (max-width:1000px){.is-light ul{grid-template-columns:repeat(4,minmax(0,1fr))}.is-light .kin:first-child{grid-column:1/-1}}
+/* São seis: no tablet ficam três por linha. */
+@media (max-width:1000px){.is-light ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:760px){.is-light ul{grid-template-columns:repeat(2,minmax(0,1fr))}}

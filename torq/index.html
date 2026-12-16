@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Torq, o sistema essencial da loja de material de construção</title>
+<meta name="description" content="Balcão, nota fiscal, estoque e financeiro num sistema só, por R$ 300 por mês. Pronto em uma tarde, sem implantação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400;500&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="torq.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="torq-mark" viewBox="0 0 889 133"><path transform="translate(0 0)" d="M36 0H186V30H134V133H74V30H0Z"/><path transform="translate(210 0)" fill-rule="evenodd" d="M34 0H142Q176 0 176 34V99Q176 133 142 133H34Q0 133 0 99V34Q0 0 34 0ZM66 30H110Q116 30 116 36V97Q116 103 110 103H66Q60 103 60 97V36Q60 30 66 30Z"/><path transform="translate(410 0)" d="M0 0H193L208 4L217 9L227 21L229 43L221 59L210 68L196 74L180 77L243 133H163L110 88L109 56L150 53L162 45V41L157 36L135 30H62V133H0Z"/><path transform="translate(677 0)" fill-rule="evenodd" d="M34 0H142Q176 0 176 34V99Q176 133 142 133H34Q0 133 0 99V34Q0 0 34 0ZM66 30H110Q116 30 116 36V97Q116 103 110 103H66Q60 103 60 97V36Q60 30 66 30Z"/><path transform="translate(677 0)" d="M92 72H134L212 133H148Z"/></symbol></svg>
+
+<header class="bar">
+  <a class="brand" href="#topo" aria-label="Torq, início"><svg class="brand-mark" viewBox="0 0 889 133" aria-hidden="true"><use href="#torq-mark"/></svg></a>
+  <nav aria-label="Principal"><a href="#produto">Produto</a><a href="#telas">As telas</a><a href="#suporte">Suporte</a><a href="#preco">Preço</a></nav>
+  <a class="btn btn-light" href="#preco">Começar</a>
+</header>
+
+<main id="topo">
+<!-- Abertura: a seda laranja, a marca e a frase. -->
+<section class="start" aria-labelledby="page-title">
+  <i class="start-color" aria-hidden="true"></i>
+  <div class="start-text">
+    <svg class="start-mark" viewBox="0 0 889 133" role="img" aria-label="Torq"><use href="#torq-mark"/></svg>
+    <h1 id="page-title">O sistema da loja,<br>sem o peso</h1>
+    <p class="start-lead">Balcão, nota, estoque e financeiro. Só o essencial, <br>por R$ 300 por mês.</p>
+    <a class="btn btn-light btn-big" href="#preco">Quero o Torq</a>
+  </div>
+</section>
+
+<!-- Três cartões: a nota que entra sozinha, o balcão e o fiado que se cobra. -->
+<section class="uses" id="produto" aria-labelledby="uses-title">
+  <div class="wrap">
+    <h2 id="uses-title">O dia da loja, mais leve</h2>
+    <ul class="uses-row" role="list">
+      <li class="use is-flow">
+        <div class="flow" data-live>
+          <p class="flow-start"><span><svg class="ln" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8.5L18.5 8v12.5H6zM14 3.5V8h4.5M9 12.5h6.5M9 16.5h4.5"/></svg></span>Nota da Votoran<small>chegou para o seu CNPJ</small></p>
+          <ol class="flow-steps" role="list"><li style="--turn:0"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Produtos cadastrados</li><li style="--turn:1"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Estoque atualizado</li><li style="--turn:2"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Conta a pagar lançada</li><li style="--turn:3"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Preço de venda sugerido</li></ol>
+        </div>
+        <h3>A nota entra sozinha</h3>
+        <p>Sem digitar produto por produto. Um clique e está tudo no lugar.</p>
+      </li>
+      <li class="use is-photo">
+        <img src="img/balcao.webp" width="1248" height="1872" alt="Dono de loja de material de construção vendendo pelo celular" loading="lazy" decoding="async">
+        <h3>Venda em segundos</h3>
+        <p>Busca, bipa, escolhe o Pix e a nota sai. O cliente nem espera.</p>
+      </li>
+      <li class="use is-chat">
+        <div class="chat" data-live>
+          <p class="chat-head">Seu Jorge · fiado<small>WhatsApp</small></p>
+          <div class="chat-line is-torq"><i class="chat-who" aria-hidden="true"></i><p><b>Loja Silva</b>Oi, Seu Jorge! A sua conta de R$ 840 vence sexta. Segue o Pix para pagar.</p></div>
+          <div class="chat-line"><i class="chat-who" aria-hidden="true">J</i><p><b>Seu Jorge</b>Paguei agora. Obrigado pelo lembrete!</p></div>
+        </div>
+        <h3>O fiado se cobra sozinho</h3>
+        <p>Limite por cliente e lembrete no WhatsApp, sem caderno.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- As cinco telas: lista à esquerda e a cena com o ícone e as etiquetas à direita. -->
+<section class="work" id="telas" aria-labelledby="work-title">
+  <div class="wrap work-inner" id="work">
+    <div class="work-list">
+      <h2 id="work-title">Cinco telas.<br>Nada que você não use.</h2>
+      <ul role="list">
+        <li class="skill is-current">
+          <h3><button type="button" aria-expanded="true" aria-controls="skill-0"><span>01</span>Balcão</button></h3>
+          <div class="skill-more" id="skill-0"><p>Busca por nome, código ou leitor, venda por saco, metro e quilo, e o orçamento que vira venda num toque.</p></div>
+        </li>
+        <li class="skill">
+          <h3><button type="button" aria-expanded="true" aria-controls="skill-1"><span>02</span>Notas</button></h3>
+          <div class="skill-more" id="skill-1"><p>NFC-e no balcão, NF-e para a obra e a nota do fornecedor entrando sozinha, sem digitar.</p></div>
+        </li>
+        <li class="skill">
+          <h3><button type="button" aria-expanded="true" aria-controls="skill-2"><span>03</span>Estoque</button></h3>
+          <div class="skill-more" id="skill-2"><p>O produto nasce da nota do fornecedor, com custo e NCM, e o sistema avisa o que está acabando.</p></div>
+        </li>
+        <li class="skill">
+          <h3><button type="button" aria-expanded="true" aria-controls="skill-3"><span>04</span>Financeiro</button></h3>
+          <div class="skill-more" id="skill-3"><p>Caixa do dia, contas a pagar que nascem da nota e contas a receber num painel só.</p></div>
+        </li>
+        <li class="skill">
+          <h3><button type="button" aria-expanded="true" aria-controls="skill-4"><span>05</span>Clientes e fiado</button></h3>
+          <div class="skill-more" id="skill-4"><p>Limite por cliente, conta em aberto e cobrança pelo WhatsApp, sem caderno.</p></div>
+        </li>
+      </ul>
+    </div>
+    <div class="scene">
+      <div class="scene-view" aria-hidden="true">
+        <span class="scene-icon"><svg viewBox="0 0 186 133"><path d="M36 0H186V30H134V133H74V30H0Z"/></svg></span>
+        <ul class="tags is-current"><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3M8 12h8"/></svg></i>Bipar o código</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7.5 8v3.5M12 8v5M16.5 8v3.5"/></svg></i>Venda por metro</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L5 19.5V16H4z"/></svg></i>Orçamento no WhatsApp</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 3.5 20.5 12 12 20.5 3.5 12z"/></svg></i>Pix na hora</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 11.5a3.7 3.7 0 1 0 0-7.4 3.7 3.7 0 0 0 0 7.4zM5 20c0-3.7 3-5.5 7-5.5s7 1.8 7 5.5"/></svg></i>Fiado liberado</span></li></ul>
+        <ul class="tags"><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M6 3.5h8.5L18.5 8v12.5H6zM14 3.5V8h4.5M9 12.5h6.5M9 16.5h4.5"/></svg></i>NF-e para a obra</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></i>XML do fornecedor</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>NFC-e no balcão</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 8h15.5M16 4.5 19.5 8 16 11.5M20 16H4.5M8 12.5 4.5 16 8 19.5"/></svg></i>Devolução</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 12 20 4l-6 16-3-7z"/></svg></i>XML ao contador</span></li></ul>
+        <ul class="tags"><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8"/></svg></i>Entra pela nota</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 4.5h8l8 8-7.5 7.5-8.5-8zM8 8.5h.01"/></svg></i>Custo e NCM</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5h4"/></svg></i>Estoque baixo</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7.5 8v3.5M12 8v5M16.5 8v3.5"/></svg></i>Saco, metro e quilo</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Inventário</span></li></ul>
+        <ul class="tags"><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 7.5V12l3 2"/></svg></i>Caixa do dia</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M3.5 6h17v12h-17zM3.5 10h17M7 14.5h3"/></svg></i>Contas a pagar</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 19.5h16M7 16v-5M12 16V7M17 16v-8"/></svg></i>A receber</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 3.5 20.5 12 12 20.5 3.5 12z"/></svg></i>Pix e cartão</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Fechamento</span></li></ul>
+        <ul class="tags"><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 11.5a3.7 3.7 0 1 0 0-7.4 3.7 3.7 0 0 0 0 7.4zM5 20c0-3.7 3-5.5 7-5.5s7 1.8 7 5.5"/></svg></i>Limite por cliente</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L5 19.5V16H4z"/></svg></i>Lembrete no WhatsApp</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M3.5 6h17v12h-17zM3.5 10h17M7 14.5h3"/></svg></i>Conta em aberto</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M12 3.5 20.5 12 12 20.5 3.5 12z"/></svg></i>Pix na conversa</span></li><li><span class="tag"><i><svg class="ln" viewBox="0 0 24 24"><path d="M5 12.5 9.7 17 19 7.5"/></svg></i>Pago</span></li></ul>
+      </div>
+      <button class="scene-pause" type="button" aria-label="Pausar a demonstração" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z"/><path d="M5 3v10l8-5z"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- Tudo que vem no plano. -->
+<section class="parts" aria-labelledby="parts-title">
+  <div class="wrap">
+    <h2 id="parts-title">Tudo incluso nos R$ 300</h2>
+    <p class="parts-lead">Sem módulo extra e sem taxa por nota. <br>O que está aqui é o que você paga.</p>
+    <ul class="parts-grid" role="list">
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3H14l4.5 4.5V21h-13z"/><path class="solid-detail" d="M8.7 11h6.6M8.7 14.3h6.6M8.7 17.6h3.6"/></svg><h3>Nota sem limite</h3><p>NFC-e e NF-e quantas a loja emitir, sem cobrança por nota.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v15H4z"/><path class="solid-detail" d="M12 7.5v8M8.5 12l3.5 3.5 3.5-3.5"/></svg><h3>Nota do fornecedor</h3><p>As notas emitidas para o seu CNPJ chegam e entram com um clique.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-7.5 18-2.7-7z"/></svg><h3>XML ao contador</h3><p>Todo mês, o contador recebe os arquivos sem você lembrar.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 11a3.3 3.3 0 1 0 0-6.6 3.3 3.3 0 0 0 0 6.6zM2.5 19c0-3.5 2.6-5.5 6-5.5s6 2 6 5.5zM16.5 11.5a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2zM17 13.8c2.7 0 4.5 1.7 4.5 5.2h-4.8c0-2.2-.7-3.9-1.9-5z"/></svg><h3>Até 3 usuários</h3><p>Dono, balcão e caixa, cada um com o que pode fazer.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2.5h10v19H7z"/><path class="solid-detail" d="M10.5 18.5h3"/></svg><h3>Computador e celular</h3><p>Abre no navegador. Nada para instalar.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v12H10L5 20.5v-4H4z"/><path class="solid-detail" d="M8 8.8h8M8 12.2h5"/></svg><h3>Central de ajuda</h3><p>Vídeos de 1 minuto e um assistente que responde na hora, a qualquer hora.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/><path class="solid-detail" d="M7.5 16.5 16.5 7.5"/></svg><h3>Sem adesão</h3><p>Você começa pagando só a primeira mensalidade.</p></li>
+      <li><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 10.5h13V20h-13zM8.5 10.5V8a3.5 3.5 0 0 1 6.8-1.2l-1.7.6A1.7 1.7 0 0 0 10.3 8v2.5z"/><path class="solid-detail" d="M12 14v2.5"/></svg><h3>Sem fidelidade</h3><p>Cancela quando quiser e leva os seus dados.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- O combinado: o que o suporte faz, o limite e o que fica de fora. Tudo escrito antes de assinar. -->
+<section class="deal" id="suporte" aria-labelledby="deal-title">
+  <div class="wrap">
+    <div class="deal-head">
+      <h2 id="deal-title">O combinado,<br>sem letra miúda</h2>
+      <p>O Torq custa pouco porque foi feito para você resolver sozinho. O suporte existe, tem limite e está escrito aqui, antes de você assinar.</p>
+    </div>
+    <ol class="deal-path" role="list">
+      <li><span>1</span><h3>Central de ajuda</h3><p>Vídeos de 1 minuto para cada tela e um assistente que responde dentro do sistema.</p><b>Sem limite, 24 horas</b></li>
+      <li><span>2</span><h3>Chat com a equipe</h3><p>Quando a ajuda não resolve. Resposta em até 1 dia útil, de segunda a sexta, das 9h às 18h.</p><b>3 conversas por mês</b></li>
+      <li><span>3</span><h3>Conversa extra</h3><p>Passou do limite no mês? A conversa avulsa é cobrada na próxima mensalidade, e você aceita antes.</p><b>R$ 29 por conversa</b></li>
+    </ol>
+    <div class="deal-pair">
+      <div class="deal-box is-yes">
+        <h3>Não conta no limite</h3>
+        <ul role="list"><li>Erro do próprio Torq</li><li>Nota rejeitada por falha nossa</li><li>Sistema fora do ar</li><li>Cobrança errada</li></ul>
+      </div>
+      <div class="deal-box is-no">
+        <h3>Não faz parte do Torq</h3>
+        <ul role="list"><li>Atendimento por telefone</li><li>Visita ou acesso remoto ao computador</li><li>Treinamento ao vivo</li><li>Migração manual de dados</li><li>Dúvida de imposto, CFOP ou tributação: é com o seu contador</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O preço, no preto de pontos, com a tarde de começo. -->
+<section class="price" id="preco" aria-labelledby="price-title">
+  <div class="price-dots" aria-hidden="true"></div>
+  <div class="price-in">
+    <span class="price-icon" aria-hidden="true"><svg viewBox="0 0 186 133"><path d="M36 0H186V30H134V133H74V30H0Z"/></svg></span>
+    <p class="price-kicker">Um plano só</p>
+    <h2 id="price-title"><b>R$ 300</b> por mês</h2>
+    <p class="price-note">Para uma loja com CNPJ no Simples Nacional. Suporte com limite, <a href="#suporte">como está escrito acima</a>.</p>
+    <ol class="price-steps" role="list">
+      <li><span>14:00</span>Sobe o certificado digital</li>
+      <li><span>14:20</span>Puxa as notas dos fornecedores</li>
+      <li><span>16:00</span>Faz a primeira venda</li>
+    </ol>
+    <a class="btn btn-light btn-big" href="#topo">Quero o Torq</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <svg class="foot-mark" viewBox="0 0 889 133" role="img" aria-label="Torq"><use href="#torq-mark"/></svg>
+    <p>O sistema essencial da loja de material de construção.</p>
+  </div>
+  <svg class="foot-big" viewBox="0 0 889 133" aria-hidden="true"><use href="#torq-mark"/></svg>
+</footer>
+<script src="torq.js"></script>
+</body>
+</html>
