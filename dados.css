@@ -1,4 +1,4 @@
-/* Azure Dados: abertura vermelha com a cidade, três formatos de dado, três oportunidades. A família vem de familia.css. */
+/* Azure Dados: abertura vermelha com a cidade, três formatos de dado (catálogo, IAIM, demanda), o mapa de preços e três oportunidades. A família vem de familia.css. */
 main{--red:#e5322d;--in:cubic-bezier(.22,1,.36,1)}
 main ul{margin:0;padding:0;list-style:none}
 
@@ -99,6 +99,117 @@ main ul{margin:0;padding:0;list-style:none}
 .offers b{font-weight:500;color:#171719}
 .offers i{grid-column:1/-1;grid-row:2;width:var(--size);height:8px;border-radius:4px;background:#e4d9d4;transform-origin:left}
 .offers .is-yours i{background:var(--red)}
+
+/* Catálogo padrão: vários cadastros viram um produto só */
+.raw{margin-top:14px;display:grid;gap:5px}
+.raw li{padding:6px 10px;border-radius:6px;background:#f3f1f0;font:12px/16px "IBM Plex Mono",monospace;color:#6a6a6d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.raw span{margin-left:6px;color:#a51616}
+.merge{display:block;width:20px;height:20px;margin:8px auto;fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.item{padding:12px;border:1px solid #ececec;border-radius:8px}
+.item h4{font:500 14.5px/19px var(--text);letter-spacing:-.025em}
+.item>p{margin-top:2px;font-size:12.5px;line-height:18px;color:#5c5c5f}
+.attrs{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.attrs li{padding:2px 8px;border-radius:20px;background:#ffe3dd;color:#a51616;font:500 11.5px/17px var(--text)}
+
+/* IAIM e demanda */
+.glass h3 span{display:block;margin-top:2px;font:400 12.5px/17px var(--text);letter-spacing:-.015em;color:rgba(255,255,255,.72)}
+.tag{display:inline-block;margin-bottom:10px;padding:2px 9px;border-radius:20px;background:#171719;color:#fff;font:500 11.5px/18px var(--text);letter-spacing:-.01em}
+.sheet-foot{margin-top:12px;padding-top:10px;border-top:1px solid #ececec;font-size:12px;line-height:17px;letter-spacing:-.015em;color:#6a6a6d}
+
+/* Mapa de preços */
+.pricemap{background:#080808}
+.pricemap-inner{max-width:calc(1320px + 2*var(--gutter));margin:0 auto;padding:0 var(--gutter) 130px}
+.pricemap h2{font:300 42px/1.15 var(--display);letter-spacing:-.042em;text-wrap:balance;max-width:12em}
+.board{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin-top:56px}
+.board-map,.panel{border-radius:8px;background:#12060a;padding:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border-radius:20px;background:rgba(255,255,255,.07);font:500 13.5px/18px var(--text);letter-spacing:-.02em;color:rgba(255,255,255,.82);transition:background-color .2s,color .2s}
+.chip:hover{background:rgba(255,255,255,.14)}
+.chip[aria-pressed=true]{background:#fff;color:#171719}
+.map{display:block;width:100%;max-width:560px;height:auto;margin:24px auto 0;overflow:visible}
+.region{cursor:pointer;outline:none}
+.region polygon{fill:var(--fill,#4a3436);stroke:#12060a;stroke-width:3;transition:fill .35s,stroke .2s}
+.region.is-thin polygon{fill:url(#thin)}
+.region text{font:500 10.5px/1 var(--text);letter-spacing:-.01em;fill:#fff;text-anchor:middle;pointer-events:none}
+.region.is-thin text{fill:rgba(255,255,255,.45)}
+.region:hover polygon{stroke:rgba(255,255,255,.5)}
+.region:focus-visible polygon,.region.is-picked polygon{stroke:#fff}
+.region .home{fill:#fff}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:22px;font-size:12.5px;line-height:18px;color:rgba(255,255,255,.7)}
+.legend-range{display:flex;align-items:center;gap:10px}
+.legend-scale{flex:none;width:120px;height:8px;border-radius:4px;background:linear-gradient(90deg,#2ea668,#4a3436,#e5322d)}
+.legend-thin{display:flex;align-items:center;gap:7px;margin-left:auto}
+.legend-thin i{width:14px;height:10px;border-radius:2px;background:repeating-linear-gradient(45deg,#1b1b1c 0 3px,#2c2c2e 3px 5px)}
+.panel{display:flex;flex-direction:column}
+.panel-where{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:300 30px/1.15 var(--display);letter-spacing:-.04em}
+.panel-where em{padding:2px 9px;border-radius:20px;background:#fff;color:#171719;font:500 11.5px/18px var(--text);font-style:normal;letter-spacing:-.01em}
+.panel-where em[hidden]{display:none}
+.panel-sample{margin-top:6px;font-size:13.5px;line-height:19px;color:rgba(255,255,255,.66)}
+.panel-label{margin-top:32px;font-size:13px;line-height:18px;color:rgba(255,255,255,.66)}
+.panel-median{margin-top:2px;font:300 48px/1.05 var(--display);letter-spacing:-.045em}
+.range{position:relative;height:30px;margin-top:18px}
+.range::before{content:"";position:absolute;inset:13px 0;border-radius:2px;background:rgba(255,255,255,.12)}
+.range-band{position:absolute;top:9px;height:12px;left:var(--lo);width:calc(var(--hi) - var(--lo));border-radius:6px;background:rgba(255,177,153,.45);transition:left .35s var(--in),width .35s var(--in)}
+.range-mid{position:absolute;top:4px;left:var(--mid);width:2px;height:22px;margin-left:-1px;background:#fff;transition:left .35s var(--in)}
+.range-you{position:absolute;top:7px;left:var(--you);width:16px;height:16px;margin-left:-8px;border:3px solid #12060a;border-radius:50%;background:var(--red);transition:left .35s var(--in)}
+.range-you[hidden]{display:none}
+.panel-facts{display:grid;gap:0;margin:22px 0 0}
+.panel-facts div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid rgba(255,255,255,.1);font-size:14px;line-height:20px;letter-spacing:-.02em}
+.panel-facts div[hidden]{display:none}
+.panel-facts dt{color:rgba(255,255,255,.66)}
+.panel-facts dd{margin:0;text-align:right}
+.panel-mix{margin-top:auto;padding-top:22px;font-size:14px;line-height:21px;letter-spacing:-.02em;color:rgba(255,255,255,.82)}
+.panel-mix[hidden],.panel-thin[hidden],#panel-body[hidden]{display:none}
+.panel-mix b{font-weight:500;color:#fff}
+.panel-thin{margin-top:28px;padding:16px;border-radius:8px;background:rgba(255,255,255,.06);font-size:14px;line-height:21px;color:rgba(255,255,255,.82)}
+.map-note{margin-top:18px;font-size:13px;line-height:18px;color:rgba(255,255,255,.6)}
+@media (max-width:1180px){
+  .pricemap h2{font-size:36px}
+  .board-map,.panel{padding:20px}
+}
+@media (max-width:880px){
+  .pricemap-inner{padding-bottom:80px}
+  .pricemap h2{font-size:min(34px,7.8vw)}
+  .board{grid-template-columns:minmax(0,1fr);margin-top:36px}
+  .panel-median{font-size:40px}
+}
+@media (max-width:600px){
+  .board-map,.panel{padding:16px}
+  .chip{padding:6px 11px;font-size:12.5px}
+  .legend-thin{margin-left:0}
+  .legend-scale{width:64px}
+  .region text{font-size:12.5px}
+}
+
+/* Abertura com dois caminhos: loja e indústria */
+.intro-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
+.intro .intro-actions .btn{margin-top:0}
+
+/* Para a indústria: a oferta para fabricantes, com o contato próprio */
+.industry{background:#080808;scroll-margin-top:var(--bar,64px)}
+.industry-inner{max-width:calc(1320px + 2*var(--gutter));margin:0 auto;padding:130px var(--gutter)}
+.industry-head{max-width:760px}
+.tag.is-light{margin-bottom:22px;background:#fff;color:#171719}
+.industry h2{font:300 48px/1.1 var(--display);letter-spacing:-.045em;text-wrap:balance}
+.industry-head>p:last-child{max-width:34em;margin-top:20px;font-size:18px;line-height:26px;letter-spacing:-.025em;color:#d3d3d3;text-wrap:pretty}
+.offers-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:64px}
+.offer{padding:28px;border-radius:8px;background:linear-gradient(160deg,#2a070d,#12060a 70%)}
+.offer-n{font:400 13px/1 "IBM Plex Mono",monospace;color:#ffb199}
+.offer h3{margin-top:40px;font:400 24px/1.2 var(--display);letter-spacing:-.035em}
+.offer p{margin-top:12px;font-size:15.5px;line-height:23px;letter-spacing:-.02em;color:rgba(255,255,255,.75);text-wrap:pretty}
+.industry-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:48px}
+.industry-cta .btn{height:46px;padding:0 24px;font-size:16px}
+.industry-cta p{max-width:30em;font-size:14px;line-height:20px;color:rgba(255,255,255,.62)}
+@media (max-width:1180px){
+  .industry h2{font-size:40px}
+  .offer{padding:22px}
+}
+@media (max-width:880px){
+  .industry-inner{padding-block:80px}
+  .industry h2{font-size:min(34px,7.8vw)}
+  .offers-row{grid-template-columns:minmax(0,1fr);margin-top:40px}
+  .offer h3{margin-top:24px}
+}
 
 /* Movimento: os avisos correm, a palavra nasce atrás da cidade e os gráficos se desenham ao aparecer. */
 @media (prefers-reduced-motion:no-preference){

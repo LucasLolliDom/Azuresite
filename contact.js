@@ -42,9 +42,47 @@
   const send = dialog.querySelector('.contact-send');
   const status = dialog.querySelector('.contact-status');
 
+  // A mesma tela atende loja e indústria. Botão com data-contact="industria" troca o título,
+  // a última pergunta (área em vez de tamanho da loja) e manda o assunto junto com o formulário.
+  const title = dialog.querySelector('#contact-title');
+  const intro = form.querySelector('.contact-intro');
+  const sizeField = form.elements.tamanho.closest('label');
+  const audiences = {
+    loja: {
+      title: 'Fale com a gente<br>sobre a sua loja.',
+      intro: 'Conte quem você é e a nossa equipe retorna.',
+      label: 'Tamanho da loja',
+      choose: 'Escolha uma faixa',
+      options: ['Até 5 pessoas', '6 a 15 pessoas', '16 a 50 pessoas', 'Mais de 50 pessoas'],
+    },
+    industria: {
+      title: 'Fale com o time de dados<br>sobre a sua indústria.',
+      intro: 'Sell-out, participação de mercado e previsão de demanda. Conte quem você é e a nossa equipe retorna.',
+      label: 'Área',
+      choose: 'Escolha uma área',
+      options: ['Trade marketing', 'Planejamento de demanda', 'Comercial e vendas', 'Diretoria', 'Outra'],
+    },
+  };
+  const subject = Object.assign(document.createElement('input'), { type: 'hidden', name: 'assunto' });
+  form.append(subject);
+
+  function setAudience(name) {
+    const audience = audiences[name] || audiences.loja;
+    subject.value = audiences[name] ? name : 'loja';
+    title.innerHTML = audience.title;
+    intro.textContent = audience.intro;
+    sizeField.firstChild.textContent = `${audience.label}\n          `;
+    const select = form.elements.tamanho;
+    select.replaceChildren(
+      Object.assign(document.createElement('option'), { value: '', disabled: true, selected: true, hidden: true, textContent: audience.choose }),
+      ...audience.options.map((text) => Object.assign(document.createElement('option'), { textContent: text })),
+    );
+  }
+
   function open(event) {
     if (event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();
+    if (!form.hidden) setAudience(event.currentTarget.dataset.contact);
     const root = document.documentElement;
     root.style.setProperty('--scrollbar', `${window.innerWidth - root.clientWidth}px`);
     dialog.showModal();
