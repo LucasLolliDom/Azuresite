@@ -1,0 +1,69 @@
+/* Tela da Ericka: fundo sedoso, malha de quadrados em onda e etiquetas que digitam o que ela responde. */
+.ericka-stage{--screen:max(95svh,640px);position:relative;overflow:hidden;isolation:isolate;background:#080808;color:#fafafa}
+.ericka{--cycle:17.05s;--cell:23px;--dot:5px;position:relative;height:var(--screen);display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.ericka-bg,.ericka-bg i,.ericka-field{position:absolute;inset:0}
+/* O fundo passa da tela da Ericka e termina em preto atrás dos dois cartões. */
+.ericka-bg{z-index:-1;bottom:auto;height:calc(var(--screen) + 480px);overflow:hidden}
+.ericka-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,8,8,0) 38%,rgba(8,8,8,.62) 68%,#080808 96%)}
+.ericka-silk{background:url(ericka/fundo.webp) center/cover no-repeat;transform:scale(1.04)}
+.ericka-grain{background:radial-gradient(46% 32% at 50% 32%,rgba(16,21,26,.42),transparent),url(ericka/grao.webp)}
+.ericka-field{z-index:-1}
+
+.ericka-dot{position:absolute;width:var(--dot);height:var(--dot);margin:calc(var(--dot)/-2);background:#fff}
+.ericka-dot.is-dim{background:rgba(255,255,255,.54)}
+
+/* A etiqueta nasce no tamanho do quadrado, abre, digita, apaga e volta ao quadrado. */
+.ericka-tag{position:absolute;height:var(--cell);margin-top:calc(var(--cell)/-2);display:flex;align-items:center;gap:11px;font:400 14px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:-.04em;white-space:pre;color:#000}
+.ericka-tag.opens-right{margin-left:calc(var(--cell)/-2);padding-right:10px}
+.ericka-tag.opens-left{right:auto;flex-direction:row-reverse;padding-left:10px;transform:translateX(calc(-100% + var(--cell)/2))}
+.ericka-panel{position:absolute;inset:0;background:#f5f5f5}
+.opens-right .ericka-panel{transform-origin:calc(var(--cell)/2) 50%}
+.opens-left .ericka-panel{transform-origin:calc(100% - var(--cell)/2) 50%}
+.ericka-key{position:relative;flex:none;width:var(--cell);height:var(--cell);display:grid;place-items:center;background:#000;border:1px solid rgba(245,245,245,.85)}
+.ericka-key::after{content:"";width:var(--dot);height:var(--dot);background:rgba(245,245,245,.92)}
+.ericka-word{position:relative}
+
+@media (prefers-reduced-motion:no-preference){
+  .ericka-silk{animation:ericka-zoom 22s ease-in-out infinite alternate}
+  .ericka-dot,.ericka-key,.ericka-word{opacity:0}
+  .ericka-panel{transform:scaleX(0)}
+  .is-live .ericka-dot{animation:ericka-wave var(--cycle) ease-in-out var(--delay) infinite}
+  .is-live .ericka-key{animation:ericka-key var(--cycle) cubic-bezier(.22,1,.36,1) var(--delay) infinite}
+  .is-live .ericka-panel{animation:ericka-panel var(--cycle) cubic-bezier(.16,1,.3,1) var(--delay) infinite}
+  .is-live .ericka-word{animation:ericka-type var(--cycle) steps(var(--letters),end) var(--delay) infinite}
+  .is-paused :is(.ericka-silk,.ericka-dot,.ericka-key,.ericka-panel,.ericka-word){animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){.ericka-tag:not(.is-first){display:none}}
+@keyframes ericka-zoom{from{transform:scale(1.04)}to{transform:scale(1.24) translate(-1.5%,1.5%)}}
+@keyframes ericka-wave{0%{opacity:0}2.639%,78.886%{opacity:1}87.097%,100%{opacity:0}}
+@keyframes ericka-key{0%{opacity:0;transform:scale(.22)}1.290%,15.437%{opacity:1;transform:none}16.469%,100%{opacity:0;transform:scale(.22)}}
+@keyframes ericka-panel{0%,1.290%{transform:scaleX(0)}3.284%,13.842%{transform:none}15.437%,100%{transform:scaleX(0)}}
+@keyframes ericka-type{0%,3.284%{opacity:1;clip-path:inset(0 100% 0 0)}6.510%,11.789%{opacity:1;clip-path:inset(0)}13.842%,100%{opacity:1;clip-path:inset(0 100% 0 0)}}
+
+.ericka-core{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 24px}
+.ericka-logo{display:flex;align-items:center;gap:11px;fill:#fff}
+.ericka-logo svg{width:130px;height:17px}
+.ericka-name{font:400 28px/1 var(--display);letter-spacing:-.05em;color:#d9dbe0}
+.ericka h2{max-width:13.4em;margin-top:24px;font:300 40px/46px var(--display);letter-spacing:-.04em;color:#fafafa;text-wrap:balance}
+
+.ericka-cta{gap:14px;height:50px;margin-top:34px;padding:0 6px 0 23px;background:#fff;color:#0b0e12;font:400 16px/1 var(--display);letter-spacing:-.02em;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 14px 34px -12px rgba(8,12,18,.55);transition:box-shadow .35s var(--ease),transform .35s var(--ease)}
+.ericka-arrow{position:relative;width:38px;height:38px;border-radius:50%;overflow:hidden;background:#0b0e12}
+.ericka-arrow svg{position:absolute;inset:11px;width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--ease)}
+.ericka-arrow svg:first-child{transform:translateX(-34px)}
+.ericka-cta:is(:hover,:focus-visible){transform:translateY(-1px);box-shadow:0 0 0 5px rgba(255,255,255,.16),0 18px 40px -12px rgba(8,12,18,.65)}
+.ericka-cta:is(:hover,:focus-visible) svg:first-child{transform:none}
+.ericka-cta:is(:hover,:focus-visible) svg:last-child{transform:translateX(34px)}
+.ericka-cta:active{transform:scale(.98)}
+@media (max-width:880px){
+  .ericka-stage{--screen:max(100svh,640px)}
+  .ericka{--cell:20px}
+  .ericka-tag{gap:9px;font-size:12.5px}
+  .ericka-dot.is-dim{background:rgba(255,255,255,.3)}
+  .ericka-logo{gap:9px}
+  .ericka-logo svg{width:108px;height:14px}
+  .ericka-name{font-size:23.5px}
+  .ericka h2{margin-top:20px;font-size:min(31px,8vw);line-height:1.15}
+  .ericka-cta{height:46px;margin-top:28px;padding-left:20px;font-size:15px}
+  .ericka-arrow{width:34px;height:34px}
+  .ericka-arrow svg{inset:9px}
+}

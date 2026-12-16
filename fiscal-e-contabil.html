@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fiscal e contábil | Azure Sistemas</title>
+<meta name="description" content="Pacote do contador em um clique, notas recebidas direto da SEFAZ, cadastro tributário que evita nota rejeitada e conferência fiscal por loja.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="pagina.css">
+<link rel="stylesheet" href="demos.css">
+<link rel="stylesheet" href="tela.css">
+<link rel="stylesheet" href="compras.css">
+<link rel="stylesheet" href="fiscal.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="https://www.youtube.com/@Construhub">
+    <span class="notice-text">construHUB Podcast: reforma tributária na prática</span>
+    <span class="notice-go">Assistir <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="sistemas.html#tab-integracoes">Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <a href="construhub.html">construHUB</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main class="stock-page tax-page" style="--color:url(fundos/fiscal.webp);--hue:#ee9fd9;--hue-ink:#2a0820">
+<section class="roll" data-step="0" aria-labelledby="page-title">
+  <div class="roll-stage">
+    <i class="roll-color" aria-hidden="true"></i>
+    <div class="roll-title">
+      <p class="mark"><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Fiscal e contábil</span></p>
+      <h1 id="page-title">Nota sem rejeição <br>e contador sem espera</h1>
+      <p>Pacote do contador em um clique, notas recebidas direto da SEFAZ, cadastro tributário em dia e conferência por loja no fechamento.</p>
+    </div>
+    <ol class="roll-steps" role="list">
+      <li><h2>O pacote do contador</h2><p>Um arquivo .zip por competência, com uma pasta para cada loja, as notas recebidas e emitidas, o PDF de cada nota e uma planilha que lista tudo. O contador não depende mais de alguém mandar XML por e-mail.</p></li>
+      <li><h2>A nota chega sozinha</h2><p>O Radar XML recebe todas as notas que a SEFAZ distribui para os CNPJs da empresa, com XML e DANFE, e alimenta o recebimento de mercadoria. Menos digitação, menos erro e nenhuma nota esquecida.</p></li>
+      <li><h2>Nota que não volta</h2><p>NCM, CEST, carga tributária, ICMS e IPI ficam no cadastro de cada produto, conferidos pelo iMendes. Um relatório aponta os produtos sem CEST antes que a nota seja rejeitada com o cliente esperando no balcão.</p></li>
+      <li><h2>O mês fecha por loja</h2><p>Para cada loja, o que foi vendido contra o que foi emitido, junto com as notas canceladas, inutilizadas e rejeitadas. O dono vê de cara qual loja precisa de atenção no fechamento.</p></li>
+    </ol>
+    <div class="win is-app is-tax" aria-hidden="true">
+      <div class="win-head"><b>Fiscal e contábil</b><span>Exemplo</span></div>
+      <div class="win-view"><div class="win-body"><div class="app stock tax-app">
+        <nav class="stock-nav"><ul role="list"><li class="at-0">Pacote do contador</li><li class="at-1">Notas recebidas</li><li class="at-2">Cadastro tributário</li><li class="at-3">Conferência</li></ul><p><small>Lojas</small><span>Todas (4)</span></p></nav>
+        <dl class="stock-kpis">
+          <div class="at-0"><dt>Notas de novembro</dt><dd>3.697</dd></div>
+          <div class="at-1"><dt>Recebidas sem lançar</dt><dd>1 nota</dd></div>
+          <div class="at-2"><dt>Produtos sem CEST</dt><dd>14</dd></div>
+          <div class="at-3"><dt>Lojas que batem</dt><dd>3 de 4</dd></div>
+        </dl>
+        <section class="app-swap stock-main">
+          <div class="scene">
+            <div class="app-title in"><span>Pacote do contador</span><small>Um arquivo por competência</small></div>
+            <div class="zip-bar in" style="--i:1"><span class="zip-pick"><small>Competência</small><b>Novembro de 2026</b></span><em>Gerar pacote</em></div>
+            <div class="zip in" style="--i:2"><p class="zip-file"><i></i><b>contador-2026-11.zip</b><small>3.697 notas · 4 lojas</small></p>
+              <ul class="zip-tree" role="list"><li class="in" style="--i:3"><b>Loja Centro/</b><span>emitidas · 1.284 XML e PDF</span><span>recebidas · 162 XML e PDF</span></li><li class="in" style="--i:4"><b>Loja Norte/</b><span>emitidas · 842 XML e PDF</span><span>recebidas · 118 XML e PDF</span></li><li class="in" style="--i:5"><b>Loja Sul/</b><span>emitidas · 611 XML e PDF</span><span>recebidas · 97 XML e PDF</span></li><li class="in" style="--i:6"><b>Loja Oeste/</b><span>emitidas · 509 XML e PDF</span><span>recebidas · 74 XML e PDF</span></li><li class="in" style="--i:7"><b>LEIA-ME.csv</b><span>lista de todas as notas do pacote</span></li></ul></div>
+            <p class="note is-good in" style="--i:8">O lojista não precisa mais mandar XML por e-mail todo mês.</p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Notas contra o CNPJ da empresa</span><small>Radar XML · chegam sozinhas da SEFAZ</small></div>
+            <ul class="radar" role="list"><li class="in" style="--i:1"><div><b>Cimenteira Vale Sul</b><small>NF 48.213 · 11/12 · R$&nbsp;18.420</small></div><em class="is-ok">Lançada no recebimento</em><span class="files"><i>XML</i><i>DANFE</i></span></li><li class="in" style="--i:2"><div><b>Tubos Paraná</b><small>NF 9.877 · 11/12 · R$&nbsp;6.310</small></div><em class="is-ok">Lançada no recebimento</em><span class="files"><i>XML</i><i>DANFE</i></span></li><li class="in" style="--i:3"><div><b>Condutec Fios</b><small>NF 3.402 · 12/12 · R$&nbsp;7.560</small></div><em class="is-wait">Chegando com a carga</em><span class="files"><i>XML</i><i>DANFE</i></span></li><li class="in" style="--i:4"><div><b>Transportes Rota Sul</b><small>CT-e 15.880 · 12/12 · R$&nbsp;940</small></div><em class="is-warn">Ninguém lançou ainda</em><span class="files"><i>XML</i><i>DANFE</i></span></li></ul>
+            <p class="note is-warn in" style="--i:5">Uma nota emitida contra a empresa que ninguém lançou aparece aqui.</p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Cimento CP-II 50 kg</span><small>Cadastro tributário</small></div>
+            <dl class="tax in" style="--i:1"><div><dt>NCM</dt><dd>2523.29.10</dd></div><div><dt>CEST</dt><dd>04.001.00</dd></div><div><dt>Origem</dt><dd>0 · Nacional</dd></div><div><dt>ICMS</dt><dd>18%</dd></div><div><dt>IPI</dt><dd>0%</dd></div><div><dt>Carga tributária</dt><dd>26,4%</dd></div></dl>
+            <p class="tax-log in" style="--i:2"><i></i><span>Regras conferidas pelo iMendes em 12/12</span><small>ver log</small></p>
+            <section class="no-cest in" style="--i:3"><header><span>Produtos sem CEST</span><b>14</b></header><ul role="list"><li><span>Rejunte flexível 1 kg</span><small>NCM 3214.90.00</small><em>Corrigir</em></li><li><span>Disjuntor bipolar 40 A</span><small>NCM 8536.20.00</small><em>Corrigir</em></li><li><span>Manta asfáltica 3 mm</span><small>NCM 6807.10.00</small><em>Corrigir</em></li></ul></section>
+            <p class="note is-good in" style="--i:4">Cadastro certo, nota autorizada: o caixa não trava na hora de emitir.</p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Vendido x emitido por loja</span><small>Novembro</small></div>
+            <table class="check in" style="--i:1">
+              <thead><tr><th scope="col">Loja</th><th scope="col">Faturado</th><th scope="col">Emitido</th><th scope="col">Situação</th><th scope="col">Canc. / Inut. / Rej.</th></tr></thead>
+              <tbody><tr class="in" style="--i:2"><th scope="row">Loja Centro</th><td>R$&nbsp;612.300</td><td>R$&nbsp;612.300</td><td><em class="is-ok">Bate</em></td><td><b>4</b> / <b>0</b> / <b class="">0</b></td></tr><tr class="in" style="--i:3"><th scope="row">Loja Norte</th><td>R$&nbsp;401.850</td><td>R$&nbsp;401.850</td><td><em class="is-ok">Bate</em></td><td><b>2</b> / <b>1</b> / <b class="">0</b></td></tr><tr class="in" style="--i:4"><th scope="row">Loja Sul</th><td>R$&nbsp;288.420</td><td>R$&nbsp;284.910</td><td><em class="is-warn">Diferença R$&nbsp;3.510</em></td><td><b>1</b> / <b>0</b> / <b class="is-bad">2</b></td></tr><tr class="in" style="--i:5"><th scope="row">Loja Oeste</th><td>R$&nbsp;241.900</td><td>R$&nbsp;241.900</td><td><em class="is-ok">Bate</em></td><td><b>3</b> / <b>0</b> / <b class="">0</b></td></tr></tbody>
+            </table>
+            <p class="check-sum in" style="--i:6"><span><b>3 de 4</b> lojas fecham sem diferença</span><small>Loja Sul: 2 notas rejeitadas explicam a diferença</small></p>
+            <p class="note is-good in" style="--i:7">O fechamento do mês começa pela loja que precisa de atenção.</p>
+          </div>
+        </section>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="talk" aria-labelledby="talk-title">
+  <i class="roll-color" aria-hidden="true"></i>
+  <div>
+    <h2 id="talk-title">Veja o fiscal funcionando com <br>as notas da sua loja.</h2>
+    <div class="talk-go">
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <a class="btn btn-line" href="estoque-e-compras.html">Ver Estoque e compras</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="sistemas.html#tab-integracoes">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="pagina.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

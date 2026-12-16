@@ -1,0 +1,19 @@
+/* Blog: fundo branco, título fino e as capas mandando. */
+.blog{--tone:light;background:#fff;color:#171719}
+.blog-inner{max-width:calc(1320px + 2*var(--gutter));margin:0 auto;padding:150px var(--gutter) 140px}
+.blog h1{font:300 min(76px,6vw)/1 var(--display);letter-spacing:-.05em}
+.blog ul{display:grid;gap:56px 16px;margin:56px 0 0;padding:0;list-style:none}
+.blog-reads{grid-template-columns:repeat(2,minmax(0,1fr))}
+.blog-videos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.blog .blog-sub{margin-top:120px;font:300 40px/46px var(--display);letter-spacing:-.04em}
+.blog :focus-visible{outline-color:#171719}
+
+@media (max-width:880px){
+  .blog-inner{padding-block:118px 84px}
+  .blog h1{font-size:48px}
+  .blog ul{gap:40px 12px;margin-top:36px}
+  .blog .blog-sub{margin-top:76px;font-size:min(34px,7.8vw);line-height:1.15}
+}
+@media (max-width:640px){
+  .blog-reads,.blog-videos{grid-template-columns:minmax(0,1fr)}
+}

@@ -1,0 +1,37 @@
+/* Soluções em abas: medidas da seção de setores da referência. */
+.solutions{--tone:light;background:#fff;color:#171719;padding:120px var(--gutter)}
+.solutions h2{font:300 40px/46px var(--display);letter-spacing:-.04em;text-align:center}
+.sol-tabs{position:relative;display:flex;gap:2px;width:fit-content;max-width:100%;margin:34px auto 0;padding:4px;border-radius:99px;background:#f5f5f5;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
+.sol-tabs::-webkit-scrollbar{display:none}
+.sol-tabs button{position:relative;flex:none;height:35px;padding:0 16px;border-radius:99px;font:400 14px/1 var(--text);letter-spacing:-.04em;color:#666;white-space:nowrap;transition:color .25s}
+.sol-tabs [aria-selected=true]{color:#141414}
+.sol-tabs button:focus-visible{outline-offset:-2px;outline-color:#171719}
+.sol-thumb{position:absolute;top:4px;left:0;width:var(--w,0);height:35px;border-radius:99px;background:#fff;transform:translateX(var(--x,0))}
+.is-ready .sol-thumb{transition:transform .5s cubic-bezier(.22,1,.36,1),width .5s cubic-bezier(.22,1,.36,1)}
+
+.sol-stage{--tone:dark;position:relative;max-width:1200px;height:clamp(460px,50vw,600px);margin:48px auto 0;border-radius:12px;overflow:hidden;isolation:isolate;background:#14161a;touch-action:pan-y}
+.sol{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.sol.is-current,.sol.is-leaving{visibility:visible}
+.sol.is-current{z-index:1}
+.sol a{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:0 24px 44px;color:#fafafa;text-align:center;isolation:isolate}
+.sol a:focus-visible{outline-offset:-5px;border-radius:12px}
+.sol img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.sol a::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 26% at 50% 44%,rgba(0,0,0,.46),transparent),linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.1) 56%,rgba(0,0,0,.52) 82%,rgba(0,0,0,.62))}
+.sol h3{position:absolute;inset:44% 24px auto;transform:translateY(-50%);font:300 44px/52px var(--display);letter-spacing:-.04em;text-wrap:balance}
+.sol p{margin-top:auto;font:400 16px/24px var(--text);letter-spacing:-.02em;color:rgba(255,255,255,.9);text-wrap:balance}
+.sol .btn{height:36px;margin-top:16px;padding:0 14px;font-size:13px;font-weight:400}
+@media (hover:hover){.sol-tabs button:hover{color:#141414}.sol a:hover img{transform:scale(1.03)}.sol a:hover .btn{background:#e6e3de}}
+
+@media (max-width:880px){
+  .solutions{padding-block:84px}
+  .solutions h2{font-size:34px;line-height:39px}
+  .sol-tabs{margin-top:24px}
+  .sol-stage{margin-top:28px}
+  .sol h3{font-size:36px;line-height:42px}
+  .sol a{padding-bottom:32px}
+  .sol-vendas img{object-position:58% 50%}
+  .sol-obras img{object-position:40% 50%}
+  .sol-cobranca img{object-position:44% 50%}
+  .sol-rotas img{object-position:62% 50%}
+}
+@media (max-width:350px){.solutions h2{font-size:30px;line-height:35px}.sol h3{font-size:32px;line-height:38px}}

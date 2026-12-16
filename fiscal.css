@@ -1,0 +1,89 @@
+/* Azure Fiscal e contábil: as quatro cenas do painel. A moldura (menu, números do mês, painel) vem de compras.css
+   e a troca de cena de tela.css. Montado por azure-fotos/fiscal/montar.py. */
+@media (min-width:1101px){.tax-app{grid-template-columns:168px minmax(0,1fr)}}
+.tax-page em:is(.is-ok,.is-warn,.is-wait){display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-style:normal;font-size:12px;line-height:16px;white-space:nowrap}
+.tax-page em:is(.is-ok,.is-warn,.is-wait)::before{content:"";width:6px;height:6px;border-radius:50%;flex:none}
+.tax-page em.is-ok{background:color-mix(in srgb,var(--ok) 14%,#101114);color:#8fe6b6}
+.tax-page em.is-ok::before{background:var(--ok)}
+.tax-page em.is-warn{background:color-mix(in srgb,var(--warn) 14%,#101114);color:#f5d99a}
+.tax-page em.is-warn::before{background:var(--warn)}
+.tax-page em.is-wait{background:rgba(255,255,255,.06);color:#c9cbd0}
+.tax-page em.is-wait::before{background:#9a9da3}
+
+/* 1. Pacote do contador */
+.zip-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border-radius:9px;box-shadow:inset 0 0 0 1px var(--line)}
+.zip-pick{display:grid}
+.zip-pick b{font-weight:400;font-size:15px}
+.zip-bar em{padding:8px 14px;border-radius:8px;font-style:normal;font-size:13px;background:var(--hue);color:var(--hue-ink)}
+.zip{border-radius:10px;background:color-mix(in srgb,var(--hue) 7%,#101114);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hue) 26%,transparent);overflow:hidden}
+.zip-file{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);font-size:14px}
+.zip-file i{width:18px;height:22px;border-radius:3px;background:repeating-linear-gradient(var(--hue) 0 3px,color-mix(in srgb,var(--hue) 40%,#101114) 3px 6px);flex:none}
+.zip-file b{font-weight:500;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px}
+.zip-file small{margin-left:auto}
+.zip-tree{margin:0;padding:6px 12px 10px 40px;list-style:none}
+.zip-tree li{display:grid;grid-template-columns:110px 1fr 1fr;gap:10px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line);font-size:12px;color:#c9cbd0}
+.zip-tree li:first-child{border-top:0}
+.zip-tree b{font-weight:400;font-family:"IBM Plex Mono",ui-monospace,monospace;color:#f1f2f3}
+.zip-tree li:last-child{grid-template-columns:110px 1fr}
+
+/* 2. Radar XML */
+.radar{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.radar li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 12px;border-radius:9px;box-shadow:inset 0 0 0 1px var(--line)}
+.radar div{display:grid;font-size:13px}
+.radar b{font-weight:500}
+.files{display:flex;gap:4px}
+.files i{padding:3px 7px;border-radius:6px;font:400 11px/1 "IBM Plex Mono",ui-monospace,monospace;font-style:normal;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#d4d6da}
+
+/* 3. Cadastro tributário */
+.tax{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}
+.tax div{padding:9px 11px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--line)}
+.tax dt{font-size:11px;line-height:15px;color:var(--muted)}
+.tax dd{margin:3px 0 0;font:400 15px/1.2 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:-.02em}
+.tax-log{display:flex;align-items:center;gap:8px;font-size:12px;color:#c9cbd0}
+.tax-log i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.tax-log small{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+.no-cest{border-radius:10px;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.no-cest header{display:flex;justify-content:space-between;align-items:baseline;padding:9px 12px;background:rgba(255,255,255,.04);font-size:13px}
+.no-cest header b{font:300 22px/1 var(--display);color:#f5d99a}
+.no-cest ul{margin:0;padding:0;list-style:none}
+.no-cest li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:7px 12px;border-top:1px solid var(--line);font-size:13px}
+.no-cest small{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px}
+.no-cest em{font-style:normal;font-size:12px;color:var(--hue)}
+
+/* 4. Conferência por loja */
+.check{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.check th,.check td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.check thead th{font-weight:400;font-size:11px;color:var(--muted)}
+.check :is(th,td):first-child{text-align:left;padding-left:2px}
+.check tbody th{font-weight:400}
+.check td:nth-child(4){text-align:left}
+.check .is-bad{color:#ff8f80}
+.check td:last-child{color:var(--muted)}
+.check td:last-child b{font-weight:400;color:#f1f2f3}
+.check-sum{display:grid;gap:2px;padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--hue) 9%,#101114)}
+.check-sum span{font-size:14px}
+.check-sum b{font:300 24px/1 var(--display);letter-spacing:-.04em}
+
+@media (max-width:880px){
+  .roll[data-step="2"] .tax-app .stock-nav ul{transform:translateX(-150px)}
+  .roll[data-step="3"] .tax-app .stock-nav ul{transform:translateX(-230px)}
+  .zip-bar{padding:8px 10px}
+  .zip-tree{padding-left:12px}
+  .zip-tree li{grid-template-columns:1fr;gap:0}
+  .zip-tree li span:last-child{display:none}
+  .zip-tree li:last-child span{display:none}
+  .zip-file small{display:none}
+  .radar li{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}
+  .radar em{grid-column:1/-1;justify-self:start}
+  .radar .files{grid-row:1;grid-column:2}
+  .tax{grid-template-columns:1fr 1fr}
+  .tax div:nth-child(n+5){display:none}
+  .no-cest li{grid-template-columns:minmax(0,1fr) auto}
+  .no-cest small{display:none}
+  .check :is(th,td):nth-child(5){display:none}
+  .check :is(th,td):nth-child(2){display:none}
+  .check th,.check td{padding:8px 4px}
+}
+@media (max-width:880px) and (max-height:760px){
+  .radar li:nth-child(2),.no-cest li:last-child{display:none}
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vendas e PDV | Azure Sistemas</title>
+<meta name="description" content="Frente de caixa que vende até sem internet, com sugestão de venda, fase da obra do cliente, meta do vendedor e crédito na mesma tela.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="pagina.css">
+<link rel="stylesheet" href="demos.css">
+<link rel="stylesheet" href="tela.css">
+<link rel="stylesheet" href="vendas.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="https://www.youtube.com/@Construhub">
+    <span class="notice-text">construHUB Podcast: reforma tributária na prática</span>
+    <span class="notice-go">Assistir <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="sistemas.html#tab-integracoes">Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <a href="construhub.html">construHUB</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main class="pdv-page" style="--color:url(fundos/vendas.webp);--hue:#5fd4e6;--hue-ink:#041a1e">
+<section class="roll" data-step="0" aria-labelledby="page-title">
+  <div class="roll-stage">
+    <i class="roll-color" aria-hidden="true"></i>
+    <div class="roll-title">
+      <p class="mark"><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Vendas e PDV</span></p>
+      <h1 id="page-title">Frente de caixa rápida, <br>que vende até sem internet</h1>
+      <p>Sugestão de venda, fase da obra do cliente, meta do vendedor e crédito na mesma tela de venda.</p>
+    </div>
+    <ol class="roll-steps" role="list">
+      <li><h2>Um caixa que não para</h2><p>O caixa continua vendendo mesmo sem internet. As vendas ficam guardadas no próprio caixa e sobem para o sistema quando a conexão volta. Busca e fechamento rápidos, para não formar fila no balcão.</p></li>
+      <li><h2>O que mais esse cliente leva?</h2><p>Ao lado do carrinho, o vendedor vê o que costuma sair junto com o item e oferece na hora. É assim que o ticket médio sobe.</p></li>
+      <li><h2>Em que fase está a obra?</h2><p>Pelo que o cliente já comprou, o sistema deduz a fase da obra e mostra a próxima. Ao abrir o cliente no caixa, o vendedor já sabe o que oferecer.</p></li>
+      <li><h2>Como está o dia do vendedor?</h2><p>Uma barra no topo da tela mostra o vendido hoje contra a meta, o ritmo esperado e a previsão de fechamento. O vendedor sabe se está no ritmo sem o gerente precisar cobrar.</p></li>
+      <li><h2>Pode vender a prazo?</h2><p>Antes de confirmar o pedido, o caixa mostra o limite de crédito, o que o cliente já deve, se há negativação e o saldo de cashback, junto com as formas de pagamento.</p></li>
+    </ol>
+    <div class="win is-app is-pdv" aria-hidden="true">
+      <div class="win-head"><b>Caixa 02 · Loja Centro</b><span>Exemplo</span></div>
+      <div class="win-view"><div class="win-body"><div class="app pdv">
+        <div class="pdv-goal at-3">
+          <span>Júlia Sampaio</span>
+          <div class="pdv-goal-bar"><i style="--w:72%"></i><i class="pace" style="--x:65%"></i></div>
+          <b>72%</b><em>No ritmo</em>
+        </div>
+        <section class="pdv-cart">
+          <p class="pdv-who at-2 at-4"><small>Cliente</small><b>Construtora Horizonte</b><span>Obra Residencial Ipê</span></p>
+          <p class="pdv-find"><span>Buscar produto ou código</span><kbd>vergalhão</kbd></p>
+          <ul class="pdv-items" role="list"><li class="at-1"><span>Cimento CP-II 50 kg</span><small>20 × 39,90</small><b>798,00</b></li><li><span>Areia média, m³</span><small>2 × 145,00</small><b>290,00</b></li><li><span>Bloco de concreto 14×19×39</span><small>300 × 3,20</small><b>960,00</b></li><li><span>Argamassa AC-I 20 kg</span><small>10 × 12,90</small><b>129,00</b></li><li><span>Vergalhão CA-50 3/8", barra</span><small>10 × 42,90</small><b>429,00</b></li><li><span>Brita 1, m³</span><small>1 × 155,00</small><b>155,00</b></li><li><span>Impermeabilizante 18 L</span><small>1 × 189,90</small><b>189,90</b></li></ul>
+          <div class="pdv-sum at-4">
+            <p><span>7 itens</span><span>R$&nbsp;2.950,90</span></p>
+            <p><span>Cashback</span><span>−R$&nbsp;86,40</span></p>
+            <p class="is-total"><span>Total</span><b>R$&nbsp;2.864,50</b></p>
+          </div>
+          <p class="pdv-net at-0"><i></i><span class="net-off">Sem internet<span class="net-long"> · vendendo normalmente</span></span><span class="net-on">Conectado · Caixa 02</span><button type="button" tabindex="-1">Fechar venda</button></p>
+        </section>
+        <section class="app-swap pdv-side">
+          <div class="scene">
+            <div class="app-title in"><span>Vendas guardadas no caixa</span><small>Sem internet</small></div>
+            <p class="off-big in" style="--i:1"><b>4</b><span>vendas feitas desde que a internet caiu, contando esta</span></p>
+            <ul class="queue" role="list"><li class="in" style="--i:2"><span>14:31</span><span>4 itens</span><b>R$&nbsp;612,40</b></li><li class="in" style="--i:3"><span>14:38</span><span>2 itens</span><b>R$&nbsp;89,80</b></li><li class="in" style="--i:4"><span>14:44</span><span>7 itens</span><b>R$&nbsp;1.318,00</b></li><li class="in is-now" style="--i:5"><span>Agora</span><span>7 itens</span><b>R$&nbsp;2.950,90</b></li></ul>
+            <p class="note is-good in" style="--i:6">Sobem sozinhas para o sistema quando a conexão voltar.</p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Quem comprou cimento também levou</span></div>
+            <ul class="also" role="list"><li class="in" style="--i:1"><span>Cal hidratada CH-III 20 kg</span><b>R$&nbsp;18,90</b><em>+</em></li><li class="in" style="--i:2"><span>Aditivo plastificante 1 L</span><b>R$&nbsp;24,50</b><em>+</em></li><li class="in" style="--i:3"><span>Desempenadeira de aço</span><b>R$&nbsp;32,00</b><em>+</em></li></ul>
+            <dl class="ticket in" style="--i:4">
+              <div><dt>Ticket médio da loja</dt><dd>R$&nbsp;259</dd></div>
+              <div><dt>Média do mercado</dt><dd>R$&nbsp;241</dd></div>
+            </dl>
+            <p class="gain in" style="--i:5"><small>Oportunidade de faturamento</small><b>R$&nbsp;1,26&nbsp;mi</b></p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Obra Residencial Ipê</span><small>Pelo que já comprou</small></div>
+            <ol class="phases" role="list"><li class="is-done in" style="--i:1"><b>Fundação</b><small>Cimento, vergalhão e brita</small></li><li class="is-now in" style="--i:2"><b>Alvenaria</b><small>Blocos, argamassa e areia</small></li><li class="is-next in" style="--i:3"><b>Instalações</b><small>Tubos, conexões e fios</small></li><li class=" in" style="--i:4"><b>Acabamento</b><small>Piso, revestimento e tinta</small></li></ol>
+            <div class="next in" style="--i:5"><small>Próxima fase: oferecer agora</small><p><span>Tubo PVC 100 mm</span><span>Eletroduto</span><span>Caixa d'água</span><span>Fio 2,5 mm</span></p></div>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Júlia Sampaio · hoje</span><small>Atualiza a cada venda</small></div>
+            <p class="goal-big in" style="--i:1"><b>R$&nbsp;6.480</b><span>de R$&nbsp;9.000 · faltam R$&nbsp;2.520</span></p>
+            <dl class="goal-facts in" style="--i:2">
+              <div><dt>Ritmo esperado agora</dt><dd>65%</dd></div>
+              <div><dt>Previsão de fechamento</dt><dd>R$&nbsp;9.420</dd></div>
+            </dl>
+            <div class="hours in" style="--i:3">
+              <small>Vendido por hora</small>
+              <p><span style="--h:22%"><i></i><small>8h</small></span><span style="--h:50%"><i></i><small>9h</small></span><span style="--h:64%"><i></i><small>10h</small></span><span style="--h:44%"><i></i><small>11h</small></span><span style="--h:16%"><i></i><small>12h</small></span><span style="--h:37%"><i></i><small>13h</small></span><span style="--h:100%"><i></i><small>14h</small></span></p>
+            </div>
+            <div class="conv in" style="--i:4">
+              <small>Conversão de atendimentos em venda</small>
+              <p><span>Júlia, hoje</span><i style="--w:68%"></i><b>68%</b></p>
+              <p><span>Mercado</span><i style="--w:58%"></i><b>58%</b></p>
+            </div>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Construtora Horizonte</span><small>Antes de confirmar</small></div>
+            <div class="limit in" style="--i:1">
+              <p><span>Limite de crédito</span><b>R$&nbsp;20.000</b></p>
+              <div class="limit-bar"><i style="--w:73.00%"></i><i class="is-new" style="--x:73.00%;--w:14.75%"></i></div>
+              <p><small>Em aberto R$&nbsp;14.600 + esta venda</small><small>Sobram R$&nbsp;2.449,10</small></p>
+            </div>
+            <dl class="pay-facts in" style="--i:2">
+              <div><dt>Negativação</dt><dd class="is-clean">Nenhuma</dd></div>
+              <div><dt>Cashback</dt><dd>R$&nbsp;86,40</dd></div>
+            </dl>
+            <p class="pay-ways in" style="--i:3"><span>Crédito</span><span>Débito</span><span class="is-on">Boleto</span><span>Dinheiro</span><span>Crédito de cliente</span></p>
+            <p class="note is-good in" style="--i:4">Dentro do limite. Pode fechar a prazo.</p>
+          </div>
+        </section>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="talk" aria-labelledby="talk-title">
+  <i class="roll-color" aria-hidden="true"></i>
+  <div>
+    <h2 id="talk-title">Veja o caixa vendendo com <br>os produtos da sua loja.</h2>
+    <div class="talk-go">
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <a class="btn btn-line" href="estoque-e-compras.html">Ver Estoque e compras</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="sistemas.html#tab-integracoes">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="pagina.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

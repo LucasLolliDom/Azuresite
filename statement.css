@@ -1,0 +1,7 @@
+/* Frase grande: as palavras escurecem uma a uma conforme a rolagem, como na referência. */
+.statement{--tone:light;background:#fff;color:#4d4d4d;padding:clamp(150px,18vw,260px) var(--gutter)}
+.statement p{max-width:16em;margin:0 auto;font:300 44px/1.2 var(--display);letter-spacing:-.04em;text-align:center;text-wrap:balance}
+.statement b{font-weight:inherit;color:#000}
+@media (max-width:1240px){.statement p{font-size:40px}}
+@media (max-width:880px){.statement p{font-size:clamp(26px,5.2vw,36px);line-height:1.18}}
+@media (max-width:480px){.statement p{font-size:min(28px,7.2vw)}}

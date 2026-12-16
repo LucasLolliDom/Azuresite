@@ -1,0 +1,42 @@
+/* Janela que é uma tela inteira do sistema (Vendas e PDV, Estoque e compras).
+   A moldura da tela fica parada e preenchida; só o painel .app-swap troca de cena junto com o texto da esquerda.
+   pagina.js continua mandando: ele marca data-step no .roll, e aqui cada passo acende a sua cena e as partes .at-N.
+   Sem rolagem (movimento reduzido ou celular deitado), as cenas ficam uma embaixo da outra, todas à vista. */
+.is-app{--muted:#9a9da3;--line:rgba(255,255,255,.09);--panel:rgba(255,255,255,.035)}
+.is-app .win-head span{font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:-.02em}
+.is-app small{font-size:12px;line-height:16px;color:var(--muted)}
+.app{display:grid;min-height:0}
+.app-swap{position:relative;min-height:0}
+.app-swap>.scene+.scene{margin-top:28px}
+.app-card{border-radius:10px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line)}
+.app-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+.app-title small{white-space:nowrap}
+
+.is-rolling .is-app .win-view{display:flex;flex-direction:column}
+.is-rolling .is-app .win-body{flex:1;min-height:0;display:flex;flex-direction:column;transform:none}
+.is-rolling .is-app .app{flex:1}
+.is-rolling .app-swap>.scene{position:absolute;inset:0;min-height:0;margin:0;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .3s,transform .6s cubic-bezier(.22,1,.36,1),visibility 0s .3s}
+.roll[data-step="0"] .app-swap>.scene:nth-child(1),
+.roll[data-step="1"] .app-swap>.scene:nth-child(2),
+.roll[data-step="2"] .app-swap>.scene:nth-child(3),
+.roll[data-step="3"] .app-swap>.scene:nth-child(4),
+.roll[data-step="4"] .app-swap>.scene:nth-child(5){opacity:1;visibility:visible;transform:none;transition-delay:.05s}
+/* As linhas da cena entram em sequência cada vez que ela aparece. */
+.is-rolling .app-swap>.scene .in{opacity:0;transform:translateY(12px)}
+.roll[data-step="0"] .app-swap>.scene:nth-child(1) .in,
+.roll[data-step="1"] .app-swap>.scene:nth-child(2) .in,
+.roll[data-step="2"] .app-swap>.scene:nth-child(3) .in,
+.roll[data-step="3"] .app-swap>.scene:nth-child(4) .in,
+.roll[data-step="4"] .app-swap>.scene:nth-child(5) .in{opacity:1;transform:none}
+/* A parte fixa da tela que o passo explica ganha um contorno na cor da página. */
+.is-rolling .app [class*="at-"]{transition:box-shadow .4s,background-color .4s}
+.roll[data-step="0"] .app .at-0,
+.roll[data-step="1"] .app .at-1,
+.roll[data-step="2"] .app .at-2,
+.roll[data-step="3"] .app .at-3,
+.roll[data-step="4"] .app .at-4{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hue) 75%,transparent);background-color:color-mix(in srgb,var(--hue) 9%,#101114)}
+@media (prefers-reduced-motion:reduce){.is-rolling .app-swap>.scene,.is-rolling .app [class*="at-"]{transition:none}}
+
+/* Notebook pequeno e tablet deitado: a janela fica estreita, então sai o texto de apoio dos títulos */
+@media (max-width:1100px) and (min-width:881px){.app-title small{display:none}}

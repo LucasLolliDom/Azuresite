@@ -1,0 +1,71 @@
+/* Página Azure Sistemas: abertura azul (mesma malha da Ericka) e o mapa do sistema. */
+.is-system .ericka-bg{height:100%}
+.is-system .ericka-bg::after{background:linear-gradient(rgba(8,8,8,0) 46%,rgba(8,8,8,.6) 74%,#080808 97%)}
+.is-system .ericka-silk{background-image:url(sistemas/abertura.webp)}
+.is-system .ericka-grain{background-image:radial-gradient(44% 30% at 50% 47%,rgba(3,9,28,.55),transparent),url(ericka/grao.webp);background-size:auto,auto}
+.is-system h1{margin-top:26px;font-size:min(56px,4.3vw);line-height:1.07;letter-spacing:-.04em;color:#fafafa}
+.is-narrow{display:none}
+
+.map{background:#080808;color:#f5f5f5}
+.map-inner{max-width:calc(1320px + 2*var(--gutter));margin:0 auto;padding:140px var(--gutter);display:grid;grid-template-columns:minmax(0,40.2fr) minmax(0,59.8fr);column-gap:60px}
+/* O título encosta na metade de baixo e o texto na de cima: o conjunto fica no meio da altura do quadro. */
+.map h2{align-self:end;font:300 40px/46px var(--display);letter-spacing:-.04em}
+.map-frame{grid-column:2;grid-row:1/3;position:relative;display:grid;place-items:center;align-self:stretch;min-height:564px;padding:60px 12.5%;border-radius:8px;overflow:hidden;isolation:isolate}
+.map-silk{position:absolute;inset:0;z-index:-1;background:url(ericka/grao.webp),url(sistemas/mapa.webp) center/cover}
+
+/* O quadro escuro de vidro; a etiqueta de cima e as caixas são os botões. */
+.map-board{position:relative;width:100%;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;padding:60px 40px 44px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(9,11,16,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.map-board button{font:400 16px/24px var(--text);letter-spacing:-.03em;white-space:nowrap}
+.map-pill{position:absolute;top:-17px;left:50%;height:33px;padding:0 18px;border-radius:50px;transform:translateX(-50%);overflow:hidden;isolation:isolate;background:#161c28;color:rgba(255,255,255,.75);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:color .3s}
+.map-board .map-pill{font-size:14px;line-height:21px}
+.map-box{position:relative;grid-column:span 2;height:52px;padding:0 6px;border-radius:8px;overflow:hidden;isolation:isolate;background:rgba(0,0,0,.2);color:rgba(255,255,255,.66);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);transition:color .3s,background-color .3s}
+.map-box:nth-child(-n+3){grid-column:1/-1}
+.map-box:is(:nth-child(4),:nth-child(5)){grid-column:span 3}
+.map-board button:hover{color:#fff}
+.map-box:hover{background:rgba(255,255,255,.05)}
+/* O escolhido recebe a mesma seda azul do fundo. */
+.map-board button::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(10,32,84,.42),rgba(10,32,84,.42)),url(sistemas/mapa.webp) 70% 78%/520px;opacity:0;transition:opacity .4s}
+.map-board [aria-selected=true]{color:#fff}
+.map-board [aria-selected=true]::before{opacity:1}
+
+/* Uma luz dá a volta na borda de uma caixa por vez, na ordem em que elas aparecem. */
+@property --turn{syntax:"<angle>";inherits:false;initial-value:0deg}
+.map-box::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from var(--turn),transparent 62%,rgba(190,216,255,.95) 88%,transparent);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;pointer-events:none}
+.is-live .map-box::after{animation:map-turn 17.5s linear var(--wait,0s) infinite}
+.map-box:nth-child(3){--wait:2.5s}.map-box:nth-child(4){--wait:5s}.map-box:nth-child(5){--wait:7.5s}.map-box:nth-child(6){--wait:10s}.map-box:nth-child(7){--wait:12.5s}.map-box:nth-child(8){--wait:15s}
+@keyframes map-turn{0%{opacity:0;--turn:250deg}2.5%{opacity:1}12%{opacity:1}14.500%,100%{opacity:0;--turn:610deg}}
+
+/* Todos os textos ocupam o mesmo lugar, para a página não pular ao trocar. */
+.map-infos{align-self:start;display:grid;margin-top:56px}
+.map-info{grid-area:1/1;visibility:hidden;opacity:0;transform:translateY(8px);transition:opacity .15s,transform 0s .15s,visibility 0s .15s}
+.map-info.is-current{visibility:visible;opacity:1;transform:none;transition:opacity .4s .12s,transform .5s .12s cubic-bezier(.22,1,.36,1),visibility 0s}
+.map h3{font:300 28px/32px var(--display);letter-spacing:-.04em}
+.map-info>p{margin-top:14px;max-width:22.5em;text-wrap:balance;font-size:16px;line-height:24px;letter-spacing:-.02em;color:rgba(255,255,255,.62)}
+.map-seals{margin-top:32px}
+.map-seals p{font-size:12px;line-height:16px;letter-spacing:-.01em;color:rgba(255,255,255,.55)}
+.map-seals ul{display:flex;gap:36px;margin:16px 0 0;padding:0;list-style:none}
+.map-seals li{display:grid;justify-items:center;gap:10px;font-size:13px;line-height:17px;letter-spacing:-.01em;color:rgba(255,255,255,.75)}
+.map-seals svg{width:58px;height:58px;color:#7f8ea9}
+.map-seals text{font:700 14px/1 Georgia,"Times New Roman",serif}
+
+@media (max-width:1240px){.map-inner{column-gap:40px;padding-block:110px}.map-frame{padding-inline:7%}.map-board{padding-inline:24px}.map h2{font-size:36px;line-height:42px}}
+@media (max-width:1040px){.map-board{padding-inline:16px}.map-board button{font-size:14px}.map-frame{padding-inline:5%}.map h2{font-size:30px;line-height:36px}}
+/* Em pé: título, mapa e o texto da parte escolhida logo abaixo. */
+@media (max-width:880px){
+  .is-system h1{margin-top:20px;font-size:min(42px,8.1vw);line-height:1.14}
+  .map-inner{grid-template-columns:minmax(0,1fr);padding-block:80px}
+  .map h2{font-size:min(34px,7.6vw);line-height:1.15}
+  .map-frame{grid-column:1;grid-row:auto;min-height:0;margin-top:32px;padding:56px min(60px,7%) 44px}
+  .map-board{gap:8px;padding:40px 14px 16px}
+  .map-infos{margin-top:36px}
+  .map h3{font-size:26px}
+}
+@media (max-width:430px){.map-board .map-box{font-size:13px;letter-spacing:-.035em}.map-board{padding-inline:10px;gap:7px}}
+@media (max-width:365px){.map-info>p{font-size:15px;line-height:23px}.map-frame{padding-inline:12px}.map-board .map-box{font-size:12px}}
+@media (max-width:700px){.is-narrow{display:inline}}
+/* "Entender melhor": leva do módulo para a página dele. */
+.map-more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:15px;line-height:20px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.map-more svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.map-more:hover svg,.map-more:focus-visible svg{transform:translateX(4px)}
+.map-more:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+.map-info .map-more+.map-seals{margin-top:28px}

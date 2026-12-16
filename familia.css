@@ -1,0 +1,47 @@
+/* A família Azure: quatro cartões, cada um com a sua cor. O da página aberta não aparece. */
+.family{background:#080808;color:#fff}
+.family-inner{max-width:calc(1320px + 2*var(--gutter));margin:0 auto;padding:120px var(--gutter) 140px}
+.family h2{font:300 40px/46px var(--display);letter-spacing:-.04em}
+.family ul{--tall:430px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:72px 0 0;padding:0;list-style:none}
+.kin{container-type:inline-size;position:relative;height:var(--tall);display:flex;flex-direction:column;align-items:center;padding:0 12px 24px;border-radius:8px;overflow:hidden;isolation:isolate;text-align:center}
+.kin-color{position:absolute;inset:0;z-index:-1;background:var(--color) center/cover no-repeat;transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+.kin::before{content:"";position:absolute;inset:0;z-index:-1;background:url(ericka/grao.webp);opacity:.8}
+.kin::after{content:"";position:absolute;inset:50% 0 0;z-index:-1;background:linear-gradient(transparent,rgba(8,8,8,.3) 50%,rgba(8,8,8,.22))}
+.kin h3{position:absolute;inset:40% 0 auto;display:flex;align-items:baseline;justify-content:center;gap:.3em;transform:translateY(-50%);font:300 clamp(15px,9.2cqw,23px)/1.2 var(--display);letter-spacing:-.045em}
+.kin h3 svg{width:3.48em;height:.456em;fill:currentColor}
+.kin h3.is-whole{font-size:clamp(18px,11.2cqw,28px)}
+.kin p{max-width:232px;margin-top:auto;font-size:14px;line-height:20px;letter-spacing:-.02em;text-wrap:balance}
+.kin .btn{height:36px;margin-top:14px;padding:0 16px;font-size:14px;letter-spacing:-.02em}
+.kin .btn::after{content:"";position:absolute;inset:0}
+.kin .btn:active{transform:none}
+@container (max-width:200px){
+  .kin p{font-size:13px;line-height:18px}
+  .kin .btn{height:32px;margin-top:12px;padding:0 14px;font-size:13px}
+}
+@media (hover:hover){.kin:hover .kin-color{transform:scale(1.07)}}
+
+@media (max-width:1240px){
+  .family-inner{padding-block:100px}
+  .family h2{font-size:36px;line-height:42px}
+  .family ul{--tall:clamp(330px,37vw,410px);gap:12px;margin-top:56px}
+  .kin{padding:0 8px 18px}
+}
+/* No celular, dois em cima e dois embaixo. */
+@media (max-width:880px){
+  .family-inner{padding-block:80px}
+  .family h2{font-size:min(34px,7.6vw);line-height:1.15}
+  .family ul{margin-top:40px}
+}
+@media (max-width:760px){.family ul{--tall:300px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media (max-width:370px){.family ul{--tall:390px}}
+
+/* Na página inicial, sobre o branco e logo depois da abertura. */
+.family.is-light{--tone:light;background:#fff;color:#393939}
+.is-light .family-inner{padding-block:96px 0}
+.is-light h2{font-size:min(34px,3.5vw);line-height:1.2;letter-spacing:-.035em;color:#171719}
+.is-light ul{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:48px}
+.is-light .kin{--tone:dark;color:#fff}
+@media (max-width:880px){.is-light .family-inner{padding-top:64px}.is-light h2{font-size:min(32px,6.9vw);text-wrap:balance}.is-light ul{margin-top:32px}}
+/* São cinco: no tablet e no celular o primeiro ocupa a linha toda. */
+@media (max-width:1000px){.is-light ul{grid-template-columns:repeat(4,minmax(0,1fr))}.is-light .kin:first-child{grid-column:1/-1}}
+@media (max-width:760px){.is-light ul{grid-template-columns:repeat(2,minmax(0,1fr))}}

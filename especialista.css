@@ -1,0 +1,27 @@
+/* O que é um FDE: as três palavras, e os três jeitos de adotar IA. */
+.words{--tone:light;background:#fff;color:#171719}
+.words dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:64px 0 0}
+.words dl div{padding-top:24px;border-top:1px solid #171719}
+.words dt{font-size:17px;line-height:25px;letter-spacing:-.02em}
+.words dt span{display:block;margin-bottom:46px;font:300 min(68px,5vw)/1 var(--display);letter-spacing:-.055em}
+.words dd{max-width:22em;margin:6px 0 0;font-size:17px;line-height:25px;letter-spacing:-.02em;color:#5c5c5c;text-wrap:pretty}
+.ways{background:#080808;color:#fff}
+.ways ul{margin:64px 0 0;padding:0;list-style:none}
+.ways li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,4fr);gap:30px;align-items:baseline;padding:28px 0;border-top:1px solid rgba(255,255,255,.2)}
+.ways h3{font:300 30px/1.15 var(--display);letter-spacing:-.04em}
+.ways p{font-size:17px;line-height:25px;letter-spacing:-.02em;text-wrap:pretty}
+.ways li:not(.is-ours){color:rgba(255,255,255,.62)}
+/* O jeito da Azure é o único aceso, com o fundo da abertura. */
+.ways .is-ours{position:relative;align-items:end;margin:0 -32px;padding:90px 32px 32px;border:0;border-radius:12px;overflow:hidden;isolation:isolate}
+.ways .is-ours::before{content:"";position:absolute;inset:0;z-index:-1;background:url(ericka/grao.webp),linear-gradient(rgba(8,8,8,.2),rgba(8,8,8,.62)),var(--color) center/cover}
+.ways .is-ours h3{font-size:min(56px,4.3vw);line-height:1}
+@media (max-width:880px){
+  .words dl{grid-template-columns:minmax(0,1fr);gap:34px;margin-top:40px}
+  .words dt span{margin-bottom:14px;font-size:46px}
+  .ways ul{margin-top:36px}
+  .ways li{grid-template-columns:minmax(0,1fr);gap:8px;padding:22px 0}
+  .ways h3{font-size:25px}
+  .ways p{font-size:16px;line-height:23px}
+  .ways .is-ours{margin:0 -12px;padding:80px 20px 24px}
+  .ways .is-ours h3{font-size:42px}
+}

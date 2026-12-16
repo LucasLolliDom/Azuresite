@@ -1,0 +1,170 @@
+/* Azure Financeiro: as quatro cenas da janela (título, limite de crédito, montagem do demonstrativo,
+   resultado) e o painel claro do fim. Montado por azure-fotos/financeiro/montar.py. */
+.fin-page{--mono:"IBM Plex Mono",ui-monospace,monospace;--stop:#ff6a5c;--muted:#9a9da3;--line:rgba(255,255,255,.1)}
+.is-fin .win-head span{font-family:var(--mono);letter-spacing:-.02em}
+.is-rolling .is-fin .scene:first-child{justify-content:flex-start}
+.is-fin small{font-size:12px;line-height:16px;color:var(--muted)}
+
+/* 1. Novo título e a ficha dele */
+.bill-new header{display:flex;justify-content:space-between;align-items:center}
+.bill-new header small{font-family:var(--mono);font-size:11px}
+.seg{display:inline-flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.07)}
+.seg i{padding:5px 13px;border-radius:999px;font-style:normal;font-size:13px;line-height:18px;color:#a5a8ae}
+.seg .is-on{background:#f1f2f3;color:#101114}
+.bill-sum{display:grid;grid-template-columns:1.3fr 1.2fr .8fr;gap:16px;margin-top:18px}
+.bill-sum b{display:block;margin-top:3px;font:300 22px/1.15 var(--display);letter-spacing:-.04em;white-space:nowrap}
+.bill-sum p:first-child b{font-size:30px;line-height:26px}
+.bill-tags{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.bill-tags div{padding:10px 13px;border-radius:8px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.bill-tags dt{font:400 11px/1.3 var(--mono);letter-spacing:-.02em;color:var(--muted)}
+.bill-tags dd{margin:3px 0 0;font-size:15px;line-height:20px}
+
+/* 2. Limite de crédito: o que já deve, o que a venda nova pede e o que passa do limite.
+   O sistema só avisa (não bloqueia), por isso a cor de aviso e não a de erro. */
+.credit,.credit-sale{--stop:#f0b64a}
+.credit-who b{display:block;margin-top:4px;font:300 30px/1.1 var(--display);letter-spacing:-.045em}
+.credit header{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
+.credit header b{font:300 26px/1 var(--display);letter-spacing:-.04em}
+.credit-bar{position:relative;height:30px;margin:16px 11% 0 0;border-radius:6px;background:rgba(255,255,255,.06)}
+.credit-bar::after{content:"";position:absolute;left:100%;top:-7px;bottom:-7px;width:2px;margin-left:-1px;background:#fff}
+.credit-used,.credit-new,.credit-over{position:absolute;top:0;bottom:0;transform-origin:0 50%}
+.credit-used{left:0;width:var(--w);border-radius:6px 0 0 6px;background:rgba(255,255,255,.38)}
+.credit-new{left:var(--x);right:0;background:repeating-linear-gradient(135deg,var(--stop) 0 5px,color-mix(in srgb,var(--stop) 55%,#101114) 5px 10px)}
+.credit-over{left:100%;width:9%;border-radius:0 6px 6px 0;background:var(--stop)}
+.credit footer{display:flex;justify-content:space-between;margin:12px 11% 0 0;font-size:13px;color:var(--muted)}
+.credit-sale{display:flex;justify-content:space-between;align-items:baseline;padding:13px 16px;border-radius:8px;background:color-mix(in srgb,var(--stop) 12%,#101114);font-size:15px}
+.credit-sale b{font:300 26px/1 var(--display);letter-spacing:-.04em}
+.is-rolling .credit-new,.is-rolling .credit-over{transform:scaleX(0);transition:transform .8s cubic-bezier(.22,1,.36,1) .5s}
+.is-rolling .credit-over{transition-delay:1.15s}
+.is-rolling .is-on .credit-new,.is-rolling .is-on .credit-over{transform:none}
+
+/* 3. Cada categoria entra numa linha do demonstrativo */
+.dre-map header,.dre-map li{display:grid;grid-template-columns:1fr 34px 1fr;gap:12px;align-items:center}
+.dre-map header{padding-bottom:8px;font:400 11px/1.3 var(--mono);letter-spacing:-.02em;color:var(--muted)}
+.dre-map header span:last-child{grid-column:3}
+.dre-map ul{margin:0;padding:0;list-style:none}
+.dre-map li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:20px}
+.dre-map i{position:relative;height:1px;background:rgba(255,255,255,.35)}
+.dre-map i::after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border:solid rgba(255,255,255,.6);border-width:1px 1px 0 0;transform:rotate(45deg)}
+.dre-map b{justify-self:start;padding:4px 11px;border-radius:999px;font-weight:400;font-size:14px;background:color-mix(in srgb,var(--hue) 20%,#101114);color:#eceeff}
+
+/* 4 e painel: o demonstrativo de resultado */
+.dre{width:100%;border-collapse:collapse;font-size:14px;line-height:19px;font-variant-numeric:tabular-nums}
+.dre caption{padding-bottom:10px;text-align:left;font:400 11px/1.3 var(--mono);letter-spacing:-.02em;color:var(--muted)}
+.dre th{padding:7px 0;text-align:left;font-weight:400}
+.dre td{padding:7px 0 7px 16px;text-align:right;white-space:nowrap}
+.dre td:last-child{width:58px;color:var(--muted)}
+.dre .is-minus th{padding-left:14px;color:var(--muted)}
+.dre :is(.is-sum,.is-total) :is(th,td){border-top:1px solid var(--line);font-weight:500}
+.dre .is-total :is(th,td){border-top-width:2px;border-top-color:currentColor;font-weight:600;font-size:15px}
+.reports p{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.reports span{padding:5px 11px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);font-size:13px;line-height:18px}
+
+/* O painel claro: sério, com cara de sistema, diferente do painel escuro da página Sistemas */
+.fin{position:relative;isolation:isolate;overflow:hidden;padding:130px var(--gutter);background:#080808;color:#fafafa}
+.fin-inner{max-width:1320px;margin:0 auto}
+.fin-title{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px}
+.fin-title h2{font:300 min(56px,4.3vw)/1.07 var(--display);letter-spacing:-.045em}
+.fin-title p{max-width:24em;font-size:18px;line-height:25px;letter-spacing:-.025em;color:rgba(255,255,255,.84);text-wrap:balance}
+.fin-app{--ink:#171719;--soft:#6b6e75;--faint:#8a8d93;--rule:#e8e8e5;--brand:#4b4fc9;--late:#d93f2f;
+  border-radius:16px;overflow:hidden;background:#f4f4f2;color:var(--ink);font-size:13px;line-height:18px;letter-spacing:-.01em;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 40px 120px rgba(0,0,0,.5)}
+.fin-top{display:flex;align-items:center;gap:32px;height:56px;padding:0 24px;background:#fff;border-bottom:1px solid var(--rule)}
+.fin-top strong{font-size:15px;font-weight:600}
+.fin-top nav{display:flex;gap:22px;height:100%}
+.fin-top nav span{display:flex;align-items:center;color:var(--soft)}
+.fin-top nav .is-on{color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+.fin-top p{display:flex;gap:8px;margin-left:auto}
+.fin-top p span{padding:6px 12px;border-radius:999px;box-shadow:inset 0 0 0 1px #dcdcd8;color:var(--ink)}
+.fin-top p span::after{content:"";display:inline-block;width:5px;height:5px;margin:0 0 3px 9px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.fin-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border-bottom:1px solid var(--rule)}
+.fin-kpis div{padding:20px 24px;background:#fff}
+.fin-kpis small{font-size:12px;color:var(--soft)}
+.fin-kpis b{display:block;margin:6px 0 2px;font:300 30px/1.1 var(--display);letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.fin-kpis span{font-size:12px;color:var(--faint)}
+.fin-kpis .is-late small::before{content:"";display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%;background:var(--late)}
+.fin-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;padding:16px}
+.fin-card{padding:20px 22px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1px var(--rule)}
+.fin-card header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
+.fin-card h3{font-size:14px;font-weight:600}
+.fin-card header span{font-size:12px;color:var(--faint)}
+.fin-foot{padding:0 24px 16px;font-size:11px;color:var(--faint)}
+
+.flow-key{display:flex;gap:18px;font-size:12px;color:var(--soft)}
+.flow-key span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:2px;vertical-align:-1px}
+.flow-key .k-line::before{height:2px;vertical-align:3px;background:var(--brand)}
+.flow-key .k-in::before{background:var(--brand);opacity:.8}
+.flow-key .k-out::before{background:#b4b6bd}
+.flow-chart{display:block;width:100%;height:auto;margin-top:8px;overflow:visible}
+.flow-chart text{font-size:11px;fill:var(--faint)}
+.flow-grid line{stroke:#ececea}
+.flow-grid text{text-anchor:end}
+.flow-line{fill:none;stroke:var(--brand);stroke-width:2;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.flow-low{fill:#fff;stroke:var(--ink);stroke-width:2}
+.flow-chart .flow-note{fill:var(--ink);font-size:11.5px;font-weight:500}
+.flow-chart .flow-sub{fill:var(--soft)}
+.flow-bars .is-in{fill:var(--brand);opacity:.8}
+.flow-bars .is-out{fill:#b4b6bd}
+.flow-bars rect{transform-box:fill-box;transform-origin:50% 100%}
+.flow-bars .is-out{transform-origin:50% 0}
+
+.dre.is-light{--muted:var(--faint);--line:var(--rule)}
+.dre.is-light .is-total :is(th,td){border-top-color:var(--ink)}
+
+.fin-due ul,.fin-cc ul{margin:0;padding:0;list-style:none}
+.fin-due li{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #f0f0ee}
+.fin-due time{font-size:12px;color:var(--faint)}
+.fin-due p b{display:block;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fin-due p span{font-size:12px;color:var(--faint)}
+.fin-due em{padding:3px 9px;border-radius:999px;font-style:normal;font-size:11px;line-height:16px;white-space:nowrap}
+.due-pagar{background:#f1f1ef;color:#55585f}
+.due-receber{background:#eceefe;color:#3b3fae}
+.fin-due strong{min-width:96px;text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.fin-cc li{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 0}
+.fin-cc i{position:relative;height:10px;border-radius:5px;background:#efeff3;overflow:hidden}
+.fin-cc i::before{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--w)*100%);border-radius:5px;background:var(--brand);transform-origin:0 50%}
+.fin-cc b{font-weight:500;font-variant-numeric:tabular-nums}
+
+/* Com JavaScript, o painel se desenha quando aparece na tela (financeiro.js). */
+.fin-app.is-anim .flow-line{transition:stroke-dashoffset 1.6s cubic-bezier(.4,0,.2,1) .2s}
+.fin-app.is-anim .flow-low,.fin-app.is-anim .flow-note{transition:opacity .6s 1.4s}
+.fin-app.is-anim .flow-bars rect{transition:transform .7s cubic-bezier(.22,1,.36,1) calc(var(--i)*25ms + .3s)}
+.fin-app.is-anim .fin-cc i::before{transition:transform 1s cubic-bezier(.22,1,.36,1) .4s}
+.fin-app.is-anim:not(.is-seen) .flow-line{stroke-dashoffset:1}
+.fin-app.is-anim:not(.is-seen) :is(.flow-low,.flow-note){opacity:0}
+.fin-app.is-anim:not(.is-seen) .flow-bars rect,.fin-app.is-anim:not(.is-seen) .fin-cc i::before{transform:scaleY(0)}
+.fin-app.is-anim:not(.is-seen) .fin-cc i::before{transform:scaleX(0)}
+
+@media (max-width:1100px){
+  .fin-grid{grid-template-columns:minmax(0,1fr)}
+  .fin-title{display:block}.fin-title p{margin-top:16px}
+  .fin-title h2{font-size:42px}
+}
+@media (max-width:760px){
+  .fin{padding:90px 16px}
+  .fin-title h2{font-size:34px}
+  .fin-top{gap:16px;padding:0 16px}
+  .fin-top nav span:not(.is-on),.fin-top p span:last-child{display:none}
+  .fin-kpis{grid-template-columns:1fr 1fr}
+  .fin-kpis div{padding:14px 16px}.fin-kpis b{font-size:23px}
+  .fin-grid{padding:10px;gap:10px}.fin-card{padding:16px}
+  .fin-due li{grid-template-columns:40px minmax(0,1fr) auto}.fin-due em{display:none}
+  .fin-due strong{min-width:0}
+  .flow-chart text,.flow-chart .flow-note{font-size:21px}
+  .flow-key{flex-wrap:wrap;gap:6px 14px}
+  .dre td:last-child{display:none}
+}
+@media (max-width:880px){
+  .bill-sum{grid-template-columns:1fr 1fr}.bill-sum p:last-child{display:none}
+}
+@media (max-height:780px),(max-width:880px){
+  .bill-sum{margin-top:12px}.bill-sum p:first-child b{font-size:24px}.bill-sum b{font-size:18px}
+  .bill-tags div{padding:7px 11px}.bill-tags dd{font-size:14px}
+  .credit-who b{font-size:24px}.credit-bar{height:22px;margin-top:10px}
+  .dre-map li{padding:6px 0;font-size:14px}.dre-map b{font-size:13px;padding:3px 9px}
+  .dre th,.dre td{padding-top:4px;padding-bottom:4px}
+}
+@media (max-width:880px) and (max-height:760px){
+  .bill-sum p:last-child{display:none}.bill-sum{grid-template-columns:1fr 1fr}
+  .bill-tags{gap:5px}.bill-tags div{padding:5px 9px}
+  .reports span{padding:3px 8px;font-size:12px}
+}

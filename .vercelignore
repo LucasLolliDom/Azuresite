@@ -1,0 +1,9 @@
+lab.html
+*.md
+raw/
+folha*.jpg
+*percurso*.jpg
+*.py
+.scrollcraft.json
+.env*
+.gitignore

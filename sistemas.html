@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Azure Sistemas | O sistema de gestão da loja de construção</title>
+<meta name="description" content="Vendas, estoque, compras, financeiro, fiscal e entregas da loja de material de construção em um sistema só.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="ericka.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="sistemas.css">
+<link rel="stylesheet" href="painel.css">
+<link rel="stylesheet" href="moldado.css">
+<link rel="stylesheet" href="familia.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="https://www.youtube.com/@Construhub">
+    <span class="notice-text">construHUB Podcast: reforma tributária na prática</span>
+    <span class="notice-go">Assistir <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="sistemas.html#tab-integracoes">Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <a href="construhub.html">construHUB</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main>
+<div class="ericka-stage is-system" id="ericka-stage">
+  <div class="ericka-bg" aria-hidden="true"><i class="ericka-silk"></i><i class="ericka-grain"></i></div>
+  <section class="ericka" id="ericka" aria-labelledby="system-title">
+    <div class="ericka-field" id="ericka-field" aria-hidden="true" data-words="Orçamento|Compras|Cobrança e Pix|Rotas|Nota fiscal|Preço|Boletos|Carga|Custo|Caixa"></div>
+    <div class="ericka-core">
+      <p class="ericka-logo" role="img" aria-label="Azure Sistemas">
+        <svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg>
+        <span class="ericka-name">Sistemas</span>
+      </p>
+      <h1 id="system-title">Toda a gestão <br class="is-narrow">da sua loja <br>em um único sistema.</h1>
+    </div>
+  </section>
+</div>
+
+<section class="map" id="mapa" aria-labelledby="map-title">
+  <div class="map-inner">
+    <h2 id="map-title">Tudo o que a loja precisa<br>para rodar todo dia</h2>
+    <div class="map-frame">
+      <i class="map-silk" aria-hidden="true"></i>
+      <div class="map-board" role="tablist" aria-label="Partes do sistema">
+        <button class="map-pill" type="button" role="tab" id="tab-seguranca" aria-controls="mod-seguranca" aria-selected="true"><span>Segurança e governança</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-vendas" aria-controls="mod-vendas" aria-selected="false" tabindex="-1"><span>Vendas e PDV</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-estoque" aria-controls="mod-estoque" aria-selected="false" tabindex="-1"><span>Estoque e compras</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-financeiro" aria-controls="mod-financeiro" aria-selected="false" tabindex="-1"><span>Financeiro</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-fiscal" aria-controls="mod-fiscal" aria-selected="false" tabindex="-1"><span>Fiscal e contábil</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-entregas" aria-controls="mod-entregas" aria-selected="false" tabindex="-1"><span>Entregas</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-integracoes" aria-controls="mod-integracoes" aria-selected="false" tabindex="-1"><span>Integrações</span></button>
+        <button class="map-box" type="button" role="tab" id="tab-ia" aria-controls="mod-ia" aria-selected="false" tabindex="-1"><span>Ericka IA</span></button>
+      </div>
+    </div>
+    <div class="map-infos">
+        <div class="map-info is-current" id="mod-seguranca" role="tabpanel" aria-labelledby="tab-seguranca" tabindex="0">
+          <h3>Segurança e governança</h3>
+          <p>Dados em data center da Equinix, com firewall, proteção contra ataques e cópia diária de segurança no Rio de Janeiro.</p>
+          <a class="map-more" href="seguranca.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <div class="map-seals">
+            <p>Certificações da Equinix</p>
+            <ul role="list">
+              <li><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="21"/><path d="M14 5.500C17 11 31 11 34 5.500M14 42.500C17 37 31 37 34 42.500M15 14.500c1-4.500 4-9 9-11.500 5 2.500 8 7 9 11.500M15 33.500c1 4.500 4 9 9 11.500 5-2.500 8-7 9-11.500"/></g><text x="24" y="29.300" text-anchor="middle" fill="currentColor">ISO</text></svg>ISO 27001</li>
+              <li><svg viewBox="0 0 48 48" aria-hidden="true"><clipPath id="seal-half"><path d="M24 3 5 9v14c0 11 8 18 19 22Z"/></clipPath><path d="M24 3 43 9v14c0 11-8 18-19 22Z" fill="currentColor"/><path d="M0 12 24-12M0 18 24-6M0 24 24 0M0 30 24 6M0 36 24 12M0 42 24 18M0 48 24 24M0 54 24 30M0 60 24 36M0 66 24 42" clip-path="url(#seal-half)" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>SOC 2 Type II</li>
+            </ul>
+          </div>
+        </div>
+        <div class="map-info" id="mod-vendas" role="tabpanel" aria-labelledby="tab-vendas" tabindex="0">
+          <h3>Vendas e PDV</h3>
+          <p>Preço, estoque e crédito do cliente na mesma tela, e orçamento que vira pedido sem ninguém redigitar nada.</p>
+          <a class="map-more" href="vendas.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="map-info" id="mod-estoque" role="tabpanel" aria-labelledby="tab-estoque" tabindex="0">
+          <h3>Estoque e compras</h3>
+          <p>Mostra o que gira, o que vai faltar e o que está parado, e sugere a compra pelo que realmente saiu da loja.</p>
+          <a class="map-more" href="estoque-e-compras.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="map-info" id="mod-financeiro" role="tabpanel" aria-labelledby="tab-financeiro" tabindex="0">
+          <h3>Financeiro</h3>
+          <p>Contas e caixa na mesma base da venda, com cobrança no WhatsApp e baixa automática do que cai no banco.</p>
+          <a class="map-more" href="financeiro.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="map-info" id="mod-fiscal" role="tabpanel" aria-labelledby="tab-fiscal" tabindex="0">
+          <h3>Fiscal e contábil</h3>
+          <p>O imposto fica no cadastro do produto, a nota sai junto com a venda e o contador recebe os arquivos prontos.</p>
+          <a class="map-more" href="fiscal-e-contabil.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="map-info" id="mod-entregas" role="tabpanel" aria-labelledby="tab-entregas" tabindex="0">
+          <h3>Entregas</h3>
+          <p>Carga dividida entre os veículos, rota do dia calculada e cada entrega confirmada pelo celular, com foto.</p>
+          <a class="map-more" href="entregas-e-rotas.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="map-info" id="mod-integracoes" role="tabpanel" aria-labelledby="tab-integracoes" tabindex="0">
+          <h3>Integrações</h3>
+          <p>Marketplaces, loja virtual, bancos e WhatsApp em um cadastro só, com o estoque baixando sozinho a cada pedido.</p>
+        </div>
+        <div class="map-info" id="mod-ia" role="tabpanel" aria-labelledby="tab-ia" tabindex="0">
+          <h3>Ericka IA</h3>
+          <p>A Ericka responde com os dados da loja, a IA atende no WhatsApp 24 horas e o Radar compara os seus preços.</p>
+          <a class="map-more" href="ericka.html">Entender melhor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="live" id="painel" aria-labelledby="live-title">
+  <div class="live-stage">
+    <i class="live-color" aria-hidden="true"></i>
+    <div class="live-title">
+      <h2 id="live-title">A loja inteira <br>em uma tela.</h2>
+      <p>Venda, meta, caixa e entrega, <br>atualizados o dia todo.</p>
+    </div>
+    <p class="sr-only">Exemplo do painel do sistema: venda do dia e do mês comparada com a meta, formas de pagamento, rentabilidade, metas por vendedor, despacho, ticket médio e conta corrente.</p>
+    <div class="panel" aria-hidden="true">
+      <div class="panel-rail"><i class=is-on><svg viewBox="0 0 20 20"><path d="M3 9.500 10 4l7 5.500V17H3Z"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M10 3v7h7a7 7 0 1 1-7-7Z"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M4 6.500 10 3l6 3.500v7L10 17l-6-3.500ZM4 6.500l6 3.500 6-3.500M10 10v7"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M2.500 4H5l2 9h8l1.500-6.500H5.600M8 16.500h.01M14 16.500h.01"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5ZM8 9h4M8 12.500h4"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M2.500 6H12v8H2.500ZM12 9h3l2.500 2.500V14H12M6 16.500h.01M14.500 16.500h.01"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M10 3v14M13.500 6H8.300a2.200 2.200 0 0 0 0 4.500h3.400a2.200 2.200 0 0 1 0 4.500H6"/></svg></i><i><svg viewBox="0 0 20 20"><path d="M3 16.500h14M4 13l4-4 3 2.500L16.500 6"/></svg></i></div>
+      <div class="panel-main">
+        <div class="panel-head">
+          <div><strong>Painel da loja</strong><span>Atualiza a cada 5 minutos. Números de exemplo.</span></div>
+          <p><span>Todas as lojas</span><span>Hoje</span><span>Metas</span></p>
+        </div>
+        <div class="panel-view"><div class="panel-body">
+        <div class="cells cells-top">
+          <div class="cell cell-goal"><h4>Hoje e a meta do dia<em class="tag tag-ok">No ritmo</em></h4><div class="goal"><div class="ring "><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40"/><circle class="ring-on" cx="50" cy="50" r="40" style="--to:103.0"/></svg><b>59%</b></div><div><strong data-count="46280">R$ 46.280</strong><span>Meta de <b>R$ 78.000</b></span></div></div><dl><div><dt>Previsão de fechamento</dt><dd>R$ 81.900</dd></div><div><dt>Ritmo esperado agora</dt><dd>57%</dd></div><div><dt>Média de segunda</dt><dd>R$ 74.350</dd></div></dl></div>
+          <div class="cell cell-goal"><h4>Mês e a meta do mês<em class="tag tag-ok">No ritmo</em></h4><div class="goal"><div class="ring "><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40"/><circle class="ring-on" cx="50" cy="50" r="40" style="--to:98.0"/></svg><b>61%</b></div><div><strong data-count="1284600">R$ 1.284.600</strong><span>Meta de <b>R$ 2.100.000</b></span></div></div><dl><div><dt>Previsão de fechamento</dt><dd>R$ 2.141.000</dd></div><div><dt>Dias de venda</dt><dd>15 de 25</dd></div><div><dt>Falta por dia de venda</dt><dd>R$ 81.540</dd></div></dl></div>
+          <div class="cell cell-pay"><h4>Formas de pagamento</h4><div class="pay"><span>Débito</span><i class="bar" style="--w:1.000"></i><b>R$ 14.910</b></div><div class="pay"><span>Crédito</span><i class="bar" style="--w:0.848"></i><b>R$ 12.640</b></div><div class="pay"><span>Pix</span><i class="bar" style="--w:0.685"></i><b>R$ 10.220</b></div><div class="pay"><span>Boleto</span><i class="bar" style="--w:0.347"></i><b>R$ 5.180</b></div><div class="pay"><span>Dinheiro</span><i class="bar" style="--w:0.144"></i><b>R$ 2.140</b></div><div class="pay"><span>Crediário</span><i class="bar" style="--w:0.080"></i><b>R$ 1.190</b></div></div>
+          <div class="cell cell-rate"><h4>Rentabilidade</h4><div class="rate"><div><span>Hoje</span><strong>41,8%</strong><span>Mercado 35,6%</span><em class="tag tag-ok">▲ 6,2 pontos</em></div><div class="ring ring-lilac"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40"/><circle class="ring-on" cx="50" cy="50" r="40" style="--to:153.3"/></svg><b>39%<small>mês</small></b></div></div><dl><div><dt>Entrega</dt><dd>42,9%</dd></div><div><dt>Retira</dt><dd>40,7%</dd></div></dl></div>
+          <div class="cell cell-rate"><h4>Conversão</h4><div class="rate"><div><span>Hoje</span><strong>61%</strong><span>Mercado 58%</span><em class="tag tag-ok">▲ 3 pontos</em></div><div class="ring ring-lilac"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40"/><circle class="ring-on" cx="50" cy="50" r="40" style="--to:103.0"/></svg><b>59%<small>mês</small></b></div></div><dl><div><dt>Orçamentos</dt><dd>214</dd></div><div><dt>Vendas</dt><dd>131</dd></div></dl></div>
+        </div>
+        <div class="cells"><div class="cell cell-team">
+            <h4>Metas por vendedor<span class="switch"><i>No mês</i><i class="is-on">No dia</i></span></h4>
+            <div class="row row-head"><span>Vendedor</span><span>Hoje</span><span></span><span class="month-head">Mês</span><span class="month-rate"></span><span>Situação</span></div>
+            <div class="row">
+              <span class="who"><i>CM</i>Carla Menezes</span>
+              <span class="meter"><small>R$ 8.120<u>R$ 9.000</u></small><i class="bar" style="--w:0.9"></i></span>
+              <b>90%</b>
+              <span class="meter meter-month"><small>R$ 178.400<u>R$ 240.000</u></small><i class="bar" style="--w:0.74"></i></span>
+              <b class="month-rate">74%</b>
+              <em class="tag tag-ok">acima do ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>DP</i>Diego Prates</span>
+              <span class="meter"><small>R$ 7.340<u>R$ 9.000</u></small><i class="bar" style="--w:0.82"></i></span>
+              <b>82%</b>
+              <span class="meter meter-month"><small>R$ 163.900<u>R$ 240.000</u></small><i class="bar" style="--w:0.68"></i></span>
+              <b class="month-rate">68%</b>
+              <em class="tag tag-ok">acima do ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>JS</i>Júlia Sampaio</span>
+              <span class="meter"><small>R$ 6.480<u>R$ 9.000</u></small><i class="bar" style="--w:0.72"></i></span>
+              <b>72%</b>
+              <span class="meter meter-month"><small>R$ 152.300<u>R$ 240.000</u></small><i class="bar" style="--w:0.63"></i></span>
+              <b class="month-rate">63%</b>
+              <em class="tag tag-mid">no ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>RC</i>Rafael Couto</span>
+              <span class="meter"><small>R$ 5.860<u>R$ 9.000</u></small><i class="bar" style="--w:0.65"></i></span>
+              <b>65%</b>
+              <span class="meter meter-month"><small>R$ 149.800<u>R$ 240.000</u></small><i class="bar" style="--w:0.62"></i></span>
+              <b class="month-rate">62%</b>
+              <em class="tag tag-mid">no ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>BT</i>Bianca Teles</span>
+              <span class="meter"><small>R$ 3.420<u>R$ 6.000</u></small><i class="bar" style="--w:0.57"></i></span>
+              <b>57%</b>
+              <span class="meter meter-month"><small>R$ 112.600<u>R$ 165.000</u></small><i class="bar" style="--w:0.68"></i></span>
+              <b class="month-rate">68%</b>
+              <em class="tag tag-ok">acima do ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>OL</i>Otávio Leme</span>
+              <span class="meter"><small>R$ 4.910<u>R$ 9.000</u></small><i class="bar" style="--w:0.55"></i></span>
+              <b>55%</b>
+              <span class="meter meter-month"><small>R$ 131.600<u>R$ 240.000</u></small><i class="bar" style="--w:0.55"></i></span>
+              <b class="month-rate">55%</b>
+              <em class="tag tag-mid">no ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>SR</i>Sílvia Rocha</span>
+              <span class="meter"><small>R$ 2.880<u>R$ 6.000</u></small><i class="bar" style="--w:0.48"></i></span>
+              <b>48%</b>
+              <span class="meter meter-month"><small>R$ 104.300<u>R$ 165.000</u></small><i class="bar" style="--w:0.63"></i></span>
+              <b class="month-rate">63%</b>
+              <em class="tag tag-mid">no ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>CB</i>Caio Bastos</span>
+              <span class="meter"><small>R$ 3.970<u>R$ 9.000</u></small><i class="bar" style="--w:0.44"></i></span>
+              <b>44%</b>
+              <span class="meter meter-month"><small>R$ 118.200<u>R$ 240.000</u></small><i class="bar" style="--w:0.49"></i></span>
+              <b class="month-rate">49%</b>
+              <em class="tag tag-low">abaixo do ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>LP</i>Lívia Prado</span>
+              <span class="meter"><small>R$ 2.060<u>R$ 6.000</u></small><i class="bar" style="--w:0.34"></i></span>
+              <b>34%</b>
+              <span class="meter meter-month"><small>R$ 96.100<u>R$ 165.000</u></small><i class="bar" style="--w:0.58"></i></span>
+              <b class="month-rate">58%</b>
+              <em class="tag tag-mid">no ritmo</em>
+            </div>
+            <div class="row">
+              <span class="who"><i>MD</i>Murilo Dantas</span>
+              <span class="meter"><small>R$ 1.240<u>R$ 6.000</u></small><i class="bar" style="--w:0.21"></i></span>
+              <b>21%</b>
+              <span class="meter meter-month"><small>R$ 77.400<u>R$ 165.000</u></small><i class="bar" style="--w:0.47"></i></span>
+              <b class="month-rate">47%</b>
+              <em class="tag tag-low">abaixo do ritmo</em>
+            </div>
+        </div></div>
+        <div class="cells cells-foot">
+          <div class="cell cell-week"><h4>Últimos 7 dias</h4><div class="week"><span><small>71 mil</small><i style="--h:0.807"></i>Seg</span><span><small>84 mil</small><i style="--h:0.955"></i>Ter</span><span><small>66 mil</small><i style="--h:0.750"></i>Qua</span><span><small>88 mil</small><i style="--h:1.000"></i>Qui</span><span><small>74 mil</small><i style="--h:0.841"></i>Sex</span><span><small>69 mil</small><i style="--h:0.784"></i>Sáb</span><span class=is-today><small>46 mil</small><i style="--h:0.523"></i>Hoje</span></div></div>
+          <div class="cell cell-split"><h4>Despacho do mês</h4><div class="split"><div class="ring"><svg viewBox="0 0 100 100"><circle class="slice" cx="50" cy="50" r="40" pathLength="100" style="--color:#4dbfdc;--len:43.2;--at:-0.0"/><circle class="slice" cx="50" cy="50" r="40" pathLength="100" style="--color:#f0a35c;--len:18.5;--at:-44.2"/><circle class="slice" cx="50" cy="50" r="40" pathLength="100" style="--color:#b493ea;--len:35.3;--at:-63.7"/></svg><b>44%<small>entrega</small></b></div><dl><div><dt><i style="background:#4dbfdc"></i>Entrega</dt><dd>44,2%</dd></div><div><dt><i style="background:#f0a35c"></i>Retira depois</dt><dd>19,5%</dd></div><div><dt><i style="background:#b493ea"></i>Retira na hora</dt><dd>36,3%</dd></div></dl></div></div>
+          <div class="cell cell-ticket"><h4>Ticket médio</h4><strong>R$ 268</strong><span>Mercado R$ 241</span><em class="tag tag-ok">▲ 11,2% acima</em></div>
+          <div class="cell cell-cash"><h4>Conta corrente</h4><dl><div><dt>Vendas novas</dt><dd>R$ 5.210</dd></div><div><dt>A faturar</dt><dd>R$ 248.930</dd></div><div><dt>A receber</dt><dd>R$ 137.480</dd></div><div><dt>A pagar</dt><dd>R$ 58.215</dd></div></dl></div>
+          <div class="cell cell-chance"><h4>Oportunidades</h4><strong>R$ 864.200</strong><span>Clientes para chamar hoje</span><em class="open">Ver sugestões</em></div>
+        </div>
+        </div></div>
+      </div>
+      <div class="panel-help"><p>Faltam <b>R$ 31.720</b> para a meta de hoje.</p><img src="sistemas/ericka.webp" width="160" height="160" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="shape" aria-labelledby="shape-title">
+  <div class="shape-inner">
+    <div class="shape-head">
+      <h2 id="shape-title">Um sistema moldado <br>para a sua operação.</h2>
+      <p>Cada loja compra, vende e entrega de um jeito. O Azure nasceu dentro desse setor e acompanha o seu, do balcão ao caminhão.</p>
+    </div>
+    <ul class="shape-grid" role="list">
+      <li class="shape-card">
+        <div class="art" aria-hidden="true">
+          <div class="hub"><svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M22 20C30 20 25 50 33 50"/><path d="M22 50C30 50 25 50 33 50"/><path d="M22 80C30 80 25 50 33 50"/><path d="M67 50C75 50 70 20 78 20"/><path d="M67 50C75 50 70 50 78 50"/><path d="M67 50C75 50 70 80 78 80"/><path class="pulse" d="M22 20C30 20 25 50 33 50" style="--i:0"/><path class="pulse" d="M22 50C30 50 25 50 33 50" style="--i:1"/><path class="pulse" d="M22 80C30 80 25 50 33 50" style="--i:2"/><path class="pulse" d="M67 50C75 50 70 20 78 20" style="--i:3"/><path class="pulse" d="M67 50C75 50 70 50 78 50" style="--i:4"/><path class="pulse" d="M67 50C75 50 70 80 78 80" style="--i:5"/></svg>
+            <span class="node is-left row-1"><svg viewBox="0 0 20 20"><path d="M4 4h12v9H9l-3.500 3v-3H4Z"/></svg><b>WhatsApp</b></span><span class="node is-left row-2"><svg viewBox="0 0 20 20"><path d="M3.500 8 5 3.500h10L16.500 8M4.500 8.500V16.500h11V8.500M3.500 8a2.200 2.200 0 0 0 4.300 0 2.200 2.200 0 0 0 4.400 0 2.200 2.200 0 0 0 4.300 0"/></svg><b>Balcão</b></span><span class="node is-left row-3"><svg viewBox="0 0 20 20"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM3 10h14M10 3c5 4.500 5 9.500 0 14M10 3c-5 4.500-5 9.500 0 14"/></svg><b>Loja virtual</b></span>
+            <div class="hub-core"><p><svg viewBox="0 0 1024 134"><use href="#azure-mark"/></svg>Sistemas</p><div><i>Vendas</i><i>Estoque</i><i>Financeiro</i><i>Fiscal</i></div></div>
+            <span class="node is-right row-1"><svg viewBox="0 0 20 20"><path d="M3 7.500 10 3.500l7 4ZM5 8v6M8.300 8v6M11.700 8v6M15 8v6M3 16.500h14"/></svg><b>Banco</b></span><span class="node is-right row-2"><svg viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5ZM8 9h4M8 12.500h4"/></svg><b>Contador</b></span><span class="node is-right row-3"><svg viewBox="0 0 20 20"><path d="M2.500 6H12v8H2.500ZM12 9h3l2.500 2.500V14H12M6 16.500h.01M14.500 16.500h.01"/></svg><b>Entrega</b></span>
+          </div>
+        </div>
+        <h3>Tudo conversa entre si</h3>
+        <p>O pedido do balcão, do WhatsApp e da loja virtual cai no mesmo estoque, no mesmo caixa e na mesma nota.</p>
+      </li>
+      <li class="shape-card">
+        <div class="art" aria-hidden="true">
+          <div class="sheet radar">
+            <p class="sheet-top"><b>Cimento CP II 50 kg</b><em class="swap"><i class="tag tag-low">6,9% acima</i><i class="tag tag-ok">1,4% abaixo</i></em></p>
+            <div class="box"><p class="pair"><span>Seu preço de compra</span><span>Centenas de lojas</span></p>
+              <p class="price swap"><i>R$ 38,90</i><i>R$ 35,90</i></p>
+              <div class="scale"><i class="scale-mid"></i><i class="scale-me"></i></div>
+              <p class="pair"><span>R$ 31,90</span><span>Média R$ 36,40</span><span>R$ 41,20</span></p></div>
+            <p class="ghost"><b>Argamassa AC-III 20 kg</b><span>na média</span></p>
+            <p class="ghost"><b>Tubo PVC 100 mm</b><span>2,1% abaixo</span></p>
+          </div>
+        </div>
+        <h3>Preço comparado todo dia</h3>
+        <p>O Radar mostra quanto centenas de lojas pagam pelo mesmo produto, antes de você fechar a compra.</p>
+      </li>
+      <li class="shape-card">
+        <div class="art" aria-hidden="true">
+          <div class="stock">
+            <p class="tabs"><i class="is-on">Vai faltar</i><i>Parado</i><i>Mais vendidos</i></p>
+            <div class="box"><p class="item" style="--i:0"><i class="dot"></i><b>Cimento CP II</b><span class="tag">3 dias</span><span class="buy">160 sacos</span><i class="toggle"></i></p><p class="item" style="--i:1"><i class="dot"></i><b>Argamassa AC-III</b><span class="tag">4 dias</span><span class="buy">80 sacos</span><i class="toggle"></i></p></div>
+            <div class="box is-second"><p class="item" style="--i:2"><i class="dot"></i><b>Telha 2,44 m</b><span class="tag">6 dias</span><span class="buy">120 peças</span><i class="toggle"></i></p><p class="item" style="--i:3"><i class="dot"></i><b>Tubo 100 mm</b><span class="tag">7 dias</span><span class="buy">60 barras</span><i class="toggle"></i></p></div>
+            <div class="box is-third"><p class="item" style="--i:4"><i class="dot"></i><b>Tinta 18 L</b><span class="tag">9 dias</span><span class="buy">24 latas</span><i class="toggle"></i></p></div>
+          </div>
+        </div>
+        <h3>Compra na medida certa</h3>
+        <p>O sistema avisa o que vai faltar e o que está parado, e sugere a compra pelo que realmente saiu.</p>
+      </li>
+      <li class="shape-card">
+        <div class="art" aria-hidden="true">
+          <div class="sheet charge">
+            <p class="sheet-top"><b>Parcela de R$ 1.840</b><em class="tag tag-ok paid">Paga</em></p>
+            <ol class="box"><li style="--i:0"><i class="mark"><svg class="tick" viewBox="0 0 16 16"><path d="m3.500 8.500 3 3 6-7"/></svg></i><b>Lembrete no WhatsApp</b><span>3 dias antes</span></li><li style="--i:1"><i class="mark"><svg class="tick" viewBox="0 0 16 16"><path d="m3.500 8.500 3 3 6-7"/></svg></i><b>Boleto e Pix enviados</b><span>no vencimento</span></li><li style="--i:2"><i class="mark"><svg class="tick" viewBox="0 0 16 16"><path d="m3.500 8.500 3 3 6-7"/></svg></i><b>Pagamento caiu no banco</b><span>09:42</span></li><li style="--i:3"><i class="mark"><svg class="tick" viewBox="0 0 16 16"><path d="m3.500 8.500 3 3 6-7"/></svg></i><b>Baixa feita sozinha</b><span>09:42</span></li></ol>
+          </div>
+        </div>
+        <h3>Cobrança que anda sozinha</h3>
+        <p>O cliente recebe o lembrete no WhatsApp, paga, e a conta dele é baixada sem ninguém conferir extrato.</p>
+      </li>
+      <li class="shape-card">
+        <div class="art" aria-hidden="true">
+          <div class="sheet route">
+            <p class="sheet-top"><b>Rota da tarde</b><em class="tag tag-ok">4 entregas</em></p>
+            <svg class="route-map" viewBox="0 0 426 180"><g class="streets"><path d="M0 40h426M0 88h426M0 136h426M70 0v180M150 0v180M240 0v180M330 0v180M0 170 190 0M220 180 426 20"/></g>
+              <path class="route-base" d="M34 150C70 150 66 108 104 108S150 62 196 62s46 58 92 58 52-76 104-76"/><path class="route-on" d="M34 150C70 150 66 108 104 108S150 62 196 62s46 58 92 58 52-76 104-76" pathLength="100"/>
+              <g class="stops"><circle cx="34" cy="150" r="6"/><circle cx="104" cy="108" r="6"/><circle cx="196" cy="62" r="6"/><circle cx="288" cy="120" r="6"/><circle cx="392" cy="44" r="6"/></g>
+              <g class="truck" style="offset-path:path('M34 150C70 150 66 108 104 108S150 62 196 62s46 58 92 58 52-76 104-76')"><circle r="13"/><path d="M-7-4.500H1.500V4H-7ZM1.500-1.500H5L7.500 1.200V4H1.500"/></g></svg>
+            <p class="done"><svg class="tick" viewBox="0 0 16 16"><path d="m3.500 8.500 3 3 6-7"/></svg><b>Entregue com foto</b><span>Rua das Palmeiras, 210</span></p>
+          </div>
+        </div>
+        <h3>Entrega com rota e foto</h3>
+        <p>A carga é dividida entre os caminhões, a rota sai pronta e o motorista registra a entrega no celular.</p>
+      </li>
+      <li class="shape-card">
+        <div class="art" aria-hidden="true">
+          <div class="sheet talk">
+            <p class="sheet-top"><img src="sistemas/ericka.webp" width="160" height="160" alt="" loading="lazy"><b>Ericka</b><em class="tag tag-blue">Respondendo</em></p>
+            <p class="ask"><span>Quanto vendemos hoje?</span></p>
+            <div class="box"><div class="ring"><svg viewBox="0 0 100 100"><circle class="slice" cx="50" cy="50" r="38" pathLength="100" style="--color:#4d9bff;--len:60.0;--at:0.0"/><circle class="slice" cx="50" cy="50" r="38" pathLength="100" style="--color:#a9cdff;--len:23.5;--at:-60.8"/><circle class="slice" cx="50" cy="50" r="38" pathLength="100" style="--color:#b99bf5;--len:14.1;--at:-85.1"/></svg><b><small>Hoje</small>46 mil</b></div>
+              <dl><div><dt><i style="background:#4d9bff"></i>Balcão</dt><dd>R$ 28.140</dd></div><div><dt><i style="background:#a9cdff"></i>WhatsApp</dt><dd>R$ 11.260</dd></div><div><dt><i style="background:#b99bf5"></i>Obra</dt><dd>R$ 6.880</dd></div></dl></div>
+          </div>
+        </div>
+        <h3>A Ericka responde na hora</h3>
+        <p>Pergunte como você falaria com alguém da equipe e receba o número da sua loja.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="gains" aria-labelledby="gains-title">
+  <div class="gains-inner">
+    <h2 id="gains-title">O que isso muda na sua loja</h2>
+    <ul role="list">
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M22 4l-7 7m0-5.500V11h5.500M4 22l7-7m0 5.500V15H5.500"/></svg><h3>Tudo em um lugar só</h3><p>Chega de juntar planilha, caderno e um sistema para cada coisa.</p></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2.500 13C5 8 8.800 5.500 13 5.500S21 8 23.500 13C21 18 17.200 20.500 13 20.500S5 18 2.500 13ZM13 9.500a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7Z"/></svg><h3>Você enxerga tudo</h3><p>Saiba quanto vendeu, quem vendeu e quanto sobrou, sem ter que perguntar.</p></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2.500 7.500 9.500 14l4-4 9 8.500M22.500 12v6.500H16"/></svg><h3>Menos dinheiro parado</h3><p>Compre o que gira e pare de encher o depósito com o que não sai.</p></li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2.800 22 6v7.500c0 5-4 8.200-9 9.800-5-1.600-9-4.800-9-9.800V6ZM9 12.800l3 3 5-5.500"/></svg><h3>O balcão não para</h3><p>Se a internet cair, a venda no balcão continua.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="family" aria-labelledby="family-title">
+  <div class="family-inner">
+    <h2 id="family-title">Um jeito novo de trabalhar,<br>em uma plataforma só</h2>
+    <ul role="list">
+      <li class="kin">
+        <i class="kin-color" style="--color:url(ericka/fundo.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Ericka</span></h3>
+        <p>A inteligência que responde com os dados da sua loja.</p>
+        <a class="btn btn-solid" href="ericka.html" aria-label="Conhecer: Azure Ericka">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/construhub.webp)" aria-hidden="true"></i>
+        <h3 class="is-whole">construHUB</h3>
+        <p>Veja as vantagens e cadastre-se no ecossistema.</p>
+        <a class="btn btn-solid" href="construhub.html" aria-label="Conhecer: construHUB">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/dados.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Dados</span></h3>
+        <p>Seu preço, seu custo e sua margem ao lado do mercado.</p>
+        <a class="btn btn-solid" href="dados.html" aria-label="Conhecer: Azure Dados">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/agentes.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Agentes</span></h3>
+        <p>Um agente personalizado que automatiza o que a sua empresa quiser.</p>
+        <a class="btn btn-solid" href="agentes.html" aria-label="Conhecer: Azure Agentes">Conhecer</a>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="sistemas.html#tab-integracoes">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="ericka.js"></script>
+<script src="map.js"></script>
+<script src="painel.js"></script>
+<script src="moldado.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

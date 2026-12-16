@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Estoque e compras | Azure Sistemas</title>
+<meta name="description" content="Compra sugerida pelo estoque ideal, dias de estoque por produto, cotação com aprovação, nota que entra sem digitação e transferência entre lojas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="pagina.css">
+<link rel="stylesheet" href="demos.css">
+<link rel="stylesheet" href="tela.css">
+<link rel="stylesheet" href="compras.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="https://www.youtube.com/@Construhub">
+    <span class="notice-text">construHUB Podcast: reforma tributária na prática</span>
+    <span class="notice-go">Assistir <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="sistemas.html#tab-integracoes">Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <a href="construhub.html">construHUB</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main class="stock-page" style="--color:url(fundos/estoque.webp);--hue:#f2b25c;--hue-ink:#1f1404">
+<section class="roll" data-step="0" aria-labelledby="page-title">
+  <div class="roll-stage">
+    <i class="roll-color" aria-hidden="true"></i>
+    <div class="roll-title">
+      <p class="mark"><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Estoque e compras</span></p>
+      <h1 id="page-title">Estoque na medida certa <br>e compras sem retrabalho</h1>
+      <p>Compra sugerida pelo estoque ideal, dias de estoque por produto, cotação com aprovação e nota que entra sem digitação.</p>
+    </div>
+    <ol class="roll-steps" role="list">
+      <li><h2>O que comprar hoje?</h2><p>Pelo estoque ideal e pela previsão de venda, o sistema monta a lista do que comprar, separada por fornecedor e com a quantidade sugerida. Nem falta produto na venda, nem sobra dinheiro parado.</p></li>
+      <li><h2>Onde falta e onde sobra?</h2><p>Os dias de estoque mostram quanto tempo de venda cada produto ainda cobre. Do outro lado, os itens sem venda mostram quanto dinheiro está parado na prateleira.</p></li>
+      <li><h2>Quem precisa aprovar?</h2><p>Da solicitação à cotação eletrônica e ao pedido de compra, cada etapa é liberada por quem você definir, com assinatura eletrônica. A tela mostra o que está esperando aprovação ou resposta de fornecedor.</p></li>
+      <li><h2>A nota entra sozinha</h2><p>O Radar XML recebe as notas que a SEFAZ distribui para o CNPJ da empresa e a tela de recebimento compara o recebido com o comprado. Se uma loja precisa de um produto que sobra em outra, a transferência entre filiais acompanha cada etapa.</p></li>
+    </ol>
+    <div class="win is-app is-stock" aria-hidden="true">
+      <div class="win-head"><b>Estoque e compras</b><span>Exemplo</span></div>
+      <div class="win-view"><div class="win-body"><div class="app stock">
+        <nav class="stock-nav"><ul role="list"><li class="at-0">Compra sugerida</li><li class="at-1">Dias de estoque</li><li class="at-2">Cotações</li><li class="at-3">Recebimento</li><li class="at-3">Transferências</li></ul><p><small>Lojas</small><span>Todas (4)</span></p></nav>
+        <dl class="stock-kpis">
+          <div class="at-0"><dt>Para comprar hoje</dt><dd>18 itens</dd></div>
+          <div class="at-1"><dt>Acaba em 7 dias</dt><dd>12 itens</dd></div>
+          <div class="at-1"><dt>Parado há 90 dias</dt><dd>R$&nbsp;48.300</dd></div>
+          <div class="at-2"><dt>Esperando alguém</dt><dd>3 compras</dd></div>
+        </dl>
+        <section class="app-swap stock-main">
+          <div class="scene">
+            <div class="app-title in"><span>O que comprar hoje</span><small>Pelo estoque ideal e pela previsão de venda</small></div>
+            <p class="buy-head in"><span>Produto</span><span>Tem</span><span>Ideal</span><span>Comprar</span></p>
+            <section class="buy in" style="--i:1"><header><b>Cimenteira Vale Sul</b><span>R$&nbsp;16.420</span><em>Gerar pedido</em></header><ul role="list"><li><span>Cimento CP-II 50 kg</span><small>140 sc</small><small>600 sc</small><b>460 sc</b></li><li><span>Argamassa AC-I 20 kg</span><small>80 sc</small><small>300 sc</small><b>220 sc</b></li></ul></section><section class="buy in" style="--i:2"><header><b>Tubos Paraná</b><span>R$&nbsp;3.516</span><em>Gerar pedido</em></header><ul role="list"><li><span>Tubo PVC esgoto 100 mm</span><small>12 br</small><small>60 br</small><b>48 br</b></li><li><span>Joelho 90° 100 mm</span><small>30 un</small><small>150 un</small><b>120 un</b></li></ul></section><section class="buy in" style="--i:3"><header><b>Condutec Fios</b><span>R$&nbsp;6.426</span><em>Gerar pedido</em></header><ul role="list"><li><span>Fio flexível 2,5 mm, rolo 100 m</span><small>6 rl</small><small>40 rl</small><b>34 rl</b></li></ul></section>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Quantos dias de venda o estoque cobre</span><small>Por produto e por fornecedor</small></div>
+            <section class="days in" style="--i:1"><header><span>Acabando</span><small>0 a 30 dias</small></header><ul role="list"><li><span>Cimento CP-II 50 kg</span><i style="--w:10.0%"></i><b>3 dias</b></li><li><span>Fio flexível 2,5 mm</span><i style="--w:13.3%"></i><b>4 dias</b></li><li><span>Tubo PVC esgoto 100 mm</span><i style="--w:16.7%"></i><b>5 dias</b></li><li><span>Argamassa AC-I 20 kg</span><i style="--w:20.0%"></i><b>6 dias</b></li><li><span>Areia média, m³</span><i style="--w:26.7%"></i><b>8 dias</b></li></ul></section>
+            <section class="stuck in" style="--i:2"><header><span>Parados</span><small>R$&nbsp;18.230 em estoque sem girar</small></header><ul role="list"><li><span>Porcelanato 60×60 Bege Areia</span><small>sem venda há 142 dias</small><b>R$&nbsp;9.840</b></li><li><span>Tinta acrílica 18 L, Verde Musgo</span><small>sem venda há 96 dias</small><b>R$&nbsp;5.120</b></li><li><span>Torneira gourmet inox</span><small>sem venda há 118 dias</small><b>R$&nbsp;3.270</b></li></ul></section>
+            <p class="note is-warn in" style="--i:3">Onde falta e onde sobra dinheiro, na mesma tela.</p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Compras em andamento</span><small>Quem precisa agir</small></div>
+            <ol class="stages in" style="--i:1" role="list"><li>Solicitação</li><li>Cotação eletrônica</li><li>Pedido de compra</li></ol>
+            <ul class="queue-buy" role="list"><li class="in" style="--i:2"><span class="flow-at" data-at="0"><i></i><i></i><i></i></span><div><b>Solicitação 482</b><small>Cimento e argamassa</small></div><p><span>Esperando aprovação</span><em>Carlos, compras</em></p></li><li class="in" style="--i:3"><span class="flow-at" data-at="1"><i></i><i></i><i></i></span><div><b>Cotação 219</b><small>Tubos e conexões</small></div><p><span>2 de 3 fornecedores responderam</span><em>Reenviar e-mail ao 3º</em></p></li><li class="in" style="--i:4"><span class="flow-at" data-at="2"><i></i><i></i><i></i></span><div><b>Pedido 1.034</b><small>Fios e cabos</small></div><p><span>Esperando assinatura eletrônica</span><em>Ana, diretoria</em></p></li></ul>
+            <p class="note is-good in" style="--i:5">Cada etapa só segue depois de liberada por quem você definir.</p>
+          </div>
+          <div class="scene">
+            <div class="app-title in"><span>Notas que chegaram da SEFAZ</span><small>Radar XML</small></div>
+            <ul class="nf" role="list">
+              <li class="in" style="--i:1"><div><b>NF 48.213 · Cimenteira Vale Sul</b><small>Pedido 1.021 · R$&nbsp;18.420</small></div><em class="is-ok">Recebido confere com o comprado</em></li>
+              <li class="in" style="--i:2"><div><b>NF 9.877 · Tubos Paraná</b><small>Pedido 1.027 · R$&nbsp;6.310</small></div><em class="is-warn">2 itens a menos que o pedido</em>
+                <dl class="nf-gap"><div><dt>Joelho 90° 100 mm</dt><dd>pedido 150 · chegou 120</dd></div><div><dt>Tubo PVC esgoto 100 mm</dt><dd>pedido 48 · chegou 40</dd></div></dl></li>
+            </ul>
+            <section class="move in" style="--i:3">
+              <header><span>Transferência entre lojas</span><small>Prioridade alta · preciso até 18/12</small></header>
+              <p class="move-route"><b>Loja Norte</b><i></i><b>Loja Centro</b></p>
+              <p class="move-what">Cimento CP-II 50 kg · 80 sc</p>
+              <ol class="move-steps" role="list"><li class="is-done">Rascunho</li><li class="is-done">Aprovação</li><li class="is-now">Enviada</li><li class="">Em atendimento</li><li class="">Encerrada</li></ol>
+            </section>
+          </div>
+        </section>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="talk" aria-labelledby="talk-title">
+  <i class="roll-color" aria-hidden="true"></i>
+  <div>
+    <h2 id="talk-title">Veja o estoque e as compras com <br>os produtos da sua loja.</h2>
+    <div class="talk-go">
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <a class="btn btn-line" href="vendas.html">Ver Vendas e PDV</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="sistemas.html#tab-integracoes">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="pagina.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Azure Dados, os números do mercado da construção | Azure Sistemas</title>
+<meta name="description" content="Inflação do material de construção, previsão de demanda e comparativo do preço de compra, com os dados de muitas empresas do setor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="dados.css">
+<link rel="stylesheet" href="familia.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="https://www.youtube.com/@Construhub">
+    <span class="notice-text">construHUB Podcast: reforma tributária na prática</span>
+    <span class="notice-go">Assistir <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="sistemas.html#tab-integracoes">Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <a href="construhub.html">construHUB</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main style="--color:url(fundos/dados.webp);--hue:#ff8a73;--hue-ink:#210507">
+<section class="intro" aria-labelledby="page-title">
+  <i class="intro-color" aria-hidden="true"></i>
+  <h1 id="page-title"><span class="intro-name"><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Dados</span></span></h1>
+  <p class="intro-lead">O canal com os dados de muitas empresas da construção: inflação do material, previsão de demanda e comparativo do preço de compra.</p>
+  <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+  <div class="future" id="future">
+    <img class="future-sky" src="dados/futuro.webp" width="2200" height="1244" alt="Cidade do futuro em construção, ao entardecer" fetchpriority="high">
+    <span class="future-word" aria-hidden="true">Dados</span>
+    <img class="future-city" src="dados/cidade.webp" width="2200" height="1244" alt="">
+    <div class="stream">
+      <ul role="list"><li><p class="notice-title"><i class="orb is-up" aria-hidden="true"></i>Inflação do material</p><p>O material subiu 1,2% no mês. O seu custo subiu 2,0%.</p></li><li><p class="notice-title"><i class="orb is-next" aria-hidden="true"></i>Previsão de demanda</p><p>Telha e manta devem sair mais nas próximas seis semanas.</p></li><li><p class="notice-title"><i class="orb is-deal" aria-hidden="true"></i>Preço de compra</p><p>Você pagou R$ 34,10 no saco de cimento. A média foi R$ 32,80.</p></li><li><p class="notice-title"><i class="orb is-next" aria-hidden="true"></i>Procura por região</p><p>O piso 60x60 cresceu mais rápido na sua região este mês.</p></li><li><p class="notice-title"><i class="orb is-deal" aria-hidden="true"></i>Boa hora para comprar</p><p>A argamassa está 4% abaixo da média dos últimos três meses.</p></li></ul>
+      <ul aria-hidden="true"><li><p class="notice-title"><i class="orb is-up" aria-hidden="true"></i>Inflação do material</p><p>O material subiu 1,2% no mês. O seu custo subiu 2,0%.</p></li><li><p class="notice-title"><i class="orb is-next" aria-hidden="true"></i>Previsão de demanda</p><p>Telha e manta devem sair mais nas próximas seis semanas.</p></li><li><p class="notice-title"><i class="orb is-deal" aria-hidden="true"></i>Preço de compra</p><p>Você pagou R$ 34,10 no saco de cimento. A média foi R$ 32,80.</p></li><li><p class="notice-title"><i class="orb is-next" aria-hidden="true"></i>Procura por região</p><p>O piso 60x60 cresceu mais rápido na sua região este mês.</p></li><li><p class="notice-title"><i class="orb is-deal" aria-hidden="true"></i>Boa hora para comprar</p><p>A argamassa está 4% abaixo da média dos últimos três meses.</p></li></ul>
+    </div>
+    <button class="future-pause" type="button" aria-label="Pausar os avisos" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z"/><path d="M5 3v10l8-5z"/></svg></button>
+  </div>
+  <p class="sample">Os números desta página são exemplos.</p>
+</section>
+
+<section class="formats" aria-labelledby="formats-title">
+  <div class="formats-inner">
+    <div class="formats-head">
+      <h2 id="formats-title">O que uma empresa sozinha não consegue ver</h2>
+      <p>Juntos, os dados de muitas empresas mostram para onde vão o preço e a procura. E onde a sua está.</p>
+    </div>
+    <ul class="formats-row" role="list">
+      <li class="format is-inflacao">
+        <img src="dados/inflacao.webp" width="880" height="1168" alt="" loading="lazy" decoding="async">
+        <div class="glass">
+          <h3>Inflação do material</h3>
+          <p class="glass-total"><b>+6,2%</b> em 12 meses</p>
+          <svg class="lines" viewBox="0 -4 260 104" aria-hidden="true"><path class="line-yours" pathLength="1" d="M0.0 96.0 L23.6 90.3 L47.3 85.7 L70.9 76.6 L94.5 68.6 L118.2 62.9 L141.8 51.4 L165.5 44.6 L189.1 34.3 L212.7 24.0 L236.4 14.9 L260.0 4.6"/><path class="line-market" pathLength="1" d="M0.0 96.0 L23.6 91.4 L47.3 86.9 L70.9 82.3 L94.5 74.3 L118.2 69.7 L141.8 62.9 L165.5 54.9 L189.1 49.1 L212.7 40.0 L236.4 33.1 L260.0 25.1"/></svg>
+          <ul class="key" role="list"><li class="is-yours">Seu custo, +8,0%</li><li class="is-market">Mercado, +6,2%</li></ul>
+        </div>
+        <p class="format-text">Quanto o material subiu, e quanto disso já chegou ao seu custo.</p>
+      </li>
+      <li class="format is-demanda">
+        <img src="dados/demanda.webp" width="880" height="1168" alt="" loading="lazy" decoding="async">
+        <div class="sheet">
+          <h3>Procura por telha</h3>
+          <p class="sheet-note">Junho a agosto, <b>28% acima</b> do normal</p>
+          <ul class="bars" role="list" aria-label="Procura por mês, com previsão de junho a agosto"><li class="is-past"><i style="--size:0.707;--turn:0"></i>Fev<span class="sr-only">: 58</span></li><li class="is-past"><i style="--size:0.756;--turn:1"></i>Mar<span class="sr-only">: 62</span></li><li class="is-past"><i style="--size:0.732;--turn:2"></i>Abr<span class="sr-only">: 60</span></li><li class="is-past"><i style="--size:0.780;--turn:3"></i>Mai<span class="sr-only">: 64</span></li><li class="is-next"><i style="--size:0.878;--turn:4"></i>Jun<span class="sr-only">: 72</span></li><li class="is-next"><i style="--size:1.000;--turn:5"></i>Jul<span class="sr-only">: 82</span></li><li class="is-next"><i style="--size:0.976;--turn:6"></i>Ago<span class="sr-only">: 80</span></li></ul>
+          <ul class="key" role="list"><li class="is-past">Já saiu</li><li class="is-next">Previsão</li></ul>
+        </div>
+        <p class="format-text">O que vai sair mais nos próximos meses, antes de faltar.</p>
+      </li>
+      <li class="format is-compra">
+        <img src="dados/compra.webp" width="880" height="1168" alt="" loading="lazy" decoding="async">
+        <div class="sheet is-list">
+          <h3>Quanto você paga</h3>
+          <p class="sheet-note">Ao lado do preço de compra de outras empresas</p>
+          <ul class="prices" role="list"><li><h4>Cimento, 50 kg</h4><p><span>Você <b>R$ 34,10</b></span><span>Mercado <b>R$ 32,80</b></span></p><em class="is-over">+4%</em></li><li><h4>Argamassa, 20 kg</h4><p><span>Você <b>R$ 15,90</b></span><span>Mercado <b>R$ 16,70</b></span></p><em class="is-under">−5%</em></li><li><h4>Piso 60x60, m²</h4><p><span>Você <b>R$ 41,30</b></span><span>Mercado <b>R$ 38,60</b></span></p><em class="is-over">+7%</em></li></ul>
+        </div>
+        <p class="format-text">O que você paga ao lado do que o mercado paga.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="chances" aria-label="Três oportunidades">
+  <div class="chances-inner">
+    <article class="chance">
+      <div class="chance-text"><h2>Compre antes da alta</h2><p>Você vê a alta chegando e repõe o estoque enquanto o preço ainda é o de hoje.</p></div>
+      <div class="chance-photo"><img src="dados/galpao.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async"><div class="toast"><h3><i class="orb is-deal" aria-hidden="true"></i>Boa hora para comprar</h3><p>A argamassa está 4% abaixo da média dos últimos três meses.</p></div></div>
+    </article>
+    <article class="chance">
+      <div class="chance-text"><h2>Chegue antes da procura</h2><p>Saiba o que a sua região vai pedir e tenha na prateleira quando o cliente entrar.</p></div>
+      <div class="chance-photo"><img src="dados/loja.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async"><div class="toast"><h3><i class="orb is-next" aria-hidden="true"></i>Procura subindo</h3><p>Telha e manta devem sair mais nas próximas seis semanas.</p></div></div>
+    </article>
+    <article class="chance">
+      <div class="chance-text"><h2>Negocie sabendo quanto os outros pagam</h2><p>Leve a média do mercado para a conversa com o fornecedor.</p></div>
+      <div class="chance-photo"><img src="dados/mesa.webp" width="1024" height="1024" alt="" loading="lazy" decoding="async"><div class="toast is-wide"><h3><i class="orb is-up" aria-hidden="true"></i>Piso 60x60, por m²</h3><ul class="offers" role="list"><li class="is-yours"><span>Sua última compra</span><i style="--size:100%"></i><b>R$ 41,30</b></li><li class=""><span>Média do mercado</span><i style="--size:93%"></i><b>R$ 38,60</b></li><li class=""><span>Menor preço</span><i style="--size:89%"></i><b>R$ 36,90</b></li></ul></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="family" aria-labelledby="family-title">
+  <div class="family-inner">
+    <h2 id="family-title">Conheça também</h2>
+    <ul role="list">
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/sistemas.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Sistemas</span></h3>
+        <p>Modernize sua operação com um sistema feito para a sua loja, já com IA.</p>
+        <a class="btn btn-solid" href="sistemas.html" aria-label="Conhecer: Azure Sistemas">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(ericka/fundo.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Ericka</span></h3>
+        <p>A inteligência que responde com os dados da sua loja.</p>
+        <a class="btn btn-solid" href="ericka.html" aria-label="Conhecer: Azure Ericka">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/construhub.webp)" aria-hidden="true"></i>
+        <h3 class="is-whole">construHUB</h3>
+        <p>Veja as vantagens e cadastre-se no ecossistema.</p>
+        <a class="btn btn-solid" href="construhub.html" aria-label="Conhecer: construHUB">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/agentes.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Agentes</span></h3>
+        <p>Um agente personalizado que automatiza o que a sua empresa quiser.</p>
+        <a class="btn btn-solid" href="agentes.html" aria-label="Conhecer: Azure Agentes">Conhecer</a>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="sistemas.html#tab-integracoes">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="dados.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
