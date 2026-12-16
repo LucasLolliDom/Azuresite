@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>construHUB Escola, o treinamento da equipe da loja | Azure Sistemas</title>
+<meta name="description" content="A escola do balcão: aulas de 3 minutos no celular para balconista, caixa, estoquista, motorista e gerente de loja de material de construção, com níveis até Mestre do Balcão.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="end.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="ericka.css">
+<link rel="stylesheet" href="construhub.css">
+<link rel="stylesheet" href="comunidade.css">
+<link rel="stylesheet" href="escola.css">
+<link rel="stylesheet" href="familia.css">
+</head>
+<body>
+<!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
+<div class="topbar" id="topbar">
+  <a class="notice" href="#entrar">
+    <span class="notice-text">construHUB Escola: turma piloto aberta</span>
+    <span class="notice-go">Entrar <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+  </a>
+
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Azure, página inicial">
+      <svg viewBox="0 0 1024 134" aria-hidden="true"><g id="azure-mark"><path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/></g></svg>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-azure">Plataforma</button>
+        <div class="mega mega-azure" id="mega-azure">
+          <ul role="list"><li><a href="sistemas.html">Azure Sistemas<small>O sistema completo da loja</small></a></li><li><a href="ericka.html">Azure Ericka<small>A IA que conhece a sua loja</small></a></li><li><a href="dados.html">Azure Dados<small>O seu preço ao lado do mercado</small></a></li><li><a href="agentes.html">Azure Agentes<small>O agente sob medida para você</small></a></li><li><a href="integracoes.html">Azure Integrações<small>Bancos, lojas virtuais e parceiros</small></a></li></ul>
+          <ul role="list"><li><a href="vendas.html">Vendas e PDV<small>Balcão, WhatsApp e obra</small></a></li><li><a href="estoque-e-compras.html">Estoque e compras<small>O que tem e o que vai faltar</small></a></li><li><a href="financeiro.html">Financeiro<small>Contas, caixa e recebimento</small></a></li><li><a href="fiscal-e-contabil.html">Fiscal e contábil<small>Nota certa na venda</small></a></li><li><a href="entregas-e-rotas.html">Entregas e rotas<small>Carga, rota e confirmação</small></a></li></ul>
+          <ul role="list"><li><a href="radar-de-precos.html">Radar de preços<small>Mercado, custo e margem</small></a></li><li><a href="ia-de-vendas.html">IA de vendas<small>Orçamento por áudio e foto</small></a></li><li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp<small>Aviso, Pix e segunda via</small></a></li><li><a href="radar-de-obras.html">Radar de obras<small>As obras perto da sua loja</small></a></li><li><a href="fases-da-obra.html">Fases da obra<small>Da fundação ao acabamento</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="ericka.html"><span class="mega-shot"><img src="menu/ericka.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>Conheça a Ericka, a copiloto de IA da Azure</b><span class="mega-action">Conhecer a Ericka</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-companhia">Nos conheça</button>
+        <div class="mega mega-companhia" id="mega-companhia">
+          <ul role="list"><li><a href="como-trabalhamos.html">Como trabalhamos<small>Quem faz a Azure e como faz</small></a></li><li><a href="faca-parte.html">Faça parte da equipe<small>Venha empreender com a gente</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="https://www.youtube.com/watch?v=48w5tus_aU0" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/geder.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O homem por trás do código</b><span class="mega-action">Assistir Geder Oliveira no construHUB</span></a><a class="mega-card" href="https://www.youtube.com/watch?v=-XPFaOcJU6c" target="_blank" rel="noopener"><span class="mega-shot"><img src="menu/sergio.webp" width="920" height="518" alt="" fetchpriority="low" decoding="async"><span class="mega-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span></span><b>O lojista que não mudar vai ficar para trás?</b><span class="mega-action">Assistir Sérgio Domingues no MatConversa</span></a></div>
+        </div>
+      </div>
+      <div class="menu-group">
+        <button class="menu-trigger" type="button" aria-expanded="false" aria-controls="mega-hub">construHUB</button>
+        <div class="mega mega-hub" id="mega-hub">
+          <ul role="list"><li><a href="construhub-comunidade.html">Comunidade<small>Lojistas ajudando lojistas</small></a></li><li><a href="construhub-escola.html">Escola<small>Treinamento da equipe da loja</small></a></li><li><a class="is-soon" href="construhub.html">Canal de Vendas<small>Em breve: novos clientes para a sua loja</small></a></li><li><a class="is-soon" href="construhub.html">Canal de Compras<small>Em breve: compra em grupo com desconto</small></a></li></ul>
+          <div class="mega-cards"><a class="mega-card" href="construhub-comunidade.html"><span class="mega-shot"><img src="familia/construhub.webp" width="660" height="1100" alt="" fetchpriority="low" decoding="async"></span><b>Entre para a comunidade dos lojistas de material de construção</b><span class="mega-action">Conhecer a Comunidade</span></a></div>
+        </div>
+      </div>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="btn btn-solid btn-nav" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </header>
+</div>
+
+<main class="com esc" style="--color:url(fundos/construhub.webp);--hue:#7fe39b;--hue-ink:#0b1a13">
+<div class="ericka-stage hub-stage" id="ericka-stage">
+  <div class="ericka-bg" aria-hidden="true"><i class="ericka-silk"></i><i class="ericka-grain"></i></div>
+  <section class="ericka" id="ericka" aria-labelledby="page-title">
+    <div class="ericka-field" id="ericka-field" data-words="Balconista|Caixa|Estoquista|Motorista|Gerente|Cimento|Argamassa|Tintas|Elétrica|Hidráulica" aria-hidden="true"></div>
+    <div class="ericka-core" id="ericka-core">
+      <p class="hub-logo"><img src="familia/logo-construhub.svg" width="1790" height="243" alt="construHUB"><span>Escola</span></p>
+      <h1 id="page-title">A escola do balcão</h1>
+      <p class="com-sub">Aulas de 3 minutos no celular, gravadas em lojas de verdade, para cada pessoa da sua loja: balconista, caixa, estoquista, motorista e gerente.</p>
+      <a class="btn ericka-cta" href="#entrar">Quero na minha loja<span class="ericka-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span></a>
+    </div>
+  </section>
+</div>
+
+<!-- A frase que resume a escola, e um cartão de foto para cada parte. -->
+<section class="say" aria-labelledby="say-title">
+  <h2 id="say-title">Cada pessoa da sua loja recebe <b>uma aula curta por dia no WhatsApp</b>, aprende com <b>quem já vive o balcão</b>, tem <b>um gerente que treina a equipe</b> e sobe de nível até <b>Mestre do Balcão</b>.</h2>
+  <ul class="shots" role="list">
+    <li><a class="shot" href="#aula"><img src="escola/aula.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">Uma aula de 3 minutos, no intervalo do café</span></a></li>
+    <li><a class="shot" href="#trilhas"><img src="escola/gravacao.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">Gravada em loja de verdade, por quem vende</span></a></li>
+    <li><a class="shot" href="#gerente"><img src="escola/reuniao.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">15 minutos por semana com o gerente</span></a></li>
+    <li><a class="shot" href="#niveis"><img src="escola/mestre.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="shot-text">Do primeiro dia a Mestre do Balcão</span></a></li>
+  </ul>
+</section>
+
+<!-- A aula: um celular com a conversa e a pergunta de verdade, que dá para responder; ao lado, os quatro passos. -->
+<section class="lesson" id="aula" aria-labelledby="lesson-title">
+  <div class="lesson-text">
+    <p class="label"><i></i>Como é uma aula</p>
+    <h2 id="lesson-title">Assiste, responde, faz no balcão. E a pergunta volta até fixar.</h2>
+    <ol class="steps" role="list">
+      <li><b>Assiste</b>Um vídeo de 3 minutos no celular, no horário de trabalho. Um assunto só.</li>
+      <li><b>Responde</b>Uma pergunta sobre o que acabou de ver, na hora.</li>
+      <li><b>Faz no balcão</b>Uma tarefa para o mesmo dia, com o cliente de verdade.</li>
+      <li><b>Revê</b>Quem erra recebe a pergunta de novo em 2, 7 e 30 dias, até acertar.</li>
+    </ol>
+  </div>
+  <div class="phone" aria-label="Exemplo de aula no WhatsApp">
+    <div class="phone-top"><span class="phone-avatar" aria-hidden="true">c</span><p><b>construHUB Escola</b><small>Aula do dia · Balconista</small></p></div>
+    <div class="phone-chat">
+      <p class="bubble"><small>7:42</small>Bom dia, Ana! A aula de hoje tem 3 minutos.</p>
+      <div class="bubble is-video">
+        <span class="video"><img src="escola/gravacao.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.500v13l11-6.500z"/></svg></span><span class="video-time">3:04</span></span>
+        <b>Qual argamassa indicar para cada piso</b>
+      </div>
+      <div class="bubble quiz" id="quiz">
+        <p>O cliente vai assentar porcelanato grande na área externa. Qual argamassa você indica?</p>
+        <div class="quiz-options" role="group" aria-label="Respostas">
+          <button type="button" data-answer="AC-I">AC-I</button>
+          <button type="button" data-answer="AC-II">AC-II</button>
+          <button type="button" data-answer="AC-III" data-right>AC-III</button>
+        </div>
+        <p class="quiz-hint" id="quiz-hint">Toque em uma resposta.</p>
+      </div>
+      <p class="bubble is-answer" id="quiz-result" role="status" hidden></p>
+      <p class="bubble is-task" id="quiz-task" hidden><small>Tarefa de hoje</small>No próximo orçamento de piso, ofereça junto o rejunte e o espaçador.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Trilhas: uma aba por função. Cada uma tem as 5 tarefas que a pessoa precisa fazer bem e o número da loja que melhora. -->
+<section class="daily tracks" id="trilhas" aria-labelledby="tracks-title">
+  <h2 id="tracks-title">Uma trilha para cada função,<br>com as 5 tarefas que fazem a diferença</h2>
+  <div class="tabs" role="tablist" aria-label="Funções">
+    <button type="button" role="tab" id="tab-balconista" aria-controls="painel-balconista" aria-selected="true">Balconista</button>
+    <button type="button" role="tab" id="tab-caixa" aria-controls="painel-caixa" aria-selected="false" tabindex="-1">Caixa</button>
+    <button type="button" role="tab" id="tab-estoquista" aria-controls="painel-estoquista" aria-selected="false" tabindex="-1">Estoquista</button>
+    <button type="button" role="tab" id="tab-motorista" aria-controls="painel-motorista" aria-selected="false" tabindex="-1">Motorista</button>
+    <button type="button" role="tab" id="tab-gerente" aria-controls="painel-gerente" aria-selected="false" tabindex="-1">Gerente</button>
+  </div>
+
+  <div class="track" role="tabpanel" id="painel-balconista" aria-labelledby="tab-balconista">
+    <div class="stage">
+      <img src="escola/balconista.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+      <p class="label"><i></i>Balconista · 8 turnos</p>
+      <div class="stage-text"><h3>Entender a obra e fechar o orçamento completo</h3></div>
+      <p class="note"><small>O número que melhora</small>Ticket médio e itens por venda, medidos no Azure antes e depois.</p>
+    </div>
+    <ol class="tasks" role="list">
+      <li>Receber o cliente e entender a obra</li>
+      <li>Achar o produto e o substituto</li>
+      <li>Montar o orçamento com o que vai junto</li>
+      <li>Explicar o produto sem complicar</li>
+      <li>Fechar a venda e combinar a entrega</li>
+    </ol>
+  </div>
+  <div class="track" role="tabpanel" id="painel-caixa" aria-labelledby="tab-caixa" hidden>
+    <div class="stage">
+      <img src="escola/caixa.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+      <p class="label"><i></i>Caixa · 8 turnos</p>
+      <div class="stage-text"><h3>Receber certo, emitir a nota certa e fechar sem diferença</h3></div>
+      <p class="note"><small>O número que melhora</small>Diferença no fechamento do caixa e notas canceladas.</p>
+    </div>
+    <ol class="tasks" role="list">
+      <li>Receber em Pix, cartão e boleto sem erro</li>
+      <li>Emitir a nota com os dados certos</li>
+      <li>Fazer troca e devolução pela regra da loja</li>
+      <li>Oferecer o cadastro e o crediário</li>
+      <li>Fechar o caixa sem diferença</li>
+    </ol>
+  </div>
+  <div class="track" role="tabpanel" id="painel-estoquista" aria-labelledby="tab-estoquista" hidden>
+    <div class="stage">
+      <img src="escola/estoquista.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+      <p class="label"><i></i>Estoquista · 8 turnos</p>
+      <div class="stage-text"><h3>O que o sistema diz é o que está na prateleira</h3></div>
+      <p class="note"><small>O número que melhora</small>Divergência de estoque e pedido separado errado.</p>
+    </div>
+    <ol class="tasks" role="list">
+      <li>Receber a mercadoria conferindo a nota</li>
+      <li>Guardar cada item no lugar dele</li>
+      <li>Contar um pedaço do estoque por dia</li>
+      <li>Separar o pedido sem erro</li>
+      <li>Avisar o que vai faltar antes de faltar</li>
+    </ol>
+  </div>
+  <div class="track" role="tabpanel" id="painel-motorista" aria-labelledby="tab-motorista" hidden>
+    <div class="stage">
+      <img src="escola/motorista.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+      <p class="label"><i></i>Motorista e ajudante · 8 turnos</p>
+      <div class="stage-text"><h3>Chegar no horário e entregar sem avaria</h3></div>
+      <p class="note"><small>O número que melhora</small>Entrega no prazo e devolução por avaria.</p>
+    </div>
+    <ol class="tasks" role="list">
+      <li>Montar a carga na ordem da rota</li>
+      <li>Carregar e descarregar com segurança</li>
+      <li>Conferir a entrega junto com o cliente</li>
+      <li>Confirmar a entrega no celular</li>
+      <li>Cuidar do caminhão todo dia</li>
+    </ol>
+  </div>
+  <div class="track" role="tabpanel" id="painel-gerente" aria-labelledby="tab-gerente" hidden>
+    <div class="stage">
+      <img src="escola/gerente.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+      <p class="label"><i></i>Gerente Treinador · 6 meses</p>
+      <div class="stage-text"><h3>O gerente que treina a equipe todo dia</h3></div>
+      <p class="note"><small>O número que melhora</small>Quanto tempo a equipe fica na loja e a venda por funcionário.</p>
+    </div>
+    <ol class="tasks" role="list">
+      <li>Fazer a reunião de 15 minutos da semana</li>
+      <li>Ensinar fazendo: mostra, faz junto, deixa fazer</li>
+      <li>Dar um padrinho para cada novato</li>
+      <li>Acompanhar a equipe no Azure</li>
+      <li>Dar o retorno de cada pessoa no mês</li>
+    </ol>
+  </div>
+  <p class="daily-foot">Cada trilha tem as aulas da função, uma prova curta no fim e uma tarefa que o gerente vê a pessoa fazer.</p>
+</section>
+
+<!-- Níveis: a escada que a pessoa sobe, do primeiro dia a Mestre do Balcão. -->
+<section class="group levels" id="niveis" aria-labelledby="levels-title">
+  <div class="group-bg" aria-hidden="true"></div>
+  <p class="label is-dark"><i></i>Os níveis</p>
+  <h2 id="levels-title">Do primeiro dia<br>a Mestre do Balcão</h2>
+  <ol class="ladder" role="list">
+    <li><small>Primeira semana</small><b>Nível 1 · Pronto para o balcão</b>As 5 tarefas da função em 8 turnos, com um padrinho do lado.</li>
+    <li><small>Até 90 dias</small><b>Nível 2 · Conhece o produto</b>Cimento e argamassa, tintas, elétrica, hidráulica e ferramentas, com aulas feitas junto com os fabricantes.</li>
+    <li><small>Até 1 ano</small><b>Nível 3 · Consultor da obra</b>Monta o orçamento pela fase da obra e vende o projeto inteiro, não só o item.</li>
+    <li><small>Quem chega lá</small><b>Mestre do Balcão</b>Ensina os novatos, grava aula com a gente e ganha o certificado construHUB.</li>
+  </ol>
+  <p class="levels-foot">Cada nível fecha com uma prova curta e uma tarefa que o gerente vê a pessoa fazer na loja.</p>
+</section>
+
+<!-- O gerente: um painel de exemplo, no jeito do Azure, com a equipe, o que mais erram e o tema da reunião. -->
+<section class="coach" id="gerente" aria-labelledby="coach-title">
+  <div class="coach-text">
+    <p class="label"><i></i>Gerente Treinador</p>
+    <h2 id="coach-title">O gerente vê a equipe inteira, e sabe o que ensinar na sexta</h2>
+    <ul class="coach-list" role="list">
+      <li><b>Quem fez a aula e quem acertou</b>Por pessoa, por função e por nível.</li>
+      <li><b>O que a equipe mais erra</b>Vira o tema da reunião de 15 minutos, com o roteiro pronto.</li>
+      <li><b>O número da loja do lado</b>Ticket médio, itens por venda e diferença de caixa, tirados do Azure.</li>
+    </ul>
+  </div>
+  <div class="board" aria-label="Exemplo de painel do gerente">
+    <div class="board-head"><b>Equipe · Loja exemplo</b><span>Esta semana</span></div>
+    <p class="crew-cols" aria-hidden="true"><span>Pessoa</span><span>Nível</span><span>Aulas da semana</span><span>Acerto</span></p>
+    <ul class="crew" role="list">
+      <li><span class="who"><b>Ana</b><small>Balconista</small></span><em class="lvl">Nível 2</em><span class="bar" style="--p:90%"><i></i></span><span class="pct">92%</span></li>
+      <li><span class="who"><b>Bruno</b><small>Caixa</small></span><em class="lvl">Nível 1</em><span class="bar" style="--p:75%"><i></i></span><span class="pct">81%</span></li>
+      <li><span class="who"><b>Carla</b><small>Balconista</small></span><em class="lvl">Nível 1</em><span class="bar" style="--p:50%"><i></i></span><span class="pct">64%</span></li>
+      <li><span class="who"><b>Diego</b><small>Estoquista</small></span><em class="lvl">Nível 2</em><span class="bar" style="--p:100%"><i></i></span><span class="pct">88%</span></li>
+      <li><span class="who"><b>Edu</b><small>Motorista</small></span><em class="lvl is-new">Novato</em><span class="bar" style="--p:25%"><i></i></span><span class="pct">70%</span></li>
+    </ul>
+    <div class="board-pair">
+      <p><small>Mais errada da semana</small>Quanto rende um saco de argamassa<em>41% de acerto</em></p>
+      <p class="is-dark"><small>Reunião de sexta · 15 min</small>Como oferecer o rejunte junto com o piso<em>Roteiro pronto</em></p>
+    </div>
+    <p class="board-note">Nomes e números de exemplo</p>
+  </div>
+</section>
+
+<!-- Para quem: a loja, a indústria e a rede. -->
+<section class="offer" aria-labelledby="offer-title">
+  <h2 id="offer-title">Quem faz parte da escola</h2>
+  <ul class="offer-grid" role="list">
+    <li><small>Para a loja</small><b>A equipe toda, todas as trilhas</b>Quem já usa o Azure começa com o Nível 1 incluído. As aulas chegam no WhatsApp de cada pessoa.</li>
+    <li><small>Para a indústria e o fornecedor</small><b>Grave a trilha da sua categoria</b>O seu técnico ensina o seu produto para milhares de balconistas. Você recebe quantos aprenderam e em quais regiões.</li>
+    <li><small>Para redes e associações</small><b>Leve a escola para as suas lojas</b>Uma turma para a rede, com o andamento de cada loja e o encontro dos Mestres do Balcão.</li>
+  </ul>
+</section>
+
+<!-- Entrar: o formulário manda para o endereço de content.js; sem endereço, oferece o WhatsApp com os dados escritos. -->
+<section class="join" id="entrar" aria-labelledby="join-title">
+  <div class="join-bg" aria-hidden="true"></div>
+  <div class="head">
+    <h2 id="join-title">Entre na turma piloto</h2>
+    <p>As primeiras 20 lojas ajudam a gravar e testar as primeiras aulas, e medem com a gente o antes e o depois no Azure.</p>
+  </div>
+  <div class="join-pair">
+    <form class="card join-form" id="join-form" novalidate>
+      <h3>Quero a escola na minha loja</h3>
+      <label><span>Seu nome</span><input name="nome" autocomplete="name" maxlength="80" required></label>
+      <label><span>Nome da loja</span><input name="loja" autocomplete="organization" maxlength="100" required></label>
+      <label><span>Cidade</span><input name="cidade" autocomplete="address-level2" maxlength="80" required></label>
+      <label><span>WhatsApp</span><input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required></label>
+      <button class="go" type="submit">Quero entrar<span aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span></button>
+      <p class="join-status" id="join-status" role="status" tabindex="-1"></p>
+    </form>
+    <a class="card is-photo" href="https://api.whatsapp.com/send?phone=5511999585000" target="_blank" rel="noopener">
+      <img src="escola/gravacao.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async">
+      <span class="card-text"><small>Indústria ou fornecedor</small>Grave a trilha da sua categoria</span>
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="family" aria-labelledby="family-title">
+  <div class="family-inner">
+    <h2 id="family-title">Conheça também</h2>
+    <ul role="list">
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/construhub.webp)" aria-hidden="true"></i>
+        <h3 class="is-whole">Comunidade</h3>
+        <p>Os lojistas de material de construção, juntos.</p>
+        <a class="btn btn-solid" href="construhub-comunidade.html" aria-label="Conhecer: construHUB Comunidade">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/sistemas.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Sistemas</span></h3>
+        <p>Modernize sua operação com um sistema feito para a sua loja, já com IA.</p>
+        <a class="btn btn-solid" href="sistemas.html" aria-label="Conhecer: Azure Sistemas">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(ericka/fundo.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Ericka</span></h3>
+        <p>A inteligência que responde com os dados da sua loja.</p>
+        <a class="btn btn-solid" href="ericka.html" aria-label="Conhecer: Azure Ericka">Conhecer</a>
+      </li>
+      <li class="kin">
+        <i class="kin-color" style="--color:url(familia/dados.webp)" aria-hidden="true"></i>
+        <h3><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Dados</span></h3>
+        <p>Mapa de preços para a loja e previsão de demanda para a indústria.</p>
+        <a class="btn btn-solid" href="dados.html" aria-label="Conhecer: Azure Dados">Conhecer</a>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <svg viewBox="0 0 1024 134" role="img" aria-label="Azure"><use href="#azure-mark"/></svg>
+      <p>Sistema de gestão para lojas<br>de material de construção.</p>
+      <a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
+      <small>© 2026 Azure Sistema de Gestão Inteligente</small>
+    </div>
+    <nav class="foot-nav" aria-label="Rodapé">
+      <div class="foot-col">
+        <h3 id="foot-solucoes">Soluções</h3>
+        <ul aria-labelledby="foot-solucoes">
+          <li><a href="radar-de-precos.html">Radar de preços</a></li>
+          <li><a href="ia-de-vendas.html">IA de vendas</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Cobrança no WhatsApp</a></li>
+          <li><a href="radar-de-obras.html">Radar de obras</a></li>
+          <li><a href="fases-da-obra.html">Fases da obra</a></li>
+          <li><a href="entregas-e-rotas.html">Entregas e rotas</a></li>
+          <li><a href="ericka.html">Ericka</a></li>
+          <li><a href="dados.html">Azure Dados</a></li>
+          <li><a href="agentes.html">Azure Agentes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-sistema">Sistema</h3>
+        <ul aria-labelledby="foot-sistema">
+          <li><a href="vendas.html">Vendas e PDV</a></li>
+          <li><a href="estoque-e-compras.html">Estoque e compras</a></li>
+          <li><a href="financeiro.html">Financeiro</a></li>
+          <li><a href="fiscal-e-contabil.html">Fiscal e contábil</a></li>
+          <li><a href="cobranca-no-whatsapp.html">Recebimento automático</a></li>
+          <li><a href="integracoes.html">Integrações</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-azure">Azure</h3>
+        <ul aria-labelledby="foot-azure">
+          <li><a href="como-trabalhamos.html">Como trabalhamos</a></li>
+          <li><a href="faca-parte.html">Carreiras</a></li>
+          <li><a href="index.html#solucoes">Material de construção</a></li>
+          <li><a href="construhub.html">construHUB</a></li>
+          <li><a href="https://www.youtube.com/@Construhub">Podcast</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-redes">Redes</h3>
+        <ul aria-labelledby="foot-redes">
+          <li><a href="https://www.instagram.com/azuresistemas/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azuresistemas/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@azuresistemas5508">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3 id="foot-contato">Contato</h3>
+        <ul aria-labelledby="foot-contato">
+          <li><a href="https://api.whatsapp.com/send?phone=5511999585000">Comercial (11) 99958-5000</a></li>
+          <li><a href="tel:+551146172727">Atendimento (11) 4617-2727</a></li>
+          <li><a href="tel:+5511968576062">Suporte (11) 96857-6062</a></li>
+        </ul>
+        <address>Alameda Tangará, 80, sala 417-b<br>Granja Viana, Cotia, SP</address>
+      </div>
+    </nav>
+  </div>
+  <svg class="foot-giant" viewBox="0 0 1024 134" aria-hidden="true">
+    <linearGradient id="giant-fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".025"/></linearGradient>
+    <use href="#azure-mark" fill="url(#giant-fade)"/>
+  </svg>
+</footer>
+<script src="content.js"></script>
+<script src="ericka.js"></script>
+<script src="escola.js"></script>
+<script src="topbar.js"></script>
+<script src="menu.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
