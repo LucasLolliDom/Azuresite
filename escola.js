@@ -21,7 +21,8 @@
   });
 })();
 
-// A pergunta da aula de exemplo: quem acerta vê o porquê; quem erra vê a certa e que a pergunta volta em 2 dias.
+// A pergunta da aula de exemplo, no celular: quem acerta vê o porquê; quem erra vê a certa e que a pergunta volta em 2 dias.
+// A tela do celular rola sozinha até a resposta, como no aplicativo.
 (() => {
   const quiz = document.getElementById('quiz');
   if (!quiz) return;
@@ -29,6 +30,8 @@
   const hint = document.getElementById('quiz-hint');
   const result = document.getElementById('quiz-result');
   const task = document.getElementById('quiz-task');
+  const chat = document.getElementById('phone-chat');
+  const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const HINT = hint.textContent;
 
   function show(bubble) {
@@ -36,6 +39,7 @@
     bubble.classList.remove('is-in');
     void bubble.offsetWidth;
     bubble.classList.add('is-in');
+    chat.scrollTo({ top: chat.scrollHeight, behavior: smooth ? 'smooth' : 'auto' });
   }
 
   function reset() {
@@ -47,6 +51,7 @@
     result.hidden = true;
     task.hidden = true;
     hint.textContent = HINT;
+    chat.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
     buttons[0].focus();
   }
 

@@ -1,34 +1,71 @@
 /* construHUB Escola. A base (abertura verde, frase com fotos, abas, parte cinza, cadastro) vem de comunidade.css;
    daqui saem a aula no celular, as tarefas de cada trilha, a escada dos níveis, o painel do gerente e as ofertas. */
 .lesson,.coach,.offer{--tone:light;background:#fff;color:var(--ink-2);padding-inline:var(--wrap)}
-:is(.lesson,.coach,.offer,.tracks) :focus-visible{outline-color:#171719}
+:is(.lesson,.coach,.offer,.tracks,.mentor) :focus-visible{outline-color:#171719}
 .mono{font:400 12px/1 "IBM Plex Mono",monospace}
 
-/* A aula: o texto e os quatro passos de um lado, o celular do outro */
-.lesson{display:grid;grid-template-columns:minmax(0,600px) 340px;justify-content:center;gap:clamp(56px,10vw,150px);align-items:center;padding-top:20px;padding-bottom:150px}
-.lesson-text h2{max-width:13em;margin-top:24px}
-.steps{counter-reset:step;margin:40px 0 0;padding:0;list-style:none}
-.steps li{counter-increment:step;display:grid;grid-template-columns:52px minmax(0,1fr);padding:18px 0;border-top:1px solid #e5e5e7;font-size:15px;line-height:22px;letter-spacing:-.015em;color:var(--soft);text-wrap:pretty}
-.steps li::before{content:counter(step,decimal-leading-zero);grid-row:1/3;padding-top:5px;font:400 12px/1 "IBM Plex Mono",monospace;color:var(--soft)}
-.steps b{display:block;margin-bottom:4px;font:300 22px/1.2 var(--display);letter-spacing:-.025em;color:var(--ink-2)}
+/* O aplicativo: o título, a tela do computador com o celular na frente, e os quatro passos embaixo */
+.lesson{padding-top:20px;padding-bottom:150px}
+.devices{position:relative;max-width:1200px;margin:56px auto 0;padding:0 250px 40px 0}
+.screen{border-radius:14px;background:#f4f4f6;border:1px solid #e3e3e6;box-shadow:0 40px 80px -50px rgba(0,0,0,.45);overflow:hidden}
+.screen-bar{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-bottom:1px solid #e3e3e6;background:#ececef}
+.screen-bar i{width:11px;height:11px;border-radius:50%;background:#d3d3d8}
+.screen-bar span{margin:0 auto;padding:5px 60px;border-radius:7px;background:#fff;font:400 12px/1 var(--text);color:var(--soft)}
+.screen-body{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:560px}
+.app-side{display:flex;flex-direction:column;gap:2px;padding:20px 12px;background:#101112;color:rgba(255,255,255,.62);font-size:14px;letter-spacing:-.015em}
+.app-side>span{padding:9px 10px;border-radius:8px}
+.app-side .is-on{background:rgba(255,255,255,.1);color:#fff}
+.app-brand{display:flex;align-items:baseline;gap:6px;margin:0 8px 22px}
+.app-brand img{display:block;width:92px;height:auto}
+.app-brand span{font:300 15px/1 var(--display);color:#7fe39b}
+.app-user{display:flex;align-items:center;gap:9px;margin-top:auto;padding:10px;font-size:13px;color:#fff}
+.app-user i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#7fe39b;color:#0b1a13;font-style:normal;font-size:13px}
+.app-user small{display:block;font-size:11px;color:rgba(255,255,255,.55)}
+.app-main{padding:24px 86px 24px 26px;text-align:left}
+.app-hello{display:grid;grid-template-columns:minmax(0,1fr) 180px auto;align-items:center;gap:16px;padding:18px 20px;border-radius:12px;background:#fff}
+.app-hello p{font:300 20px/1.2 var(--display);letter-spacing:-.025em}
+.app-hello small{display:block;margin-bottom:4px;font:400 12px/1 var(--text);color:var(--soft)}
+.app-progress{height:6px;border-radius:99px;background:#ebebee;overflow:hidden}
+.app-progress i{display:block;width:var(--p);height:100%;border-radius:inherit;background:#171719}
+.app-hello em{font:400 12px/1 "IBM Plex Mono",monospace;font-style:normal;color:var(--soft)}
+.app-sub{margin:22px 2px 12px;font-size:13px;color:var(--soft)}
+.app-lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.app-lessons li{padding:7px 7px 12px;border-radius:12px;background:#fff;font-size:13px;line-height:17px;letter-spacing:-.01em}
+.app-lessons .thumb{position:relative;display:grid;place-items:center;height:84px;margin-bottom:10px;border-radius:8px;overflow:hidden;background:#171719}
+.app-lessons .thumb img{width:100%;height:100%;object-fit:cover}
+.app-lessons li>b{display:block;margin:0 5px;font-weight:500;text-wrap:pretty}
+.app-lessons small{display:block;margin:5px 5px 0;font:400 11px/1.2 "IBM Plex Mono",monospace;color:var(--soft)}
+.app-lessons .is-done .thumb::after{content:"✓";position:absolute;right:6px;top:6px;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#7fe39b;color:#0b1a13;font-size:11px}
+.app-lessons .is-next{box-shadow:inset 0 0 0 2px #171719}
+.app-lessons .is-next small{color:#171719}
+.app-lessons .is-test .thumb{background:#7fe39b}
+.app-lessons .is-test .thumb b{font:300 22px/1 var(--display);color:#0b1a13}
+.app-mentor{display:flex;align-items:center;gap:14px;margin-top:10px;padding:12px 14px;border-radius:12px;background:#171719;color:#fff}
+.app-mentor .face{flex:none;width:46px;height:46px;border-radius:50%;overflow:hidden}
+.app-mentor .face img{width:100%;height:100%;object-fit:cover;object-position:62% 30%;transform:scale(1.9);transform-origin:62% 30%}
+.app-mentor p{font-size:14px;line-height:19px}
+.app-mentor small{display:block;margin-bottom:3px;font:400 11px/1 "IBM Plex Mono",monospace;color:#7fe39b}
+.app-mentor p span{display:block;font-size:12px;color:rgba(255,255,255,.6)}
+.app-btn{margin-left:auto;padding:9px 14px;border-radius:99px;background:#fff;color:#171719;font-size:13px;white-space:nowrap}
 
-.phone{justify-self:center;width:340px;height:680px;padding:11px;border-radius:48px;background:#121214;box-shadow:0 50px 90px -40px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.1);display:flex;flex-direction:column}
-.phone-top{display:flex;align-items:center;gap:10px;padding:26px 18px 12px;border-radius:38px 38px 0 0;background:#f6f6f4;border-bottom:1px solid #e4e4e0}
-.phone-avatar{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:#7fe39b;color:#0b1a13;font:400 18px/1 var(--display)}
+.phone{position:absolute;right:0;top:70px;width:310px;height:640px;padding:10px;border-radius:46px;background:#121214;box-shadow:0 50px 90px -40px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.1);display:flex;flex-direction:column;text-align:left}
+.phone-top{display:flex;align-items:center;gap:10px;padding:26px 16px 12px;border-radius:36px 36px 0 0;background:#fff;border-bottom:1px solid #ececee}
+.phone-back{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#f2f2f3}
+.phone-back svg{width:14px;fill:none;stroke:#171719;stroke-width:1.6}
 .phone-top b{display:block;font-size:15px;font-weight:500;letter-spacing:-.02em}
 .phone-top small{display:block;margin-top:2px;font-size:12px;color:var(--soft)}
-.phone-chat{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:12px;border-radius:0 0 38px 38px;background:#ebeae5}
-.bubble{align-self:flex-start;max-width:90%;padding:9px 11px;border-radius:4px 14px 14px 14px;background:#fff;font-size:14px;line-height:19px;letter-spacing:-.01em;color:#171719;box-shadow:0 1px 1px rgba(0,0,0,.05);text-wrap:pretty}
+.phone-chat{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:0 0 36px 36px;background:#f2f2f4}
+.phone-chat::-webkit-scrollbar{display:none}
+.bubble{flex:none;padding:12px;border-radius:14px;background:#fff;font-size:14px;line-height:19px;letter-spacing:-.01em;color:#171719;text-wrap:pretty}
 .bubble small{display:block;margin-bottom:5px;font:400 10.5px/1 "IBM Plex Mono",monospace;color:#8a8a8e}
 .bubble[hidden]{display:none}
-.is-video{width:90%;padding:5px 5px 10px}
-.video{position:relative;display:block;height:128px;border-radius:10px;overflow:hidden}
+.is-video{padding:6px 6px 12px}
+.video{position:relative;display:block;height:150px;border-radius:10px;overflow:hidden}
 .video img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
-.video-play{position:absolute;inset:0;margin:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92)}
+.video-play{position:absolute;inset:0;margin:auto;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.92)}
 .video-play svg{width:20px;fill:#171719}
 .video-time{position:absolute;right:8px;bottom:8px;padding:3px 6px;border-radius:5px;background:rgba(0,0,0,.6);color:#fff;font:400 11px/1 "IBM Plex Mono",monospace}
-.is-video b{display:block;margin:9px 6px 0;font-weight:500}
-.quiz{width:90%}
+.is-video b{display:block;margin:10px 6px 0;font-weight:500}
 .quiz-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
 .quiz-options button{height:38px;border:1px solid #d6d6da;border-radius:10px;background:#fff;color:#171719;font:500 14px/1 var(--text);letter-spacing:-.01em;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
 .quiz-options button[aria-disabled=true]{cursor:default}
@@ -42,6 +79,22 @@
 .is-task small{color:rgba(255,255,255,.6)}
 .bubble.is-in{animation:bubble-in .45s cubic-bezier(.22,1,.36,1) both}
 @keyframes bubble-in{from{opacity:0;transform:translateY(10px) scale(.98)}}
+
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;max-width:1200px;margin:50px auto 0;padding:0;list-style:none}
+.steps li{counter-increment:step;padding-top:16px;border-top:1px solid #e5e5e7;font-size:15px;line-height:22px;letter-spacing:-.015em;color:var(--soft);text-wrap:pretty}
+.steps li::before{content:counter(step,decimal-leading-zero);display:block;margin-bottom:12px;font:400 12px/1 "IBM Plex Mono",monospace;color:var(--soft)}
+.steps b{display:block;margin-bottom:6px;font:300 22px/1.2 var(--display);letter-spacing:-.025em;color:var(--ink-2)}
+
+/* O especialista: foto grande com o texto e um cartão de vidro com o que acontece na conversa */
+.mentor{--tone:light;background:#fff;padding:140px var(--wrap) 0}
+.mentor .banner{grid-template-columns:minmax(0,1fr) 400px;min-height:600px}
+.mentor .banner>img{object-position:72% 50%}
+.mentor .banner::after{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.15) 60%),linear-gradient(transparent 50%,rgba(0,0,0,.35))}
+.mentor-card{display:grid;gap:4px;margin:0;padding:10px;border-radius:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);list-style:none}
+.mentor-card li{padding:12px 14px;border-radius:8px;font-size:14px;line-height:20px;letter-spacing:-.015em;color:rgba(255,255,255,.78);text-wrap:pretty}
+.mentor-card li:first-child{background:#fff;color:#4a4a4f}
+.mentor-card b{display:block;margin-bottom:3px;font:300 19px/1.2 var(--display);letter-spacing:-.02em;color:#fff}
+.mentor-card li:first-child b{color:#171719}
 
 /* Trilhas: a foto da função e, embaixo, as 5 tarefas */
 .tracks{padding-top:10px}
@@ -94,35 +147,61 @@
 .board-pair .is-dark em{color:#7fe39b}
 .board-note{margin-top:14px;text-align:right}
 
-/* Para quem */
+/* A assinatura e as outras duas portas */
 .offer{padding-top:0;padding-bottom:140px}
-.offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:44px 0 0;padding:0;list-style:none}
+.offer-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:8px;margin:44px 0 0;padding:0;list-style:none}
 .offer-grid li{display:flex;flex-direction:column;min-height:280px;padding:30px;border-radius:var(--r);background:#f4f4f6;font-size:15px;line-height:22px;letter-spacing:-.015em;color:var(--soft);text-wrap:pretty}
 .offer-grid small{font:400 12px/1 "IBM Plex Mono",monospace;color:var(--soft)}
 .offer-grid b{display:block;margin:64px 0 12px;font:300 27px/1.15 var(--display);letter-spacing:-.03em;color:var(--ink-2);text-wrap:balance}
-.offer-grid li:first-child{background:#171719;color:rgba(255,255,255,.7)}
-.offer-grid li:first-child small{color:#7fe39b}
-.offer-grid li:first-child b{color:#fff}
+.offer-grid .plan{background:#171719;color:rgba(255,255,255,.7)}
+.offer-grid .plan small{color:#7fe39b}
+.offer-grid .plan b{color:#fff}
+.plan-list{display:grid;gap:10px;margin:24px 0 28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14)}
+.plan-list span{position:relative;padding-left:28px;color:#fff}
+.plan-list span::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:#7fe39b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230b1a13' stroke-width='1.8'%3E%3Cpath d='m4.5 8.2 2.3 2.3 4.7-5'/%3E%3C/svg%3E") center/12px no-repeat}
+.plan .pill{align-self:start;margin-top:auto}
 
 @media (max-width:1180px){
-  .lesson{gap:56px}
+  .devices{padding-right:210px}
+  .app-main{padding-right:110px}
+  .app-lessons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .app-lessons li:nth-child(n+5){display:none}
+  .mentor .banner{grid-template-columns:minmax(0,1fr) 340px}
   .coach{grid-template-columns:minmax(0,1fr);gap:50px}
   .coach-text h2{max-width:16em}
   .tasks{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:880px){
-  .lesson{grid-template-columns:minmax(0,1fr);gap:60px;padding-bottom:90px}
+  .lesson{padding-bottom:90px}
+  .devices{padding:0;margin-top:40px}
+  .screen-body{grid-template-columns:minmax(0,1fr);min-height:0}
+  .app-side{display:none}
+  .app-main{padding:14px}
+  .app-hello{grid-template-columns:minmax(0,1fr) auto}
+  .app-progress{grid-column:1/-1;grid-row:2}
+  .app-mentor{flex-wrap:wrap}
+  .app-btn{margin-left:60px}
+  .phone{position:relative;right:auto;top:auto;margin:24px auto 0}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mentor{padding-top:90px}
+  .mentor .banner{grid-template-columns:minmax(0,1fr);padding:24px}
+  .mentor .banner{align-content:space-between;gap:120px}
+  .mentor .banner::after{background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.3) 40%,rgba(0,0,0,.55))}
+  .offer-grid{grid-template-columns:minmax(0,1fr)}
   .ladder{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px;margin-top:50px}
   .ladder::before{display:none}
   .coach{padding-top:90px;padding-bottom:90px}
   .offer{padding-bottom:90px}
-  .offer-grid{grid-template-columns:minmax(0,1fr)}
   .offer-grid li{min-height:0}
   .offer-grid b{margin-top:40px}
   .tracks .stage-text{max-width:none}
 }
 @media (max-width:600px){
-  .phone{width:min(340px,100%);height:650px}
+  .phone{width:min(320px,100%);height:640px}
+  .screen-bar span{padding-inline:20px}
+  .app-lessons .thumb{height:64px}
+  .steps{grid-template-columns:minmax(0,1fr);gap:0}
+  .steps li{padding:14px 0}
   .steps b{font-size:20px}
   .tasks{grid-template-columns:minmax(0,1fr);gap:0}
   .tasks li{display:grid;grid-template-columns:40px minmax(0,1fr);padding:13px 0}
