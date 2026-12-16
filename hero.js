@@ -22,7 +22,8 @@
   // ---------- faixa de marcas: troca coluna por coluna ----------
   const row = document.getElementById('logos');
   const COLUMNS = 7;
-  row.setAttribute('aria-label', `Integrado com ${logos.map((logo) => logo.name).join(', ')}`);
+  // A faixa inteira é o link para a página Integrações: o nome do link diz as marcas e para onde vai.
+  row.closest('a').setAttribute('aria-label', `Integrado com ${logos.map((logo) => logo.name).join(', ')}. Ver todas as integrações`);
 
   function logoElement({ name, src }) {
     const element = document.createElement(src ? 'img' : 'span');
@@ -34,7 +35,7 @@
   }
 
   const slots = Array.from({ length: COLUMNS }, (_, column) => {
-    const slot = document.createElement('div');
+    const slot = document.createElement('span');
     slot.className = 'slot';
     slot.style.setProperty('--slot', column);
     slot.append(logoElement(logos[column % logos.length]));

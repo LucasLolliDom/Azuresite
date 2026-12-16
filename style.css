@@ -59,6 +59,24 @@ h1{font:300 min(3.9vw,50px)/1.08 var(--display);letter-spacing:-.04em}
 img.logo{max-width:100%;max-height:34px;filter:brightness(0) invert(1)}
 .logo.is-leaving{animation:leave .35s calc(var(--slot)*80ms) var(--ease) both}
 @keyframes leave{to{opacity:0}}
+/* A faixa de marcas leva à página Integrações: um brilho corre pela linha de cima de tempos em tempos;
+   ao passar o mouse a linha acende inteira, as marcas sobem em onda e a seta corre. */
+a.partners{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.partners-go{position:absolute;top:14px;right:0;display:inline-flex;align-items:center;gap:6px;font-size:12px;line-height:16px;letter-spacing:-.1px;color:rgba(255,255,255,.6);transition:color .35s var(--ease)}
+.partners-arrow{position:relative;width:14px;height:14px;overflow:hidden}
+.partners-arrow svg{position:absolute;inset:1px;width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.partners-arrow svg:first-child{transform:translateX(-14px)}
+.partners-line{position:absolute;inset:-1px 0 auto;height:1px;overflow:hidden;pointer-events:none}
+.partners-line::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.9);transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.partners-line::after{content:"";position:absolute;top:0;left:0;width:28%;height:1px;background:linear-gradient(90deg,transparent,#fff,transparent);animation:signal 7s 1.4s cubic-bezier(.45,0,.25,1) infinite both}
+@keyframes signal{0%{transform:translateX(-100%)}50%,100%{transform:translateX(358%)}}
+.partners .slot{opacity:.84;transition:transform .55s calc(var(--slot)*45ms) cubic-bezier(.22,1,.36,1),opacity .4s calc(var(--slot)*45ms)}
+.partners:is(:hover,:focus-visible) .slot{opacity:1;transform:translateY(-5px)}
+.partners:is(:hover,:focus-visible) .partners-go{color:#fff}
+.partners:is(:hover,:focus-visible) .partners-line::before{transform:none}
+.partners:is(:hover,:focus-visible) .partners-arrow svg:first-child{transform:none}
+.partners:is(:hover,:focus-visible) .partners-arrow svg:last-child{transform:translateX(14px)}
+.partners:focus-visible{outline:2px solid #fff;outline-offset:6px;border-radius:4px}
 
 @media (min-width:1800px){:root{--gutter:calc((100vw - 1680px)/2)}}
 @media (max-width:1240px){
@@ -84,7 +102,7 @@ img.logo{max-width:100%;max-height:34px;filter:brightness(0) invert(1)}
   .actions .btn{height:36px;padding:0 16px}
   .actions{gap:10px}
   .partners{height:120px}
-  .partners-label{top:10px}
+  .partners-label,.partners-go{top:10px}
   .logos{grid-template-columns:repeat(4,minmax(0,1fr))}
   .slot:nth-child(n+5){display:none}
   .slot:nth-child(4){justify-content:flex-end}
