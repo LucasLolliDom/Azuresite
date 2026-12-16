@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>construHUB Canal de Vendas, mais clientes para a sua loja | Azure Sistemas</title>
-<meta name="description" content="construHUB Canal de Vendas: uma loja virtual montada para você, especialistas cuidando das suas redes sociais e as construtoras da sua região pedindo cotação para a sua loja.">
+<meta name="description" content="construHUB Canal de Vendas: a sua loja virtual montada por um responsável do construHUB, a sua loja viralizando nas redes sociais e as construtoras da região pedindo cotação.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="menu.css">
 <link rel="stylesheet" href="end.css">
 <link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="ericka.css">
 <link rel="stylesheet" href="construhub.css">
 <link rel="stylesheet" href="comunidade.css">
 <link rel="stylesheet" href="canal-vendas.css">
@@ -22,8 +23,8 @@
 <!-- Barra fixa de vidro: a notícia some ao descer e volta ao subir; cada item troca de cor pelo que passa embaixo dele. -->
 <div class="topbar" id="topbar">
   <a class="notice" href="#entrar">
-    <span class="notice-text">construHUB Canal de Vendas: inscrições abertas para lojistas</span>
-    <span class="notice-go">Inscrever minha loja <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
+    <span class="notice-text">construHUB Canal de Vendas: loja virtual, redes sociais e construtoras</span>
+    <span class="notice-go">Escolher por onde começar <svg viewBox="0 0 14 10" aria-hidden="true"><path d="M1 5h11M8.5 1.5 12 5 8.5 8.5"/></svg></span>
   </a>
 
   <header class="nav">
@@ -62,138 +63,205 @@
 </div>
 
 <main class="com sv" style="--color:url(fundos/construhub.webp);--hue:#7fe39b;--hue-ink:#0b1a13">
-<!-- Abertura no jeito da Wonderful: foto cheia, o título embaixo à esquerda, o texto e os botões à direita e, na linha de baixo, as três frentes. -->
-<section class="sv-hero" aria-labelledby="page-title">
-  <img class="sv-hero-img" src="canal-vendas/abertura.webp" width="2200" height="1238" alt="" fetchpriority="high" decoding="async">
-  <div class="sv-hero-row">
-    <div>
+<!-- Abertura igual às outras páginas do construHUB, com a foto do bairro no lugar do fundo verde. -->
+<div class="ericka-stage hub-stage sv-top" id="ericka-stage" style="--color:url(canal-vendas/abertura.webp)">
+  <div class="ericka-bg" aria-hidden="true"><i class="ericka-silk"></i><i class="ericka-grain"></i></div>
+  <section class="ericka" id="ericka" aria-labelledby="page-title">
+    <div class="ericka-field" id="ericka-field" data-words="Loja virtual|Instagram|Reels|Pix|Entrega na obra|Construtoras|Cotação|Bairro|Clientes|Visualizações" aria-hidden="true"></div>
+    <div class="ericka-core" id="ericka-core">
       <p class="hub-logo"><img src="familia/logo-construhub.svg" width="1790" height="243" alt="construHUB"><span>Canal de Vendas</span></p>
-      <h1 id="page-title">Mais clientes<br>para a sua loja</h1>
+      <h1 id="page-title">Mais clientes para a sua loja</h1>
+      <p class="com-sub">Três jeitos de vender mais: uma loja virtual montada para você, a sua loja viralizando nas redes sociais e as construtoras da sua região pedindo cotação.</p>
+      <a class="btn ericka-cta" href="#entrar">Escolher por onde começar<span class="ericka-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg><svg viewBox="0 0 16 16"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></span></a>
     </div>
-    <div class="sv-hero-side">
-      <p>Uma loja virtual feita para você, especialistas nas suas redes sociais e as construtoras da sua região. Três jeitos de vender mais, com o construHUB do seu lado.</p>
-      <div class="sv-hero-actions">
-        <a class="sv-btn is-light" href="#entrar">Inscrever minha loja</a>
-        <a class="sv-btn" href="#frentes">Ver as três frentes</a>
-      </div>
-    </div>
-  </div>
-  <ol class="sv-strip" role="list">
-    <li><a href="#loja-virtual"><span>01</span>Loja virtual</a></li>
-    <li><a href="#redes"><span>02</span>Redes sociais</a></li>
-    <li><a href="#construtoras"><span>03</span>Construtoras</a></li>
-  </ol>
-</section>
+  </section>
+</div>
 
-<!-- As três frentes: a frase e um cartão de foto para cada uma, na ordem em que aparecem na página. -->
-<section class="say sv-fronts" id="frentes" aria-labelledby="fronts-title">
-  <h2 id="fronts-title">O Canal de Vendas junta <b>uma loja virtual montada para você</b>, <b>especialistas cuidando das suas redes</b> e <b>as construtoras da sua região</b> para a sua loja vender mais.</h2>
-  <ul class="shots sv-cards" role="list">
-    <li><a class="shot" href="#loja-virtual"><img src="canal-vendas/loja-virtual.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="label"><i></i>01</span><span class="shot-text">Crie a sua loja virtual pelo construHUB</span></a></li>
-    <li><a class="shot" href="#redes"><img src="canal-vendas/redes.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="label"><i></i>02</span><span class="shot-text">Apareça mais nas redes sociais</span></a></li>
-    <li><a class="shot" href="#construtoras"><img src="canal-vendas/construtora.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async"><span class="label"><i></i>03</span><span class="shot-text">Conheça mais construtoras</span></a></li>
-  </ul>
-</section>
-
-<!-- 01 Loja virtual: uma tela de exemplo da loja no computador e, na frente, o aviso do pedido chegando no Azure. -->
+<!-- 01 Loja virtual: uma loja com cara de home center grande, e o pedido caindo no Azure. -->
 <section class="sv-shop" id="loja-virtual" aria-labelledby="shop-title">
-  <div class="head">
-    <div>
-      <p class="label"><i></i>01 · Loja virtual</p>
-      <h2 id="shop-title">Crie a sua loja virtual pelo construHUB</h2>
-    </div>
-    <p>Um responsável do construHUB monta a loja com você, do catálogo ao primeiro pedido. Preço e estoque saem do Azure, então o que vende no site já baixa no sistema.</p>
+  <div class="sv-head">
+    <p class="label"><i></i>01 · Loja virtual</p>
+    <h2 id="shop-title">Crie a sua loja virtual pelo construHUB</h2>
+    <p>Um responsável do construHUB monta a sua loja com cara de loja grande: busca, departamentos, ofertas, Pix e parcelado, retirada na loja e entrega na obra. Preço e estoque vêm do Azure.</p>
+    <a class="sv-go" href="https://api.whatsapp.com/send?phone=5511999585000&amp;text=Quero%20criar%20minha%20loja%20virtual%20pelo%20construHUB." target="_blank" rel="noopener">Quero criar minha loja virtual<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></a>
+    <small class="sv-go-note">Você fala direto com o responsável pela sua loja.</small>
   </div>
-  <div class="sv-devices">
-    <div class="sv-screen" aria-label="Exemplo de loja virtual">
-      <div class="sv-bar" aria-hidden="true"><i></i><i></i><i></i><span>depositoexemplo.com.br</span></div>
-      <div class="store">
-        <div class="store-top">
-          <b class="store-name">Depósito Exemplo</b>
-          <span class="store-search">Buscar cimento, tinta, piso…</span>
-          <span class="store-cart">Carrinho · 2</span>
-        </div>
-        <div class="store-banner">
-          <p><small>Entrega na sua obra</small>Pediu até as 14h, chega amanhã</p>
-          <span class="store-pill">Retire na loja em 1 hora</span>
-        </div>
-        <p class="store-cats"><span class="is-on">Mais vendidos</span><span>Básico</span><span>Pisos</span><span>Tintas</span><span>Ferramentas</span><span>Elétrica</span></p>
-        <ul class="store-grid" role="list">
-          <li><span class="pic"><img src="canal-vendas/p-cimento.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span><b>Cimento CP II 50 kg</b><em>R$ 36,90</em><span class="add">Adicionar</span></li>
-          <li><span class="pic"><img src="canal-vendas/p-tinta.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span><b>Tinta acrílica branca 18 L</b><em>R$ 289,00</em><span class="add">Adicionar</span></li>
-          <li><span class="pic"><img src="canal-vendas/p-piso.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span><b>Porcelanato 60x60 cinza (m²)</b><em>R$ 54,90</em><span class="add">Adicionar</span></li>
-          <li><span class="pic"><img src="canal-vendas/p-furadeira.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span><b>Parafusadeira 12 V com bateria</b><em>R$ 249,00</em><span class="add">Adicionar</span></li>
-        </ul>
+
+  <div class="shop-wrap">
+    <div class="shop" role="group" aria-label="Exemplo de loja virtual">
+      <div class="shop-bar" aria-hidden="true"><i></i><i></i><i></i><span>depositoexemplo.com.br</span></div>
+      <p class="shop-promo"><span>Frete grátis na sua região acima de R$ 299</span><span>Retire na loja em 2 horas</span><span>5% de desconto no Pix</span></p>
+      <div class="shop-head">
+        <b class="shop-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Depósito <span>Exemplo</span></b>
+        <span class="shop-search">O que você precisa para a sua obra?<i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.500 4.500"/></svg></i></span>
+        <span class="shop-cep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.500-6.100-6.500-11a6.500 6.500 0 0 1 13 0C18.500 14.900 12 21 12 21z"/><circle cx="12" cy="10" r="2.300"/></svg><span><small>Entregar em</small>06700-000</span></span>
+        <span class="shop-user"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.500" r="3.800"/><path d="M4.500 20.500c1.300-4 4.200-5.800 7.500-5.800s6.200 1.800 7.500 5.800"/></svg><span><small>Olá, entre</small>Minha conta</span></span>
+        <span class="shop-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.500l2.200 11h10.300l2-8H6.400"/><circle cx="9" cy="19.500" r="1.400"/><circle cx="17" cy="19.500" r="1.400"/></svg><em id="shop-count">2</em><span class="sr-only"> itens no carrinho</span></span>
       </div>
+      <p class="shop-nav"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Departamentos</b><span>Materiais básicos</span><span>Pisos e revestimentos</span><span>Tintas</span><span>Ferramentas</span><span>Elétrica</span><span>Hidráulica</span><span>Banheiro</span><span class="is-hot">Ofertas</span></p>
+
+      <div class="shop-hero">
+        <div class="shop-main" style="--img:url(canal-vendas/b-sala.webp)">
+          <small>Semana do piso</small>
+          <p>Porcelanato amadeirado a partir de <b>R$ 59,90 o m²</b></p>
+          <span class="shop-btn">Ver ofertas</span>
+          <span class="shop-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></span>
+        </div>
+        <div class="shop-side" style="--img:url(canal-vendas/b-tinta.webp)"><small>Tintas</small><p>Até 10x sem juros</p></div>
+        <div class="shop-side" style="--img:url(canal-vendas/b-obra.webp)"><small>Básico da obra</small><p>Pediu hoje, chega amanhã</p></div>
+      </div>
+
+      <ul class="shop-perks" role="list">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9z"/><path d="m8.500 12 3.500 3.500L15.500 12 12 8.500z"/></svg><span><b>Pix</b>5% de desconto</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg><span><b>Cartão</b>Até 10x sem juros</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10 5.500 4h13L20 10M4 10v10h16V10M4 10h16"/><path d="M10 20v-5h4v5"/></svg><span><b>Retire na loja</b>Pronto em 2 horas</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4.500L21 12.500V16h-8"/><circle cx="6" cy="17.500" r="1.800"/><circle cx="17" cy="17.500" r="1.800"/></svg><span><b>Entrega na obra</b>Com caminhão próprio</span></li>
+      </ul>
+
+      <ul class="shop-cats" role="list">
+        <li><img src="canal-vendas/p-cimento.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Básicos</li>
+        <li><img src="canal-vendas/p-amadeirado.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Pisos</li>
+        <li><img src="canal-vendas/p-tinta.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Tintas</li>
+        <li><img src="canal-vendas/p-furadeira.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Ferramentas</li>
+        <li><img src="canal-vendas/p-fio.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Elétrica</li>
+        <li><img src="canal-vendas/p-tubo.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Hidráulica</li>
+        <li><img src="canal-vendas/p-vaso.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Banheiro</li>
+        <li><img src="canal-vendas/p-luminaria.webp" width="800" height="800" alt="" loading="lazy" decoding="async">Iluminação</li>
+      </ul>
+
+      <p class="shop-shelf-head"><b>Ofertas da semana</b><span>Ver todas</span></p>
+      <ul class="shop-shelf" role="list">
+        <li>
+          <span class="pic"><img src="canal-vendas/p-amadeirado.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><em class="tag">-20%</em></span>
+          <span class="stars" aria-hidden="true">★★★★★ <small>(312)</small></span>
+          <b>Porcelanato amadeirado 20x120 cm</b>
+          <s>R$ 74,90</s>
+          <strong>R$ 59,90 <small>/m²</small></strong>
+          <span class="pix">R$ 56,90 no Pix</span>
+          <span class="inst">ou 10x de R$ 5,99</span>
+          <span class="when">Retire hoje</span>
+          <button class="add" type="button" aria-label="Adicionar ao carrinho: porcelanato amadeirado">Adicionar</button>
+        </li>
+        <li>
+          <span class="pic"><img src="canal-vendas/p-cimento.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><em class="tag is-dark">Mais vendido</em></span>
+          <span class="stars" aria-hidden="true">★★★★★ <small>(1.204)</small></span>
+          <b>Cimento CP II 50 kg</b>
+          <s aria-hidden="true"></s>
+          <strong>R$ 36,90 <small>/saco</small></strong>
+          <span class="pix">R$ 35,06 no Pix</span>
+          <span class="inst">ou 3x de R$ 12,30</span>
+          <span class="when">Entrega amanhã</span>
+          <button class="add" type="button" aria-label="Adicionar ao carrinho: cimento">Adicionar</button>
+        </li>
+        <li>
+          <span class="pic"><img src="canal-vendas/p-argamassa.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span>
+          <span class="stars" aria-hidden="true">★★★★☆ <small>(488)</small></span>
+          <b>Argamassa AC-III 20 kg</b>
+          <s aria-hidden="true"></s>
+          <strong>R$ 42,90 <small>/saco</small></strong>
+          <span class="pix">R$ 40,76 no Pix</span>
+          <span class="inst">ou 3x de R$ 14,30</span>
+          <span class="when">Retire hoje</span>
+          <button class="add" type="button" aria-label="Adicionar ao carrinho: argamassa">Adicionar</button>
+        </li>
+        <li>
+          <span class="pic"><img src="canal-vendas/p-tinta.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><em class="tag">-15%</em></span>
+          <span class="stars" aria-hidden="true">★★★★★ <small>(207)</small></span>
+          <b>Tinta acrílica fosca branca 18 L</b>
+          <s>R$ 339,90</s>
+          <strong>R$ 289,00</strong>
+          <span class="pix">R$ 274,55 no Pix</span>
+          <span class="inst">ou 10x de R$ 28,90</span>
+          <span class="when">Entrega amanhã</span>
+          <button class="add" type="button" aria-label="Adicionar ao carrinho: tinta">Adicionar</button>
+        </li>
+        <li>
+          <span class="pic"><img src="canal-vendas/p-torneira.webp" width="800" height="800" alt="" loading="lazy" decoding="async"></span>
+          <span class="stars" aria-hidden="true">★★★★☆ <small>(96)</small></span>
+          <b>Torneira gourmet preta para cozinha</b>
+          <s aria-hidden="true"></s>
+          <strong>R$ 219,90</strong>
+          <span class="pix">R$ 208,90 no Pix</span>
+          <span class="inst">ou 10x de R$ 21,99</span>
+          <span class="when">Retire hoje</span>
+          <button class="add" type="button" aria-label="Adicionar ao carrinho: torneira">Adicionar</button>
+        </li>
+      </ul>
     </div>
-    <div class="sv-order" aria-label="Exemplo de pedido chegando no Azure">
-      <p class="sv-order-head"><span class="dot" aria-hidden="true"></span>Azure · agora</p>
+
+    <div class="sv-order" aria-label="Exemplo de aviso do Azure">
+      <p class="sv-order-head"><i class="dot"></i>Azure · agora</p>
       <b>Novo pedido no site</b>
-      <p>Ana Souza · 20 sacos de cimento e 4 de argamassa · entrega amanhã</p>
-      <p class="sv-order-total">R$ 1.184,00 <span>Pago no Pix</span></p>
+      <p>32 m² de porcelanato amadeirado e 6 sacos de argamassa · retira hoje</p>
+      <p class="sv-order-total">R$ 2.065,36<span>Pago no Pix</span></p>
       <p class="sv-order-note">Estoque atualizado · nota pronta para emitir</p>
     </div>
   </div>
-  <ol class="sv-steps" role="list">
-    <li><b>Conversa com o especialista</b>O que vender, até onde entregar, frete e retirada na loja.</li>
-    <li><b>A loja montada para você</b>Com os produtos do Azure, as fotos e as descrições prontas pela Ericka.</li>
-    <li><b>Pix, cartão e entrega</b>O cliente paga no site e escolhe receber na obra ou retirar.</li>
-    <li><b>Acompanhamento no começo</b>O responsável cuida das primeiras vendas e ajusta o que for preciso.</li>
-  </ol>
-  <p class="sv-note">Nomes, preços e endereço de exemplo.</p>
+  <p class="sv-note">Loja, nomes e preços de exemplo. Toque em Adicionar para testar.</p>
 </section>
 
-<!-- 02 Redes sociais: abas no jeito da Wonderful, uma foto grande para cada tipo de conteúdo, e embaixo o que o especialista faz. -->
+<!-- 02 Redes sociais: um vídeo da loja viralizando, com o agente de IA respondendo quem pergunta preço. -->
 <section class="sv-social" id="redes" aria-labelledby="social-title">
-  <p class="label"><i></i>02 · Redes sociais</p>
-  <h2 id="social-title">Mais gente da sua região<br>vendo a sua loja</h2>
-  <div class="tabs" role="tablist" aria-label="O que o especialista publica">
-    <button type="button" role="tab" id="tab-video" aria-controls="painel-video" aria-selected="true">Vídeos na loja</button>
-    <button type="button" role="tab" id="tab-obra" aria-controls="painel-obra" aria-selected="false" tabindex="-1">A obra do cliente</button>
-    <button type="button" role="tab" id="tab-oferta" aria-controls="painel-oferta" aria-selected="false" tabindex="-1">Oferta da semana</button>
-    <button type="button" role="tab" id="tab-bairro" aria-controls="painel-bairro" aria-selected="false" tabindex="-1">Anúncio no bairro</button>
+  <div class="sv-social-text">
+    <p class="label"><i></i>02 · Redes sociais</p>
+    <h2 id="social-title">Impulsione a sua loja. A gente garante as visualizações.</h2>
+    <p>Especialistas gravam, editam e impulsionam os vídeos da sua loja para quem mora e reforma perto de você. A meta de visualizações do mês vai no contrato.</p>
+    <ul class="sv-gets" role="list">
+      <li><b>Visualizações garantidas</b>Você escolhe o plano, e a meta do mês fica escrita no contrato.</li>
+      <li><b>Vídeo feito por especialista</b>Roteiro, gravação na sua loja e edição no formato que mais roda no Instagram e no TikTok.</li>
+      <li><b>Impulsionamento no bairro</b>O vídeo aparece para quem está perto da sua loja, não para o Brasil inteiro.</li>
+      <li><b>Um agente de IA no direct</b>Responde comentários e mensagens na hora, com o preço do Azure, e passa o orçamento para o balcão.</li>
+    </ul>
+    <a class="sv-go" href="https://api.whatsapp.com/send?phone=5511999585000&amp;text=Quero%20saber%20quanto%20custa%20para%20viralizar%20a%20minha%20loja%20nas%20redes%20sociais." target="_blank" rel="noopener">Ver quanto custa para viralizar<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></a>
   </div>
-  <div class="sv-stage" role="tabpanel" id="painel-video" aria-labelledby="tab-video">
-    <img src="canal-vendas/video.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
-    <h3>Vídeos na loja</h3>
-    <p>O especialista grava com a sua equipe: a dica do balconista, o produto novo, como escolher a argamassa certa.</p>
+
+  <div class="reel-wrap" id="reel" aria-label="Exemplo de vídeo da loja nas redes sociais" role="group">
+    <div class="reel">
+      <video class="reel-video" src="canal-vendas/reel.mp4" poster="canal-vendas/reel.webp" width="540" height="960" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      <p class="reel-views"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.500v11L13 8z"/></svg><span id="reel-views" data-to="1200000">1,2 mi</span> visualizações</p>
+      <div class="reel-side" aria-hidden="true">
+        <span><svg viewBox="0 0 24 24"><path d="M12 20.500S3.500 15.300 3.500 9.300A4.600 4.600 0 0 1 12 6.800a4.600 4.600 0 0 1 8.500 2.500c0 6-8.500 11.200-8.500 11.200z"/></svg><b id="reel-likes" data-to="48200">48,2 mil</b></span>
+        <span><svg viewBox="0 0 24 24"><path d="M20.500 11.500a8.500 8 0 0 1-12.300 7.200L3.500 20l1.400-4.200A8.500 8 0 1 1 20.500 11.500z"/></svg><b>1.204</b></span>
+        <span><svg viewBox="0 0 24 24"><path d="M21 4 10 14M21 4l-7 17-4-7-7-4z"/></svg><b>3.910</b></span>
+      </div>
+      <div class="reel-info" aria-hidden="true">
+        <p class="reel-who"><i>DE</i>depositoexemplo<span>Seguir</span></p>
+        <p class="reel-caption">O porcelanato que parece madeira e não tem medo de água. A partir de R$ 59,90 o m².</p>
+        <p class="reel-tag">Patrocinado · Para quem mora a até 5 km da loja</p>
+      </div>
+      <span class="reel-hearts" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+
+    <ol class="reel-chat" id="reel-chat" aria-label="Exemplo de conversa com o agente de IA">
+      <li class="from-client"><b>marina.reforma</b>Quanto tá o m² desse?</li>
+      <li class="from-agent"><b>Agente de IA · Depósito Exemplo</b>R$ 59,90 o m², com 5% de desconto no Pix. Quer que eu te mande o orçamento no direct?</li>
+      <li class="from-client"><b>marina.reforma</b>Quero! São 32 m², entrega no Jardim Europa?</li>
+      <li class="from-agent"><b>Agente de IA · Depósito Exemplo</b>Entrega amanhã. O orçamento já foi para o balcão, e o Carlos te chama em seguida.</li>
+    </ol>
+
+    <dl class="reel-stats">
+      <dt>Últimos 30 dias</dt>
+      <dd><b>1,2 mi</b>visualizações</dd>
+      <dd><b>18 mil</b>perfis do bairro</dd>
+      <dd><b>412</b>orçamentos no direct</dd>
+    </dl>
   </div>
-  <div class="sv-stage" role="tabpanel" id="painel-obra" aria-labelledby="tab-obra" hidden>
-    <img src="canal-vendas/obra.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
-    <h3>A obra do cliente</h3>
-    <p>O antes e o depois de quem comprou com você. Nada vende mais do que a obra pronta.</p>
-  </div>
-  <div class="sv-stage" role="tabpanel" id="painel-oferta" aria-labelledby="tab-oferta" hidden>
-    <img src="canal-vendas/oferta.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
-    <h3>Oferta da semana</h3>
-    <p>O produto parado no estoque vira a oferta da semana, com o preço que o Azure diz que ainda dá margem.</p>
-  </div>
-  <div class="sv-stage" role="tabpanel" id="painel-bairro" aria-labelledby="tab-bairro" hidden>
-    <img src="canal-vendas/bairro.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async">
-    <h3>Anúncio no bairro</h3>
-    <p>O anúncio aparece para quem mora e reforma perto da sua loja, não para o Brasil inteiro.</p>
-  </div>
-  <ul class="sv-does" role="list">
-    <li><b>Um especialista para a sua loja</b>Ele conhece material de construção e fala a língua do seu cliente.</li>
-    <li><b>O calendário do mês pronto</b>O que vai ao ar em cada dia, para você aprovar antes.</li>
-    <li><b>Gravação na sua loja</b>Com a sua equipe e os seus produtos, sem foto de banco de imagem.</li>
-    <li><b>Comentário vira orçamento</b>Quem pergunta preço vai direto para o WhatsApp do seu balcão.</li>
-  </ul>
+  <p class="sv-note">Vídeo, perfil e números de exemplo.</p>
 </section>
 
-<!-- 03 Construtoras: por último, a inscrição no canal. Fundo escuro, os passos e um pedido de cotação de exemplo. -->
+<!-- 03 Construtoras: escuro, os passos de um lado e um pedido de cotação do outro. -->
 <section class="sv-builders" id="construtoras" aria-labelledby="builders-title">
   <div class="sv-builders-bg" aria-hidden="true"></div>
   <div class="sv-builders-text">
     <p class="label is-dark"><i></i>03 · Construtoras</p>
     <h2 id="builders-title">Conheça mais construtoras. Elas pedem cotação, você responde.</h2>
     <ol class="sv-steps is-dark" role="list">
-      <li><b>Inscreva a sua loja no canal</b>Região de entrega, o que você vende, prazo e forma de pagamento.</li>
+      <li><b>Entre na comunidade construHUB</b>É por ela que a sua loja aparece para as construtoras da região.</li>
       <li><b>Receba os pedidos de cotação</b>Das construtoras e empreiteiras com obra perto de você.</li>
       <li><b>Responda pelo Azure</b>Com o preço e o estoque na tela, em poucos minutos.</li>
       <li><b>Feche e entregue</b>A construtora avalia a loja, e quem entrega bem recebe mais pedidos.</li>
     </ol>
-    <a class="sv-link" href="radar-de-obras.html">Ver as obras perto da sua loja no Radar de obras</a>
+    <a class="sv-go is-light" href="construhub-comunidade.html#entrar">Entrar na comunidade<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8.500 3.500 13 8l-4.500 4.500"/></svg></a>
   </div>
   <div class="quote" aria-label="Exemplo de pedido de cotação">
     <p class="quote-head"><span>Pedido de cotação</span><em>Novo</em></p>
@@ -211,18 +279,32 @@
   </div>
 </section>
 
-<!-- O final: inscrever a loja (WhatsApp com a mensagem escrita) ou falar com a gente (a janela de contato do site). -->
-<section class="sv-close" id="entrar" aria-labelledby="close-title">
-  <div class="sv-close-text">
-    <p class="hub-logo"><img src="familia/logo-construhub.svg" width="1790" height="243" alt="construHUB"><span>Canal de Vendas</span></p>
-    <h2 id="close-title">Inscreva a sua loja no Canal de Vendas</h2>
-    <p>Escolha por onde começar: a loja virtual, as redes sociais ou as construtoras. A gente monta o plano com você.</p>
-    <div class="sv-hero-actions">
-      <a class="sv-btn is-light" href="https://api.whatsapp.com/send?phone=5511999585000&amp;text=Quero%20inscrever%20minha%20loja%20no%20Canal%20de%20Vendas%20do%20construHUB." target="_blank" rel="noopener">Inscrever minha loja</a>
-      <a class="sv-btn" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Entrar em contato</a>
-    </div>
-  </div>
-  <div class="sv-close-photo"><img src="canal-vendas/entrega-obra.webp" width="1920" height="1080" alt="" loading="lazy" decoding="async"></div>
+<!-- O final: só as três opções, cada uma com a sua ação. -->
+<section class="sv-pick" id="entrar" aria-labelledby="pick-title">
+  <h2 id="pick-title">Por onde você quer começar?</h2>
+  <ul class="sv-pick-list" role="list">
+    <li>
+      <a href="https://api.whatsapp.com/send?phone=5511999585000&amp;text=Quero%20criar%20minha%20loja%20virtual%20pelo%20construHUB." target="_blank" rel="noopener">
+        <img src="canal-vendas/loja-virtual.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async">
+        <span class="sv-pick-num">01</span>
+        <span class="sv-pick-text"><b>Criar minha loja virtual</b><span class="sv-pick-go">Falar com o responsável</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="https://api.whatsapp.com/send?phone=5511999585000&amp;text=Quero%20saber%20quanto%20custa%20para%20viralizar%20a%20minha%20loja%20nas%20redes%20sociais." target="_blank" rel="noopener">
+        <img src="canal-vendas/redes.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async">
+        <span class="sv-pick-num">02</span>
+        <span class="sv-pick-text"><b>Viralizar nas redes</b><span class="sv-pick-go">Ver quanto custa</span></span>
+      </a>
+    </li>
+    <li>
+      <a href="construhub-comunidade.html#entrar">
+        <img src="canal-vendas/construtora.webp" width="1248" height="1872" alt="" loading="lazy" decoding="async">
+        <span class="sv-pick-num">03</span>
+        <span class="sv-pick-text"><b>Conhecer construtoras</b><span class="sv-pick-go">Entrar na comunidade</span></span>
+      </a>
+    </li>
+  </ul>
 </section>
 
 <section class="family" aria-labelledby="family-title">
@@ -327,6 +409,7 @@
   </svg>
 </footer>
 <script src="content.js"></script>
+<script src="ericka.js"></script>
 <script src="canal-vendas.js"></script>
 <script src="topbar.js"></script>
 <script src="menu.js"></script>
