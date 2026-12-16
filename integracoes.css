@@ -1,0 +1,24 @@
+/* Página de Integrações. A abertura e a rolagem são as de pagina.css; aqui a janela mostra as telas da prévia. */
+.is-int .win-view{background:#f5f6fa}
+.is-int .scene{display:block;padding:0}
+.is-int .scene img{display:block;width:100%;height:auto}
+
+/* Do clique ao primeiro pedido: escolhe à esquerda, a tela aparece à direita. Sem JavaScript, todas à vista. */
+.shot{margin:0;display:flex;flex-direction:column;gap:20px}
+.shot[hidden]{display:none}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 24px 60px rgba(0,0,0,.42)}
+.shot figcaption{max-width:34em;font-size:17px;line-height:25px;letter-spacing:-.02em;color:#fff;text-wrap:pretty}
+.places:not(.is-tabs) .shot figcaption{color:#3c3c3c}
+.is-tabs .shot>*{animation:reply-in .6s cubic-bezier(.22,1,.36,1) both}
+.is-tabs .shot figcaption{animation-delay:.18s}
+
+/* Cada canal tem o seu caminho */
+.ways-lead{max-width:34em;margin-top:18px;font-size:18px;line-height:26px;letter-spacing:-.02em;color:#5c5c5c;text-wrap:pretty}
+.shift .ways-lead+dl{margin-top:48px}
+
+@media (max-width:880px){
+  /* No celular a janela é estreita: a tela preenche a janela e mostra a área do conteúdo, sem o menu lateral. */
+  .is-rolling .is-int .scene img{height:var(--view);object-fit:cover;object-position:62% 0}
+  .shot figcaption{font-size:15px;line-height:22px}
+  .ways-lead{font-size:16px;line-height:24px}
+}
