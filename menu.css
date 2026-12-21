@@ -18,7 +18,7 @@
   .mega{position:absolute;inset:var(--bar) 0 auto;display:grid;column-gap:28px;align-items:start;max-height:calc(100svh - var(--bar) - var(--notice));overflow-y:auto;
     padding:40px var(--gutter) 44px calc(var(--gutter) + 136px);background:#fff;color:#171719;visibility:hidden;opacity:0;transition:opacity .2s,visibility 0s .2s}
   .is-open>.mega{visibility:visible;opacity:1;transition:opacity .2s,visibility 0s}
-  .mega-azure{grid-template-columns:repeat(3,minmax(0,1fr)) clamp(290px,32vw,460px);grid-template-rows:repeat(5,auto)}
+  .mega-azure{grid-template-columns:repeat(3,minmax(0,1fr)) clamp(290px,32vw,460px);grid-template-rows:repeat(6,auto)}
   /* As três listas dividem as mesmas linhas: se um texto quebra em dois, os vizinhos descem juntos. */
   .mega-azure>*{grid-row:1/-1}
   .mega-azure ul{display:grid;grid-template-rows:subgrid}

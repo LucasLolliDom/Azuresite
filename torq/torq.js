@@ -66,3 +66,9 @@
     watcher.observe(card);
   });
 })();
+
+// Voltar: se a pessoa veio de uma página da Azure, volta para ela; senão, vai para o início.
+document.querySelector('[data-back]')?.addEventListener('click', e => {
+  const veioDaAzure = document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1;
+  if (veioDaAzure) { e.preventDefault(); history.back(); }
+});

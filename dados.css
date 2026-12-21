@@ -264,3 +264,30 @@ main ul{margin:0;padding:0;list-style:none}
   .toast.is-wide{padding:18px}
   .offers li{margin-top:14px}
 }
+
+/* Abertura: o que o Dados entrega, em quatro atalhos, e um só convite, o da indústria. */
+.data-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1080px;margin:40px auto 0;text-align:left;border-block:1px solid rgba(255,255,255,.16)}
+.data-index a{position:relative;display:grid;gap:4px;padding:20px 22px 22px;transition:background-color .25s}
+.data-index a+a{border-left:1px solid rgba(255,255,255,.16)}
+.data-index a::after{content:"↓";position:absolute;top:18px;right:20px;font-size:15px;color:rgba(255,255,255,.4);transition:transform .25s,color .25s}
+.data-index a:hover{background:rgba(255,255,255,.06)}
+.data-index a:hover::after{transform:translateY(3px);color:var(--hue)}
+.data-index a:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+.data-n{margin-bottom:10px;font:400 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.04em;color:var(--hue)}
+.data-index b{font:300 20px/1.15 var(--display);letter-spacing:-.03em}
+.data-index small{font-size:14px;line-height:19px;letter-spacing:-.02em;color:rgba(255,255,255,.62)}
+.intro-industry{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 22px;margin-top:30px}
+.intro-industry p{font-size:16px;line-height:22px;letter-spacing:-.02em;color:rgba(255,255,255,.7)}
+.intro-industry b{font-weight:400;color:#fff}
+.intro .intro-industry .btn{margin-top:0}
+:is(#catalogo,#inflacao,#demanda,#mapa){scroll-margin-top:calc(var(--bar,64px) + 24px)}
+@media (max-width:880px){
+  .data-index{grid-template-columns:1fr 1fr;margin-top:32px}
+  .data-index a{padding:16px 16px 18px}
+  .data-index a:nth-child(3){border-left:0}
+  .data-index a:nth-child(n+3){border-top:1px solid rgba(255,255,255,.16)}
+  .data-index b{font-size:17px}
+  .data-index small{font-size:13px;line-height:17px}
+  .intro-industry{flex-direction:column;gap:14px}
+  .intro-industry p{max-width:22em;font-size:15px}
+}

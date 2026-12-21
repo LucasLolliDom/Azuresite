@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Azure Dados, os números do mercado da construção | Azure Sistemas</title>
-<meta name="description" content="Catálogo padrão de produtos, o Índice Azure de Inflação de Material (IAIM), previsão de demanda para a indústria e o mapa de preços da sua região, com os dados de mais de 500 lojas.">
+<meta name="description" content="Dados padronizados do material de construção: catálogo padrão de produtos, o Índice Azure de Inflação de Material (IAIM), previsão de demanda e o mapa de preços por região. Para a indústria, fale com o time de dados.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300..600&family=Inter:wght@400..600&family=IBM+Plex+Mono&display=swap">
@@ -63,8 +63,17 @@
 <section class="intro" aria-labelledby="page-title">
   <i class="intro-color" aria-hidden="true"></i>
   <h1 id="page-title"><span class="intro-name"><svg viewBox="0 0 1024 134" aria-hidden="true"><use href="#azure-mark"/></svg><span class="sr-only">Azure </span><span>Dados</span></span></h1>
-  <p class="intro-lead">Os dados de mais de 500 lojas de material de construção: um catálogo padrão, o índice de inflação do material, a previsão de demanda e o mapa de preços da sua região.</p>
-  <div class="intro-actions"><a class="btn btn-solid" data-contact href="https://api.whatsapp.com/send?phone=5511999585000">Tenho uma loja</a><a class="btn btn-line" href="#industria">Sou da indústria</a></div>
+  <p class="intro-lead">Os dados do varejo de material de construção, padronizados: cada produto com um nome só, o custo do material mês a mês, o que vai vender e o preço de cada região.</p>
+  <nav class="data-index" aria-label="O que o Azure Dados entrega">
+    <a href="#catalogo"><span class="data-n">01</span><b>Catálogo padrão</b><small>Um nome só para cada produto</small></a>
+    <a href="#inflacao"><span class="data-n">02</span><b>Índice de inflação</b><small>O custo do material, todo mês</small></a>
+    <a href="#demanda"><span class="data-n">03</span><b>Previsão de demanda</b><small>O que vai sair, onde e quando</small></a>
+    <a href="#mapa"><span class="data-n">04</span><b>Mapa de preços</b><small>O mercado de cada região</small></a>
+  </nav>
+  <div class="intro-industry">
+    <p><b>É da indústria?</b> Use os dados padronizados para planejar produção, distribuição e preço.</p>
+    <a class="btn btn-solid" data-contact="industria" href="https://api.whatsapp.com/send?phone=5511999585000">Falar com o time de dados</a>
+  </div>
   <div class="future" id="future">
     <img class="future-sky" src="dados/futuro.webp" width="2200" height="1244" alt="Cidade do futuro em construção, ao entardecer" fetchpriority="high">
     <span class="future-word" aria-hidden="true">Dados</span>
@@ -82,10 +91,10 @@
   <div class="formats-inner">
     <div class="formats-head">
       <h2 id="formats-title">O que uma empresa sozinha não consegue ver</h2>
-      <p>As compras e as vendas de mais de 500 lojas, organizadas em um catálogo só. É daí que saem o índice de inflação do material e a previsão de demanda.</p>
+      <p>As compras e as vendas das lojas, organizadas em um catálogo padrão. É daí que saem o índice de inflação do material e a previsão de demanda.</p>
     </div>
     <ul class="formats-row" role="list">
-      <li class="format is-catalogo">
+      <li class="format is-catalogo" id="catalogo">
         <img src="dados/compra.webp" width="880" height="1168" alt="" loading="lazy" decoding="async">
         <div class="sheet is-catalog">
           <h3>Catálogo padrão</h3>
@@ -100,7 +109,7 @@
         </div>
         <p class="format-text">Cada produto com um nome só, os mesmos atributos e a unidade certa, em todas as lojas.</p>
       </li>
-      <li class="format is-inflacao">
+      <li class="format is-inflacao" id="inflacao">
         <img src="dados/inflacao.webp" width="880" height="1168" alt="" loading="lazy" decoding="async">
         <div class="glass">
           <h3>IAIM<span>Índice Azure de Inflação de Material</span></h3>
@@ -110,7 +119,7 @@
         </div>
         <p class="format-text">Calculado todo mês com as compras e vendas reais das lojas, por categoria e por região.</p>
       </li>
-      <li class="format is-demanda">
+      <li class="format is-demanda" id="demanda">
         <img src="dados/demanda.webp" width="880" height="1168" alt="" loading="lazy" decoding="async">
         <div class="sheet">
           <p class="tag">Para a indústria</p>
@@ -126,7 +135,7 @@
   </div>
 </section>
 
-<section class="pricemap" aria-labelledby="map-title">
+<section class="pricemap" id="mapa" aria-labelledby="map-title">
   <div class="pricemap-inner">
     <div class="formats-head">
       <h2 id="map-title">Mapa de preços: a sua região, produto por produto</h2>
@@ -182,7 +191,7 @@
     <div class="industry-head">
       <p class="tag is-light">Para a indústria</p>
       <h2 id="industry-title">Saiba quanto do seu produto vai sair antes de produzir</h2>
-      <p>Fabricantes de material de construção recebem o que acontece no balcão de mais de 500 lojas: o que vendeu, quem ganhou e o que vai vender.</p>
+      <p>Fabricantes de material de construção recebem o que acontece no balcão das lojas de material de construção, em dados padronizados: o que vendeu, quem ganhou e o que vai vender.</p>
     </div>
     <ul class="offers-row" role="list"><li class="offer"><span class="offer-n" aria-hidden="true">01</span><h3>Sell-out por região</h3><p>Quanto do seu produto saiu do balcão, por região e por mês. O que o cliente levou, não o que foi para o distribuidor.</p></li><li class="offer"><span class="offer-n" aria-hidden="true">02</span><h3>Participação de mercado</h3><p>A sua marca ao lado da concorrência, região por região, e para onde cada uma está indo.</p></li><li class="offer"><span class="offer-n" aria-hidden="true">03</span><h3>Previsão de demanda</h3><p>Um modelo econométrico com o histórico de vendas, a sazonalidade e as obras em andamento em cada região.</p></li></ul>
     <div class="industry-cta">
