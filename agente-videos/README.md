@@ -1,0 +1,39 @@
+# Vídeos da Azure feitos em código
+
+Cada vídeo é uma página HTML animada. O navegador fotografa quadro a quadro, e o som entra por cima.
+
+## Gerar um vídeo
+
+```bash
+./clipes.sh                                  # extrai os trechos filmados (uma vez)
+node render.mjs 01-reajuste-de-precos        # imagem
+python3 som.py 01-reajuste-de-precos         # voz, trilha, efeitos, legenda e mp4 final
+```
+
+O resultado sai em `build/`. Para conferir o visual sem renderizar tudo: `node render.mjs <vídeo> --folha x24`.
+
+A proposta (`04`) usa trechos dos outros três: gere `01`, `02` e `03`, rode `./clipes.sh` de novo e só então gere a `04`.
+
+## Os três formatos
+
+| Formato | Quando usar | Duração | Voz | Modelo |
+|---|---|---|---|---|
+| Novidade | Ajuste pequeno | Até 30 s | Não | `videos/02-replicar-para-os-visiveis.html` |
+| Passo a passo | Ferramenta do dia a dia | 1 a 2 min | Narração | `videos/01-reajuste-de-precos.html` |
+| Lançamento | Mudança estrutural | Cerca de 1 min | Só falas pontuais | `videos/03-ericka.html` |
+
+## Onde fica cada coisa
+
+- `roteiros/`: título, descrição e falas de cada vídeo.
+- `voz/`: narração (ElevenLabs v4). Ao trocar uma fala, rode `python3 palavras.py`: ele mede o instante de cada palavra, e é isso que casa o clique com a voz.
+- `trilha/`: uma música por formato.
+- `clipes/`: cenas geradas no Higgsfield.
+- `base/`: marca, telas do sistema, cursor, câmera e efeitos.
+- `doc/`: imagem do fluxo.
+
+## Regras
+
+- Só dados fictícios. Nunca tela com dados de cliente.
+- As telas foram refeitas a partir dos vídeos públicos do canal. Confira com o sistema atual antes de publicar.
+- Nada é publicado sem aprovação.
+- Precisa de Node com Playwright, ffmpeg, Python com numpy e faster-whisper.

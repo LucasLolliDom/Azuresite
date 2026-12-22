@@ -1,0 +1,57 @@
+{
+  "formato": "passo-a-passo",
+  "ferramenta": "Reajuste de Preços",
+  "titulo": "Como reajustar preços em massa no Azure",
+  "descricao": "Quatro passos para reajustar uma família inteira de produtos em uma única tela: filtrar, definir o reajuste, conferir e aplicar por filial, com data de vigência.",
+  "trilha": "tutorial",
+  "voz": {
+    "motor": "elevenlabs_v4",
+    "voz": "Soraya"
+  },
+  "falas": [
+    {
+      "id": "a01",
+      "texto": "Precisa reajustar o preço de uma família inteira de produtos?"
+    },
+    {
+      "id": "a02",
+      "texto": "No Azure, isso leva quatro passos. E tudo acontece em uma única tela."
+    },
+    {
+      "id": "a03",
+      "texto": "Primeiro, abra o menu Estoque, e entre em Reajuste de Preços."
+    },
+    {
+      "id": "a04",
+      "texto": "Escolha a filial e a família. Depois, clique em Carregar Produtos."
+    },
+    {
+      "id": "a05",
+      "texto": "Segundo: clique em Definir reajuste para uma coluna."
+    },
+    {
+      "id": "a06",
+      "texto": "Escolha Preço de Venda, selecione Aumentar em, e digite o percentual. Neste exemplo, dez por cento."
+    },
+    {
+      "id": "a07",
+      "texto": "Terceiro, confira. O que mudou fica em verde, e o lucro e a rentabilidade recalculam na hora."
+    },
+    {
+      "id": "a08",
+      "texto": "Quer um preço diferente em um item? É só digitar direto na célula."
+    },
+    {
+      "id": "a09",
+      "texto": "Por último, clique em Aplicar Reajuste. Marque as filiais, defina a data em que os preços passam a valer, e confirme."
+    },
+    {
+      "id": "a10",
+      "texto": "Pronto. Setenta e um preços atualizados de uma vez, e o histórico anterior continua guardado."
+    },
+    {
+      "id": "a11",
+      "texto": "Filtrar. Reajustar. Conferir. Aplicar. Simples assim, no Azure."
+    }
+  ]
+}

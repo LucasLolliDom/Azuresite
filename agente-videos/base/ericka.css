@@ -1,0 +1,29 @@
+/* Painel da Ericka, como aparece dentro do sistema */
+.gav{position:absolute;right:0;top:0;bottom:0;width:520px;background:#f3f6f9;z-index:30;display:flex;flex-direction:column;box-shadow:-24px 0 60px -18px rgba(14,42,71,.4);font-family:"Open Sans",sans-serif}
+.gav .cb{height:70px;flex:none;background:linear-gradient(100deg,#1b365d,#0e2a47);color:#fff;display:flex;align-items:center;gap:13px;padding:0 18px;z-index:3}
+.gav .cb img{width:44px;height:44px;border-radius:50%;background:#dfe6ec;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+.gav .cb b{display:block;font-size:16px;letter-spacing:.03em}.gav .cb small{font-size:12px;opacity:.75}
+.gav .cb .ics{margin-left:auto;display:flex;gap:15px;opacity:.85}.gav .cb .ics .i{width:17px;height:17px}
+.gav .msgs{flex:1;position:relative;overflow:hidden}
+.gav .rolo{position:absolute;left:0;right:0;top:0;padding:20px 20px;display:flex;flex-direction:column;gap:16px}
+.gav .eu{align-self:flex-end;max-width:400px;background:#1b365d;color:#fff;border-radius:14px 14px 4px 14px;padding:12px 16px;font-size:14.500px;line-height:1.4;transform-origin:100% 100%}
+.gav .ela{background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(20,40,70,.1);padding:18px 20px;color:#333;font-size:14px;transform-origin:0 0}
+.gav .ela .rt{color:#6b7785;font-size:13px}
+.gav .ela .num{font:600 40px/1.15 "Funnel Sans";letter-spacing:-.035em;color:#14294a;margin:2px 0 12px}
+.gav .bar{display:grid;grid-template-columns:148px 1fr 78px;align-items:center;height:31px;font-size:13px;color:#46525e}
+.gav .bar i{height:13px;border-radius:3px;background:#1b365d;transform-origin:0 50%;display:block}
+.gav .bar b{text-align:right;color:#14294a;font-variant-numeric:tabular-nums}
+.gav .lnh{display:flex;align-items:center;height:42px;border-top:1px solid #edf0f4;font-size:14px;color:#3d4955}.gav .lnh small{color:#8a95a1;margin-left:9px;font-size:12.500px}.gav .lnh b{margin-left:auto;color:#14294a;font-variant-numeric:tabular-nums}
+.gav .acs{display:flex;gap:8px;margin-top:14px}
+.gav .ac{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:7px;border:1px solid #d4dbe3;font-size:12.500px;color:#1b365d;font-weight:600;background:#fff;white-space:nowrap}.gav .ac .i{width:14px;height:14px}
+.gav .ent{flex:none;padding:12px 16px 8px;background:#fff;border-top:1px solid #e2e7ed;z-index:3}
+.gav .ent .cxa{height:46px;border:1.500px solid #cfd8e2;border-radius:12px;display:flex;align-items:center;padding:0 8px 0 15px;font-size:14.500px;color:#22303d;position:relative}
+.gav .ent .cxa em{color:#98a3af;font-style:normal;position:absolute}
+.gav .ent .cxa .env{margin-left:auto;width:32px;height:32px;border-radius:9px;background:#1b365d;color:#fff;display:grid;place-items:center}.gav .ent .env .i{width:16px;height:16px}
+.gav .ent p{font-size:10.500px;color:#8a95a1;text-align:center;margin-top:7px}
+.gav .pts{display:flex;gap:6px;padding:14px 18px;background:#fff;border-radius:12px;width:72px;position:absolute;box-shadow:0 2px 10px rgba(20,40,70,.1);visibility:hidden}.gav .pts i{width:8px;height:8px;border-radius:50%;background:#1b365d}
+.gav .pop{position:absolute;background:#fff;border-radius:14px;box-shadow:0 24px 60px -10px rgba(14,42,71,.45),0 0 0 1px rgba(14,42,71,.08);padding:18px;width:330px;z-index:20;visibility:hidden;transform-origin:70% 100%;color:#22303d}
+.gav .pop h5{font-size:14.500px;margin-bottom:12px}
+.gav .seg{display:flex;background:#eef2f6;border-radius:9px;padding:4px;position:relative}.gav .seg span{flex:1;height:34px;display:grid;place-items:center;font-size:13px;font-weight:600;color:#6b7785;position:relative}.gav .seg u{position:absolute;left:4px;top:4px;bottom:4px;width:calc((100% - 8px)/3);background:#fff;border-radius:7px;box-shadow:0 1px 4px rgba(14,42,71,.2)}
+.gav .hor{display:flex;align-items:center;justify-content:space-between;margin:14px 0;font-size:13.500px;color:#46525e}.gav .hor b{font:600 25px "Funnel Sans";letter-spacing:-.02em;color:#14294a;background:#eef2f6;border-radius:9px;padding:4px 14px;min-width:92px;text-align:center}
+.gav .pop .ok{height:40px;border-radius:9px;background:#1b365d;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14px}

@@ -1,0 +1,95 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Novidade: Replicar para os visíveis</title>
+<link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/erp.css">
+<style>
+#palco{background:var(--creme)}
+.g{font:400 168px/1.02 "Funnel Sans";letter-spacing:-.05em;color:#1c1b1a}
+.cartela{position:absolute;left:960px;top:540px;width:760px;height:108px;margin:-54px 0 0 -380px;background:#fff;border-radius:24px;display:flex;align-items:center;padding:0 22px 0 34px;font:500 31px Inter;letter-spacing:-.025em;box-shadow:0 22px 46px -22px rgba(60,50,30,.3),0 0 0 1px rgba(60,50,30,.06)}
+.st{margin-left:auto;position:relative;width:190px;height:64px;border-radius:16px;background:#f3f2ee;font:600 25px Inter;letter-spacing:.01em;color:#4d5a66;display:grid;place-items:center}
+.st u{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none;border-radius:16px;background:#d6efda;color:#c62828;opacity:0}
+.janela{position:absolute;left:0;top:0;width:1440px;height:810px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(40,40,30,.1),0 60px 110px -40px rgba(60,50,30,.4)}
+.faixa{position:absolute;left:0;right:0;top:0;height:34px;background:#c0392b;color:#fff;display:flex;align-items:center;justify-content:center;gap:9px;font-weight:600;font-size:13.500px;z-index:6;visibility:hidden}
+.erp .lin .in{position:absolute;color:#c62828;font-weight:700;opacity:0}
+.erp .lin.r{overflow:hidden}
+.risco{position:absolute;width:7px;height:30px;border-radius:4px;left:0;top:0;visibility:hidden}
+.bt{position:absolute;left:960px;top:560px;width:760px;height:190px;margin:-95px 0 0 -380px;border-radius:40px;background:var(--verde);color:#fff;display:flex;align-items:center;justify-content:center;gap:30px;font:600 64px "Open Sans";letter-spacing:-.02em;box-shadow:0 40px 70px -26px rgba(50,110,50,.6)}
+</style>
+<div id="palco">
+  <div class="cena" id="c1"><div id="orb"></div><div class="centro g" style="font-size:132px"><div id="t1">Seis produtos<br>para mudar.</div></div></div>
+  <div class="cena" id="c2"><div class="g abs" id="t2" style="left:130px;top:440px;font-size:150px">Um por um?</div></div>
+  <div class="cena" id="c3"><div class="centro"><div class="g" id="t3" style="font-size:220px;position:relative;white-space:pre"><span id="sel" style="position:absolute;inset:6px -14px -6px;background:#cfe6f5;border-radius:12px;transform-origin:0 50%;transform:scaleX(0)"></span><span id="ed" style="position:relative">Um por um?</span><i id="car" style="display:inline-block;width:9px;height:.8em;background:var(--azul);margin-left:12px;vertical-align:-.06em;opacity:0"></i></div></div></div>
+  <div class="cena" id="c4"><div id="mundo" class="abs" style="transform-origin:0 0"><div class="janela" id="jan"></div></div></div>
+  <div class="cena" id="c5" style="background:var(--creme)"><div class="centro"><div class="g" style="font-size:240px;display:flex;gap:70px;align-items:baseline"><span id="n1">1 edição.</span></div><div class="g" id="n2" style="font-size:240px;color:var(--verde)"><span id="cont">1</span> produtos.</div></div></div>
+  <div class="cena" id="c6" style="background:var(--creme)"><div class="bt" id="bt"></div><div class="centro" id="feito" style="top:0"><div class="g" id="tf" style="font-size:150px">Gravado.</div></div></div>
+  <div class="cena" id="c7" style="background:var(--creme)"><div class="centro" id="fim1" style="gap:34px"><div style="font:500 34px Inter;letter-spacing:-.02em;color:#8b867c" id="sobre">Novo no Cadastro de Produto</div><div class="g" id="t7">Replicar para<br>os visíveis</div></div><div class="centro" id="fim2"><div id="logo" style="color:#080808"></div></div></div>
+</div>
+<script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../voz/tempos.js"></script><script src="../base/kit.js"></script><script src="../base/erp.js"></script>
+<script>
+const B=60/112, c=(comp,tempo=0)=>(comp*4+tempo)*B;   // c(3,2) = compasso 3, tempo 2: tudo acontece na batida
+const PRETA='<svg viewBox="0 0 40 40" width="100%" height="100%"><path d="M5.200 3.100 C6.900 2.700 35.800 17.200 36.500 19.300 C36.700 20.500 24.900 21.300 22.700 22.900 C20.600 24.700 17.400 36.500 15.600 36.700 C13.700 36.600 3.900 4.500 5.200 3.100 Z" fill="#141413"/></svg>';
+const AB=['ABAJUR CUPULA RETA BRANCO','ABAJUR ARTICULADO PRETO','ABAJUR TRIPE MADEIRA','ABAJUR TOUCH DIMERIZAVEL','ABAJUR CERAMICA AZUL','ABAJUR INFANTIL LUA'];
+const NOMES=['Abajur cúpula reta','Abajur articulado','Abajur tripé madeira','Abajur touch','Abajur cerâmica azul','Abajur infantil lua'];
+$('#orb').innerHTML=AB.map((n,i)=>`<div class="cartela" id="k${i}">${NOMES[i]}<div class="st">ATIVO<u>INATIVO</u></div></div>`).join('');
+const L=[['01284','ABAJUR CUPULA RETA BRANCO','13 - ABAJUR'],['01290','FILTRO DE LINHA 5 TOMADAS','5 - ELETRICA'],['01301','ABAJUR ARTICULADO PRETO','13 - ABAJUR'],['01317','ROLO PARA PINTURA 23CM','27 - PINTURA'],['01322','REJUNTE FLEXIVEL 5KG','41 - ACABAMENTO'],['01340','ABAJUR TRIPE MADEIRA','13 - ABAJUR'],['01352','ABAFADOR DE RUIDOS','23 - FERRAMENTAS'],['01366','ABAJUR TOUCH DIMERIZAVEL','13 - ABAJUR'],['01371','JOELHO ESGOTO 150X45','26 - HIDRAULICA'],['01388','ABAJUR CERAMICA AZUL','13 - ABAJUR'],['01395','ESGUICHO PONTEIRA DUPLA','23 - FERRAMENTAS'],['01402','ABAJUR INFANTIL LUA','13 - ABAJUR'],['01419','NUMERO P/ APARTAMENTO','46 - DECORAÇÃO'],['01433','MACARICO PORTATIL','23 - FERRAMENTAS'],['01440','PERFIL U PARA VIDRO','22 - UTILIDADES'],['01452','CHAPEU DE PESCADOR','25 - CASA E CAMPO']];
+const W=[92,392,190,322,340], lupa=ic('search','width:13px;height:13px');
+$('#jan').innerHTML=Erp.casca(`<div class="cartao" style="position:absolute;inset:20px 22px 0"><div class="cab">${ic('tags','width:18px;height:18px')}Manutenção de Cadastro de Produto<span class="x">${ic('x','width:17px;height:17px')}</span></div>
+ <div class="barra"><div class="alt">${ic('pencil')}<span id="alt">0 produto(s) com alteração</span></div><div class="btn">${ic('maximize-2')}Tela cheia</div>${Erp.campo('fMod','Modo de atualização','Individual (só os editados)','chevron-down','height:34px;font-size:13px;width:250px')}<div class="btn">${ic('undo-2')}Descartar</div><div class="btn v">${ic('save')}Gravar Alterações</div></div>
+ <div style="position:relative;height:0" id="fx"><div class="faixa" id="faixa">${ic('zap','width:15px;height:15px')}Modo "REPLICAR PARA OS VISÍVEIS" ativo: ao editar uma célula, o valor vale para todos os produtos visíveis.</div></div>
+ <div class="barra2" id="b2"><span class="ag">Agrupamento</span><div class="btn">${ic('funnel')}Filtros</div><div class="btn">${ic('sheet')}Excel</div><div class="busca">${ic('search','width:14px;height:14px')}Buscar...</div></div>
+ <div class="grade" id="gr">${Erp.linha(['Código','Descrição','Status','Família','Controla Validade/Lote'].map((h,i)=>[W[i],h,i===2?'c':'e']),'h')}${Erp.linha([[W[0],lupa],[W[1],lupa],[W[2],'(Todos)'],[W[3],'<span id="fFam">(Todos)</span>'+ic('chevron-down','margin-left:auto;width:13px;height:13px')],[W[4],'(Todos)']],'f')}${L.map(([k,d,f],i)=>Erp.linha([[W[0],`<span>${k}</span>`,'c'],[W[1],`<span>${d}</span>`,'e'],[W[2],`<i class="ed"></i><span class="at">ATIVO</span><b class="in">INATIVO</b>`,'c'],[W[3],`<span>${f}</span>`,'e'],[W[4],'<span>Não</span>','e']],`r ${f.startsWith('13')?'ab':'nao'}`)).join('')}</div></div>`,{aberto:'network'});
+$('#jan .erp').insertAdjacentHTML('beforeend',Erp.lista('lMod',['Individual (só os editados)','Replicar para os visíveis'],1,'width:250px')+Erp.lista('lFam',['5 - ELETRICA','13 - ABAJUR','22 - UTILIDADES','23 - FERRAMENTAS'],1,`width:${W[3]}px`)+Erp.lista('lSta',['ATIVO','INATIVO'],1,`width:${W[2]}px`)+`<div class="toast" id="ok" style="right:auto">${ic('circle-check')}Valor replicado para 6 produto(s) visível(is)</div>`);
+const J=$('#jan'), P=e=>pos(e,J), poe=(l,e,dy=2)=>{const r=P(e); $(l).style.left=r.x+'px'; $(l).style.top=r.y+r.h+dy+'px'};
+poe('#lMod','#fMod'); const cFam=$('#fFam').parentElement, cSta=$('.ab .in').parentElement; poe('#lFam',cFam); poe('#lSta',cSta);
+$('#bt').innerHTML=ic('save','width:72px;height:72px')+'Gravar Alterações'; $('#logo').innerHTML=marca(620);
+
+const cur=new Cursor('#palco',104,PRETA); gsap.set(cur.el,{autoAlpha:0}); const CO=['#008ac8','#ffad0a','#4ca747','#1b365d'];
+const vai=(x,y,t,d=.45,cv=.14)=>cur.vai({x,cx:x,cy:y},t-d,d,{curva:cv});       // chega exatamente em t
+let k=0; function estouro(x,y,t,n=9){for(let i=0;i<n;i++){const e=document.createElement('i'); e.className='risco'; e.style.background=CO[(i+k)%4]; $('#palco').append(e); const a=-Math.PI*.98+i*(Math.PI*1.96/(n-1)), r0=46, r1=112+((i*37)%34); tl.set(e,{autoAlpha:1,x:x+Math.cos(a)*r0-3,y:y+Math.sin(a)*r0-15,rotation:a*57.3+90,scaleY:.3},t).to(e,{x:x+Math.cos(a)*r1-3,y:y+Math.sin(a)*r1-15,scaleY:1,duration:.22,ease:'power3.out'},t).to(e,{scaleY:0,autoAlpha:0,duration:.2,ease:'power2.in'},t+.2)} k++}
+
+/* 0. Seis cartões em órbita */
+cena('#c1',0,c(2)); entra('#t1',.05,{s:.05,d:.6});
+{const q={a:0,r:0}, K=AB.map((_,i)=>$('#k'+i)); K.forEach((e,i)=>{e.style.zIndex=1});
+ tl.fromTo(q,{a:-2.2,r:1.7},{a:.35,r:1,duration:c(1)-.02,ease:'power2.out',onUpdate(){if(tl.time()>c(1)) return; K.forEach((e,i)=>{const a=q.a+i*Math.PI/3, z=Math.sin(a); gsap.set(e,{x:Math.cos(a)*690*q.r,y:z*372*q.r,scale:.62+.1*z,opacity:1,zIndex:z>0?3:1})})}},0);
+ const ye=i=>-325+i*130; const a1=.35; K.forEach((e,i)=>tl.fromTo(e,{x:Math.cos(a1+i*Math.PI/3)*690,y:Math.sin(a1+i*Math.PI/3)*372,scale:.62+.1*Math.sin(a1+i*Math.PI/3)},{x:460,y:ye(i),scale:.98,duration:.62,ease:'mola',immediateRender:false},c(1)-.1+i*.025)); som('whoosh',c(1)-.25,.8);
+ tl.to('#t1',{autoAlpha:0,scale:.9,duration:.2,ease:'power2.in'},c(1)-.16);
+ cena('#c2',c(1),c(2)-.02); entra('#t2',c(1,.1),{s:.09,d:.5});
+ cur.em(1700,1200,c(1)-.1); [0,1,2].forEach(i=>{const t=c(1,1+i); vai(1660,540+ye(i)+6,t,.42,.3); cur.clica(t,`#k${i} .st`,{escala:.92}); tl.to(`#k${i} u`,{opacity:1,duration:.06},t+.03)});
+ tl.to(K,{x:1500,duration:.4,ease:'power3.in',stagger:.02},c(2)-.42)}
+
+/* 2. A frase é editada no lugar */
+cena('#c3',c(2)-.02,c(3)); {const a=pos($('#t2'),$('#palco')), b=pos($('#ed'),$('#palco')); /* o mesmo texto anda até o centro */ tl.fromTo('#t3',{scale:150/220,x:a.cx-b.cx,y:a.cy-b.cy},{scale:1,x:0,y:0,duration:.5,ease:'azure'},c(2)-.02)}
+vai(1580,650,c(2,.75),.5,.2); cur.clica(c(2,1)); tl.to('#sel',{scaleX:1,duration:.26,ease:'power2.inOut'},c(2,1)+.04); 
+{const T='De uma vez.', t0=c(2,2); tl.set('#sel',{autoAlpha:0},t0).set('#car',{opacity:1},t0); digita('#ed',T,t0,T.length/(B*1.25)); tl.to('#car',{opacity:0,duration:.01},c(3)-.2); vai(1780,960,c(2,2.4),.5); tl.to('#t3',{scale:1.05,duration:c(3)-t0,ease:'none'},t0)}
+
+/* 3. O modo novo */
+const cam=new Camera('#mundo','#jan',0,0); cena('#c4',c(3)-.02,c(8));
+{const m=P('#fMod'), z=2.75, X=960, Y=430; cam.ja(m,{z,cx:X,cy:Y},0); tl.fromTo('#jan',{autoAlpha:0,scale:.9,transformOrigin:`${m.cx}px ${m.cy}px`},{autoAlpha:1,scale:1,duration:.5,ease:'mola'},c(3)-.02); som('whoosh',c(3)-.15,.6);
+ vai(X+250,Y+14,c(3,1),.45); cur.clica(c(3,1),'#fMod',{escala:.985}); Erp.foca('#fMod',c(3,1),c(3,3)+.2); Erp.abre('#lMod',c(3,1)+.03); vai(X+90,Y+(17+2+34+17)*z+16,c(3,2.6),.5); Erp.realca('#lMod',c(3,2.2)); cur.clica(c(3,3),'#lMod .hi',{escala:.985}); troca('#fMod>span','Replicar para os visíveis',c(3,3)+.05); Erp.fecha('#lMod',c(3,3)+.12); estouro(X+90,Y+190,c(3,3)+.02);
+ // faixa vermelha do modo ativo
+ tl.set('#faixa',{autoAlpha:1},c(4)-.05).fromTo('#faixa',{height:0},{height:34,duration:.35,ease:'mola'},c(4)-.05).to(['#fx'],{height:34,duration:.35,ease:'mola'},c(4)-.05); som('pop',c(4),.9); const f=P('#faixa'); cam.vai({x:0,cx:748,cy:f.y+40},{z:1.36,cx:960,cy:420},c(3,3.4),.7); vai(1500,900,c(4,.4),.6)}
+
+/* 4. O filtro deixa só a família */
+{const DY=34, f=P(cFam), z=2.5; const cy=f.cy+DY; cam.vai({x:0,cx:f.cx-160,cy:cy+90},{z,cx:960,cy:520},c(4,1.4),.75); const sx=960+160*z, sy=520-90*z; $('#lFam').style.marginTop=DY+'px';
+ vai(sx+120,sy+20,c(4,3),.55); cur.clica(c(4,3)); Erp.abre('#lFam',c(4,3)+.03); vai(sx-20,sy+(15+2+34+17)*z+16,c(5,-.3),.4); Erp.realca('#lFam',c(5,-.5)); cur.clica(c(5),'#lFam .hi',{escala:.985}); troca('#fFam','13 - ABAJUR',c(5)+.05); Erp.fecha('#lFam',c(5)+.1); estouro(sx-20,sy+170,c(5)+.02);
+ const r0=P('.r'); cam.vai({x:0,cx:r0.x+668,cy:r0.y+DY+130},{z:1.4,cx:960,cy:540},c(5)+.08,.8); $$('.nao').forEach((e,i)=>{tl.to(e,{height:0,opacity:0,borderBottomWidth:0,duration:.4,ease:'azure'},c(5,.8)+i*.035)}); som('cascata',c(5,.8),1); vai(1500,960,c(5,1),.6);
+ // cinco viram depois do primeiro
+ const s=P(cSta), y0=r0.y+DY; cam.vai({x:0,cx:s.cx-182,cy:y0+88},{z:3.1,cx:960,cy:540},c(5,2.4),.85); const X=960+182*3.1, Yk=i=>540+(y0+14+28*i-(y0+88))*3.1; $('#lSta').style.top=y0+30+'px';
+ vai(X+60,Yk(0)+12,c(6),.6); cur.clica(c(6)); Erp.abre('#lSta',c(6)+.03); vai(X+40,Yk(0)+(16+34+17)*3.1+12,c(6,1.6),.45); Erp.realca('#lSta',c(6,1.2)); cur.clica(c(6,2),'#lSta .hi',{escala:.985}); Erp.fecha('#lSta',c(6,2)+.08);
+ const vira=(e,t)=>{tl.to($('.at',e),{opacity:0,duration:.08,ease:'none'},t).fromTo($('.in',e),{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.32,ease:'mola'},t).fromTo($('.ed',e),{opacity:0,scaleX:0,transformOrigin:'0 50%'},{opacity:1,scaleX:1,duration:.24},t); som('pop',t,.95)};
+ const A=$$('.ab'); vira(A[0],c(6,2)+.06); estouro(X+40,Yk(0),c(6,2)+.04); vai(1660,170,c(6,3.2),.5); A.slice(1).forEach((e,i)=>vira(e,c(7,i*.5)));
+ $('#ok').style.left=s.cx-420+'px'; $('#ok').style.top=y0+6*28+20+'px'; tl.fromTo('#ok',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.4,ease:'mola'},c(7,2.5)); const q={n:0}; tl.fromTo(q,{n:0},{n:6,duration:B*2.5,ease:'none',immediateRender:false,onUpdate(){$('#alt').textContent=Math.round(q.n)+' produto(s) com alteração'}},c(7)); cam.vai({x:0,cx:s.cx-182,cy:y0+88},{z:3.2,cx:960,cy:540},c(7,.2),c(8)-c(7,.2)-.3,'none'); tl.to('#jan',{autoAlpha:0,scale:1.06,duration:.24,ease:'power2.in'},c(8)-.26); vai(2050,300,c(8)-.1,.5)}
+
+/* 5. A conta */
+cena('#c5',c(8)-.03,c(9)+.02); tl.fromTo('#n1',{autoAlpha:0,y:90},{autoAlpha:1,y:0,duration:.5},c(8)-.03).fromTo('#n2',{autoAlpha:0,y:90},{autoAlpha:1,y:0,duration:.5},c(8,1)-.03); som('teclao',c(8),.6);
+{const q={n:1}; $('#cont').textContent='1'; tl.fromTo(q,{n:1},{n:6,duration:B*1.25,ease:'none',immediateRender:false,onUpdate(){$('#cont').textContent=Math.round(q.n)}},c(8,1)+.05); [0,1,2,3,4].forEach(i=>som('tique',c(8,1+.25*(i+1)),1)); tl.fromTo('#cont',{scale:1},{scale:1,duration:.01},c(8,2.4)); som('teclao',c(8,2.25),.8); tl.to('#c5 .centro',{scale:.92,autoAlpha:0,duration:.2,ease:'power2.in'},c(9)-.2)}
+
+/* 6. Gravar */
+cena('#c6',c(9)-.02,c(10,2)+.02); tl.fromTo('#bt',{autoAlpha:0,scale:.7,y:60},{autoAlpha:1,scale:1,y:0,duration:.5,ease:'mola'},c(9)-.02); som('pop',c(9),.8); vai(1190,640,c(9,1.9),.62,.25); cur.clica(c(9,2),null,{v:1.2}); som('teclao',c(9,2),.7);
+tl.to('#bt',{scale:.93,duration:.08,ease:'power2.out'},c(9,2)).to('#bt',{scale:1,duration:.28,ease:'back.out(3)'},c(9,2)+.09); estouro(1190,620,c(9,2)+.03,13);
+tl.to('#bt',{width:190,marginLeft:-95,borderRadius:95,duration:.45,ease:'azure'},c(9,3)-.05).to('#bt',{fontSize:0,gap:0,duration:.18,ease:'power2.in'},c(9,3)-.1); $('#bt').insertAdjacentHTML('beforeend',`<span id="vv" style="position:absolute;inset:0;display:grid;place-items:center">${ic('check','width:104px;height:104px;stroke-width:2.600')}</span>`); tl.to('#bt>svg',{autoAlpha:0,duration:.12},c(9,3)-.1).fromTo('#vv',{autoAlpha:0,scale:.2,rotation:-40},{autoAlpha:1,scale:1,rotation:0,duration:.45,ease:'mola'},c(9,3)+.12); som('sucesso',c(9,3)+.12,.9); vai(1720,1230,c(9,3.4),.6);
+tl.to('#bt',{y:-175,duration:.5,ease:'azure'},c(10)-.1); gsap.set('#feito',{y:120}); entra('#tf',c(10)-.02,{d:.5}); tl.to('#c6',{autoAlpha:0,duration:.18,ease:'none'},c(10,2)-.18);
+
+/* 7. Nome da novidade e assinatura */
+cena('#c7',c(10,2)-.02); tl.fromTo('#sobre',{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:.5},c(10,2)); entra('#t7',c(10,2)+.08,{s:B/2,d:.55}); tl.to('#fim1',{scale:1.035,duration:c(12)-c(10,2),ease:'none'},c(10,2)); tl.to('#fim1',{autoAlpha:0,y:-70,duration:.28,ease:'power3.in'},c(12)-.28);
+cur.em(1300,1200,c(12)-.3); vai(1310,640,c(12,.9),.6,.2); tl.fromTo('#logo',{autoAlpha:0,scale:.6,y:60},{autoAlpha:1,scale:1,y:0,duration:.6,ease:'mola'},c(12)-.04); cur.clica(c(12,1)); tl.to('#logo',{scale:.96,duration:.08},c(12,1)).to('#logo',{scale:1,duration:.4,ease:'back.out(3)'},c(12,1)+.08); estouro(1310,620,c(12,1)+.03,13); cur.some(c(12,2.5)); som('final',c(13)-.02,.8);
+pronto(29.4,{trilha:'novidade',volume:1.35,fade:.8});
+</script></html>

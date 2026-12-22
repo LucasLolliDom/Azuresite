@@ -1,0 +1,61 @@
+{
+  "formato": "lancamento",
+  "ferramenta": "Agente de vídeos",
+  "titulo": "A proposta: um agente que faz os vídeos da Azure",
+  "descricao": "Do código aprovado ao vídeo publicado, com o sim de uma pessoa em cada etapa.",
+  "trilha": "tutorial",
+  "voz": {
+    "motor": "elevenlabs_v4",
+    "voz": "Soraya"
+  },
+  "falas": [
+    {
+      "id": "p01",
+      "texto": "A Azure lança novidade toda semana. E explicar cada uma em vídeo virou um trabalho à parte."
+    },
+    {
+      "id": "p02",
+      "texto": "Esta é a proposta: um agente que faz os vídeos da Azure."
+    },
+    {
+      "id": "p03",
+      "texto": "Quando uma alteração é aprovada no GitHub, ele lê o código e entende o que mudou para quem usa o sistema."
+    },
+    {
+      "id": "p04",
+      "texto": "Depois, o Geder recebe um e-mail. Cada novidade chega com um roteiro pronto e um botão. Ele aceita uma, todas, ou nenhuma."
+    },
+    {
+      "id": "p05",
+      "texto": "O tamanho da novidade define o formato."
+    },
+    {
+      "id": "p06",
+      "texto": "Ajuste pequeno vira um vídeo curto, sem narração, direto ao ponto."
+    },
+    {
+      "id": "p07",
+      "texto": "Ferramenta do dia a dia vira um passo a passo narrado."
+    },
+    {
+      "id": "p08",
+      "texto": "E mudança estrutural vira um filme de lançamento."
+    },
+    {
+      "id": "p09",
+      "texto": "O vídeo pronto volta por e-mail, em anexo. O Geder assiste, e aprova ou pede ajuste."
+    },
+    {
+      "id": "p10",
+      "texto": "Aprovado, ele vai para o YouTube com título, descrição, capítulos e legenda."
+    },
+    {
+      "id": "p11",
+      "texto": "Nada é publicado sem o sim de uma pessoa. E um passo a passo custa menos de um dólar."
+    },
+    {
+      "id": "p12",
+      "texto": "O código muda. O vídeo fica pronto."
+    }
+  ]
+}

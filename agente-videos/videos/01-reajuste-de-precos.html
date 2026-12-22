@@ -1,0 +1,138 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Passo a passo: Reajuste de Preços</title>
+<link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/erp.css">
+<style>
+#palco{background:var(--paper)}
+.fio{position:absolute;left:0;top:0;width:760px;height:1080px;background:linear-gradient(90deg,var(--paper) 82%,rgba(251,251,253,0));z-index:3}
+.passo{position:absolute;left:110px;top:0;width:520px;height:1080px;z-index:4;visibility:hidden}
+.passo .n{position:absolute;left:-10px;top:196px;font:600 330px/1 "Funnel Sans";letter-spacing:-.06em}
+.passo h2{position:absolute;top:548px;font:600 76px/1.02 "Funnel Sans";letter-spacing:-.04em}
+.passo p{position:absolute;top:742px;font:500 29px/1.35 Inter;letter-spacing:-.015em;color:var(--ink-2);width:500px;visibility:hidden}
+.passo p b{color:var(--ink);font-weight:600}
+.trilho{position:absolute;left:110px;top:962px;z-index:5;display:flex;gap:10px;visibility:hidden}
+.trilho i{width:64px;height:6px;border-radius:3px;background:#dcdce1;position:relative;overflow:hidden}
+.trilho i:after{content:"";position:absolute;inset:0;background:var(--c);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.ficha{position:absolute;width:560px;height:118px;background:#fff;border-radius:22px;box-shadow:0 24px 50px -20px rgba(20,30,50,.22),0 0 0 1px rgba(20,30,50,.05);display:flex;align-items:center;padding:0 30px;font:500 24px Inter;letter-spacing:-.02em}
+.ficha b{margin-left:auto;font:600 34px "Funnel Sans";color:var(--marinho)}
+.ficha small{display:block;font:500 17px Inter;color:#9a9aa1;margin-top:4px}
+.tecla{position:relative;width:236px;height:236px;border-radius:42px;background:linear-gradient(#fff,#f6f6f8);border:2px solid var(--linha);box-shadow:0 10px 0 #d8d8dd,0 34px 44px -14px rgba(20,30,50,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;font:600 29px Inter;letter-spacing:-.02em;color:var(--ink)}
+.tecla .i{width:74px;height:74px;stroke-width:1.7}
+</style>
+<div id="palco">
+  <div class="cena" id="s1"><div class="centro" style="top:-150px"><h1 class="t" id="q" style="font-size:118px;font-weight:600;width:1500px">Precisa reajustar o preço<br>de uma <span style="color:var(--azul)">família inteira</span><br>de produtos?</h1></div><div id="fichas"></div></div>
+  <div id="mundo" style="visibility:hidden"><div class="note" id="note"><div class="tampa"></div><div class="tela" id="tela"></div><div class="base"></div></div></div>
+  <div class="fio" id="fio" style="visibility:hidden"></div>
+  <div class="cena" id="s2" style="z-index:4"><h1 class="t" id="tit" style="position:absolute;left:110px;top:352px;font-size:104px;font-weight:600;line-height:1">Como<br>reajustar<br>preços<br>em massa</h1><div id="quatro" style="position:absolute;left:110px;top:806px;display:flex;gap:16px"></div></div>
+  <div id="passos"></div><div class="trilho" id="trilho"></div>
+  <div class="passo" id="fim71"><div class="n" id="n71" style="color:var(--verde);font-size:290px;top:236px">0</div><h2>preços<br>atualizados</h2><p id="hist"><b>Histórico guardado.</b><br>Cada vigência anterior continua no sistema.</p></div>
+  <div class="cena" id="s9" style="z-index:8;background:var(--paper)"><div class="centro" style="flex-direction:row;gap:46px;top:-40px" id="teclas"></div><div class="centro" id="lock"><div id="marca" style="color:#080808"></div></div></div>
+</div>
+<script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../voz/tempos.js"></script><script src="../base/kit.js"></script><script src="../base/erp.js"></script>
+<script>
+/* ---------- montagem ---------- */
+const CORES=['#008ac8','#f2a100','#4ca747','#1b365d'];
+$('#fichas').innerHTML=[[120,770,'Martelo Super Pro 29mm','85,00'],[700,830,'Soquete estriado 32mm','43,00'],[1270,760,'Colher de pedreiro 9"','58,50'],[-150,920,'Disco de lixa grão 16','4,50'],[410,980,'Formão chanfrado 1/4"','31,50'],[1000,975,'Serra tico-tico BU36','19,50'],[1590,910,'Prumo de centro 300g','51,00']].map(([x,y,n,p])=>`<div class="ficha" style="left:${x}px;top:${y}px"><div>${n}<small>Ferramentas</small></div><b>R$ ${p}</b></div>`).join('');
+const home=`<div id="home"><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">${['Vendas','Estoque','Financeiro'].map(n=>`<div class="cartao" style="height:210px"><div class="cab" style="height:42px;font-size:14.5px">${n}</div><div style="padding:20px;display:grid;gap:14px">${[86,64,74].map(w=>`<i style="height:13px;width:${w}%;background:#e4eaee;border-radius:4px"></i>`).join('')}</div></div>`).join('')}</div><div class="cartao" style="height:420px;margin-top:20px"><div class="cab" style="height:42px;font-size:14.5px">Pautas do dia</div><div style="padding:24px;display:grid;gap:22px">${[70,52,80,44,66].map(w=>`<i style="height:14px;width:${w}%;background:#e9eef1;border-radius:4px"></i>`).join('')}</div></div></div>`;
+const reaj=`<div id="reaj" style="visibility:hidden;position:absolute;inset:20px 22px 0">
+ <div class="cartao" id="pre" style="position:absolute;left:0;right:0;top:0;height:376px;overflow:visible"><div class="cab">${ic('tags','width:18px;height:18px')}Reajuste de Preços<span class="x">${ic('expand','width:17px;height:17px')}</span></div>
+  <div style="padding:22px 24px"><div style="font-weight:700;color:#5b6772;letter-spacing:.04em">PRÉ-FILTRO</div><div style="color:#7b8792;margin:6px 0 24px">A Filial é obrigatória (os preços são por filial). Reduza o volume antes de carregar.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px 22px;width:1100px">${Erp.campo('fFil','Filial *','Selecione')}${Erp.campo('fFam','Família','Todas')}${Erp.campo('fSta','Status dos Produtos','ATIVO')}${Erp.campo('fAlm','Almoxarifado','Todos')}${Erp.campo('fFor','Fornecedor','Todos')}</div>
+  <div style="display:flex;gap:10px;margin-top:26px"><div class="btn a" id="bCar">${ic('download')}Carregar Produtos</div><div class="btn">Limpar Filtros</div></div></div>
+  ${Erp.lista('lFil',['1 - LOJA MATRIZ','2 - FILIAL 2','3 - FILIAL 3'],0,'left:24px;top:172px;width:352px')}${Erp.lista('lFam',['22 - UTILIDADES DOMÉSTICAS','23 - FERRAMENTAS','26 - HIDRÁULICA','27 - PINTURA'],1,'left:398px;top:172px;width:352px')}</div>
+ <div class="cartao" id="gra" style="position:absolute;left:0;right:0;top:0;height:800px;visibility:hidden"><div class="cab">${ic('tags','width:18px;height:18px')}Reajuste de Preços<span class="x">${ic('expand','width:17px;height:17px')}</span></div>
+  <div class="barra"><div class="alt">${ic('pencil')}<span id="alt">0 produto(s) com alteração</span></div>${Erp.campo('fMod','Modo de atualização','Individual (só os editados)','chevron-down','height:34px;font-size:13px;width:236px')}<div class="btn" id="bDef">${ic('wand-sparkles')}Definir reajuste para uma coluna</div><div class="btn">${ic('undo-2')}Descartar</div><div class="btn v" id="bApl">${ic('save')}Aplicar Reajuste</div></div>
+  <div class="barra2"><span class="ag">Agrupamento</span><div class="btn">${ic('maximize-2')}Tela cheia</div><div class="btn">${ic('funnel')}Filtros</div><div class="btn">${ic('sheet')}Excel</div><div class="busca">${ic('search','width:14px;height:14px')}Buscar...</div></div>${Erp.gradePrecos()}</div></div>`;
+$('#tela').innerHTML=Erp.casca(home+reaj,{aberto:'house',sub:['Entrada de Mercadorias','Reajuste de Preços','Inventário']});
+$('#tela .erp').insertAdjacentHTML('beforeend',`<div class="veu" id="m1-veu"></div><div class="modal" id="m1" style="width:600px;overflow:visible"><div class="tit" style="border-radius:6px 6px 0 0">Aplicar reajuste em percentual ou valor</div><div class="corpo">O reajuste será aplicado a todos os produtos visíveis, respeitando os filtros do grid.
+  <div style="display:grid;gap:22px;margin-top:26px">${Erp.campo('cCol','Coluna a reajustar','Selecione')}<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">${Erp.campo('cOpe','Operação','Selecione')}${Erp.campo('cTip','Tipo de reajuste','Percentual (%)')}</div>${Erp.campo('cVal','Valor do reajuste','0,0000',null)}</div></div>
+  <div class="pe" style="border-radius:0 0 6px 6px"><div class="btn">Cancelar</div><div class="btn v" id="b1">${ic('check')}Aplicar Reajuste</div></div>${Erp.lista('lCol',['Custo Bruto','% Lucro','% Rentabilidade','Preço de Venda'],3,'left:20px;top:178px;width:560px')}${Erp.lista('lOpe',['Aumentar em','Reduzir em'],0,'left:20px;top:240px;width:272px')}</div>
+ <div class="veu" id="m2-veu"></div><div class="modal" id="m2" style="width:620px"><div class="tit">Aplicar reajuste: filiais e vigência</div><div class="corpo"><div style="display:grid;grid-template-columns:1fr 1fr;gap:24px"><div><b style="color:#5b6772">Filiais de destino</b><div style="border:1px solid #dfe4e8;border-radius:4px;margin-top:10px">${['Selecionar todos','1 - LOJA MATRIZ','2 - FILIAL 2','3 - FILIAL 3','4 - FILIAL 4'].map((x,i)=>`<div id="fil${i}" style="display:flex;gap:11px;align-items:center;height:38px;padding:0 12px;border-bottom:1px solid #eef1f3;color:#36424d"><span class="cx"><i>${ic('check')}</i></span>${x}</div>`).join('')}</div></div>
+  <div><div style="height:26px"></div>${Erp.campo('cVig','Vigência (a partir de)','&nbsp;','calendar')}<div style="margin-top:24px;background:#f1f6f9;border-radius:5px;padding:16px;font-size:14px;line-height:1.55;color:#3a4a58"><span id="calc">71 produto(s) x 0 filial(is)</span><br><b id="calc2" style="font-size:19px;color:#1f3a68">0 gravação(ões)</b></div></div></div></div><div class="pe"><div class="btn">Cancelar</div><div class="btn v" id="b2">${ic('check')}Confirmar e Aplicar</div></div></div>
+ <div class="toast" id="ok">${ic('circle-check')}71 gravação(ões) aplicada(s)</div>`);
+Erp.centra('#m1',190); Erp.centra('#m2',200);
+$('#passos').innerHTML=[['Filtre os<br>produtos',['<b>Estoque</b> › Reajuste de Preços','Escolha a <b>filial</b> e a <b>família</b>','Clique em <b>Carregar Produtos</b>']],['Defina o<br>reajuste',['Clique em <b>Definir reajuste para uma coluna</b>','Coluna: <b>Preço de Venda</b>','Operação: <b>Aumentar em</b>','Valor: <b>10%</b>']],['Confira',[]],['Aplique',['Clique em <b>Aplicar Reajuste</b>','Marque as <b>filiais</b>','Defina a <b>vigência</b>','<b>Confirme</b> e pronto']]].map(([h,ps],i)=>`<div class="passo" id="p${i+1}"><div class="n" style="color:${CORES[i]}">${i+1}</div><h2>${h}</h2>${ps.map((p,k)=>`<p class="k${k}" ${i===3?'style="top:660px"':''}>${p}</p>`).join('')}</div>`).join('');
+$('#trilho').innerHTML=CORES.map(c=>`<i style="--c:${c}"></i>`).join('');
+$('#quatro').innerHTML=CORES.map((c,i)=>`<div style="width:78px;height:78px;border-radius:24px;background:${c};color:#fff;font:600 40px 'Funnel Sans';display:grid;place-items:center">${i+1}</div>`).join('');
+$('#teclas').innerHTML=[['funnel','Filtrar'],['percent','Reajustar'],['circle-check','Conferir'],['save','Aplicar']].map(([i,n])=>`<div class="tecla">${ic(i)}${n}</div>`).join('');
+$('#marca').innerHTML=marca(560);
+
+/* ---------- tempo ---------- */
+let t=.5; const F={}; const diz=(id,pausa=.35)=>{F[id]=t; t=fala(id,t)+pausa};
+diz('a01',.3); diz('a02',.45); diz('a03',.25); diz('a04',1.1); diz('a05',.45); diz('a06',1.25); diz('a07',.35); diz('a08',.75); diz('a09',.95); diz('a10',.7); diz('a11',0);
+const FIM=t+2.3, cam=new Camera('#note','#tela',28,28), cur=new Cursor('#tela',38), W={cx:720,cy:450}, w=(z=.78,cx=1300,cy=520)=>({z,cx,cy});
+const largo=(t,d=1.1)=>cam.vai({x:0,...W},w(),t,d);
+
+/* 0. A pergunta */
+cena('#s1',0,F.a02+.5); entra('#q',.35,{s:.07}); gsap.set('.ficha',{y:420});
+tl.to('.ficha',{y:0,duration:1.3,stagger:{each:.07,from:'center'}},.9); tl.to('.ficha',{y:'-=26',duration:3.6,ease:'none',stagger:.02},2.3); som('whoosh',.9,.35);
+tl.to('.ficha',{y:460,duration:.55,ease:'power3.in',stagger:.02},F.a02-.35); some('#q',F.a02-.3,{y:-60,d:.45});
+
+/* 1. Título e notebook */
+cena('#s2',F.a02,F.a03+.2); entra('#tit',F.a02+.1,{s:.07});
+tl.set('#mundo',{autoAlpha:1},F.a02); cam.ja({x:0,...W},w(.78,2500,520),0); cam.vai({x:0,...W},w(.78,1330,520),F.a02+.05,1.15,'sai'); som('whoosh',F.a02+.05,.6);
+tl.fromTo('#quatro>*',{autoAlpha:0,scale:.3,y:20},{autoAlpha:1,scale:1,y:0,duration:.6,ease:'mola',stagger:.11},quando('a02','quatro')); [0,1,2,3].forEach(i=>som('pop',quando('a02','quatro')+i*.11,.55));
+cam.vai({x:0,...W},w(.83,1330,520),quando('a02','tudo'),1.6);
+tl.set('#fio',{autoAlpha:1},F.a03); some('#s2',F.a03-.25,{y:0,d:.4});
+
+/* passos à esquerda */
+const passo=(n,t,ate)=>{const e=`#p${n}`; tl.set(e,{autoAlpha:1},t).fromTo(e+' .n',{autoAlpha:0,y:70,scale:.86},{autoAlpha:1,y:0,scale:1,duration:.75,ease:'mola'},t).fromTo(e+' h2',{autoAlpha:0,y:36},{autoAlpha:1,y:0,duration:.7},t+.12); som('passo',t,.6);
+  tl.fromTo(`#trilho i:nth-child(${n})`,{'--p':0},{'--p':1,duration:ate-t,ease:'none'},t); tl.to(e,{autoAlpha:0,y:-30,duration:.35,ease:'power2.in'},ate-.3)};
+const dica=(n,k,t,ate)=>{tl.fromTo(`#p${n} .k${k}`,{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.45},t); if(ate) tl.to(`#p${n} .k${k}`,{autoAlpha:0,y:-14,duration:.22,ease:'power2.in'},ate-.2)};
+tl.fromTo('#trilho',{autoAlpha:0},{autoAlpha:1,duration:.5},F.a03+.2);
+
+/* Passo 1: filtrar */
+passo(1,F.a03+.05,F.a05); 
+let a=quando('a03','Estoque'), b=quando('a03','Reajuste'); dica(1,0,a-.1,F.a04+.15);
+cam.vai({x:0,cx:330,cy:330},{z:1.42,cx:1240,cy:500},F.a03+.35,1.2);
+cur.em(520,560,F.a03); cur.mostra(F.a03+.3);
+tl.to('.lado',{clipPath:'inset(0 0px 0 0)',duration:.4},a-.45); cur.vai({x:110,cx:110,cy:252},a-.75,.75); cur.clica(a+.12,'.m-boxes'); tl.set('.m-house',{backgroundColor:'transparent'},a+.15).set('.m-boxes',{backgroundColor:'#008ac8',color:'#fff'},a+.15).to('.m-boxes em',{rotation:90,duration:.25},a+.15).to('.sub',{height:108,duration:.4},a+.15);
+{const s=pos('.s1',$('#tela')); cur.vai({x:s.x,cx:s.x+120,cy:s.cy},b-.35,.6); tl.to('.s1',{color:'#fff',backgroundColor:'#2a3038',duration:.15},b+.2); cur.clica(b+.6,'.s1',{escala:1});}
+const c1=b+.75; tl.to('.lado',{clipPath:'inset(0 180px 0 0)',duration:.4},c1+.1).to('.sub',{height:0,duration:.4},c1+.1).to('#home',{autoAlpha:0,duration:.2,ease:'none'},c1).fromTo('#reaj',{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:.55},c1+.12);
+cam.vai({x:0,cx:470,cy:270},{z:1.38,cx:1400,cy:500},c1+.05,1.1);
+{const f=quando('a04','filial'), m=quando('a04','família'), k=quando('a04','clique'), kk=quando('a04','Produtos'); dica(1,1,F.a04+.15,k); 
+ cur.vai('#fFil',f-.7,.5,{fx:.7}); cur.clica(f-.18,'#fFil',{escala:1}); Erp.foca('#fFil',f-.15,f+.75); Erp.abre('#lFil',f-.1); {const i=pos($('#lFil .hi'),$('#tela')); cur.vai({x:0,cx:i.x+90,cy:i.cy},f+.08,.28)} Erp.realca('#lFil',f+.28); cur.clica(f+.42); troca('#fFil>span','1 - LOJA MATRIZ',f+.48); Erp.fecha('#lFil',f+.5);
+ cur.vai('#fFam',m-.18,.36,{fx:.7}); cur.clica(m+.2,'#fFam',{escala:1}); Erp.foca('#fFam',m+.22,m+1.2); Erp.abre('#lFam',m+.26); {const i=pos($('#lFam .hi'),$('#tela')); cur.vai({x:0,cx:i.x+110,cy:i.cy},m+.46,.3)} Erp.realca('#lFam',m+.68); cur.clica(m+.86); troca('#fFam>span','23 - FERRAMENTAS',m+.92); Erp.fecha('#lFam',m+.94);
+ dica(1,2,k,F.a05); cur.vai('#bCar',k-.1,.75); cur.clica(kk+.15,'#bCar');
+ const c=kk+.35; tl.to('#pre',{autoAlpha:0,y:-18,duration:.25,ease:'power2.in'},c).fromTo('#gra',{autoAlpha:0,y:30},{autoAlpha:1,y:0,duration:.6},c+.18).fromTo('#gra .r',{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:.4,stagger:.028},c+.32); som('cascata',c+.32,.7);
+ largo(c-.05,1.2)}
+
+/* Passo 2: reajustar */
+passo(2,F.a05-.02,F.a07-.45);
+{const k=quando('a05','clique'), f=quando('a05','coluna'); dica(2,0,k,F.a06+.1); const r=pos('#bDef',$('#tela')); cam.vai({x:0,cx:r.cx-60,cy:r.cy+170},{z:1.5,cx:1290,cy:500},k-.25,1.15); cur.vai('#bDef',k+.15,1); cur.clica(f+.25,'#bDef'); Erp.modal('#m1',f+.42); cam.vai({x:0,cx:720,cy:395},{z:1.56,cx:1310,cy:530},f+.45,1);
+ const v=quando('a06','Venda'), s=quando('a06','selecione'), u=quando('a06','Aumentar'), g=quando('a06','digite'), z=quando('a06','dez'), e=F.a06;
+ cur.vai('#cCol',e-.12,.5,{fx:.55}); cur.clica(e+.42,'#cCol',{escala:1}); Erp.foca('#cCol',e+.44,v+.5); Erp.abre('#lCol',e+.48); {const i=pos($('#lCol .hi'),$('#tela')); cur.vai({x:0,cx:i.x+130,cy:i.cy},e+.72,.45)} Erp.realca('#lCol',e+1.05); cur.clica(v+.3); troca('#cCol>span','Preço de Venda',v+.36); Erp.fecha('#lCol',v+.38); dica(2,1,e+.3,s);
+ dica(2,2,s,g); cur.vai('#cOpe',s-.05,.4,{fx:.6}); cur.clica(s+.38,'#cOpe',{escala:1}); Erp.foca('#cOpe',s+.4,u+.75); Erp.abre('#lOpe',s+.44); {const i=pos($('#lOpe .hi'),$('#tela')); cur.vai({x:0,cx:i.x+80,cy:i.cy},s+.62,.3)} Erp.realca('#lOpe',s+.84); cur.clica(u+.4); troca('#cOpe>span','Aumentar em',u+.46); Erp.fecha('#lOpe',u+.48);
+ dica(2,3,g,F.a07-.5); cur.vai('#cVal',g-.05,.5,{fx:.3}); cur.clica(g+.5,'#cVal',{escala:1}); Erp.foca('#cVal',g+.52,z+1.5); troca('#cVal>span','',z-.1); digita('#cVal>span','10,0000',z,10,{ini:''});
+ const y=e+VOZ.a06.d+.1; cur.vai('#b1',y-.42,.5); cur.clica(y+.12,'#b1'); Erp.fechaModal('#m1',y+.28); window.Y=y+.42}
+
+/* Passo 3: conferir, em tela cheia */
+{const y=Y; cam.vai({x:0,...W},w(),y-.1,.9); PRODUTOS.forEach(([,,c,p],i)=>{const n=Math.round(p*110)/100, q=y+.15+i*.035, r=`.r${i} `; tl.to($$(r+'.ed'),{opacity:1,duration:.25},q); conta($(r+'.pr'),p,n,q,.7); conta($(r+'.lu'),lucro(c,p),lucro(c,n),q,.7,x=>brl(x,4)); conta($(r+'.re'),rentab(c,p),rentab(c,n),q,.7,x=>brl(x,4))}); som('cascata',y+.15,.9);
+ {const q={n:0}; tl.fromTo(q,{n:0},{n:71,duration:.7,immediateRender:false,onUpdate(){$('#alt').textContent=Math.round(q.n)+' produto(s) com alteração'}},y+.15)}
+ passo(3,F.a07-.1,F.a09-.1); const v=quando('a07','que'), l=quando('a07','lucro'); const c=pos($('.r8 .pr').parentElement,$('#tela'));
+ tl.to('#fio',{autoAlpha:0,duration:.6},v-.1).to('#p3',{autoAlpha:0,x:-60,duration:.4,ease:'power2.in'},v-.2).to('#trilho',{autoAlpha:0,duration:.3},v-.2);
+ cam.vai({x:0,cx:c.x-290,cy:c.cy-20},{z:2.3,cx:960,cy:540},v-.15,1.5);
+ const f=$('#tela .erp'); f.insertAdjacentHTML('beforeend','<div class="luz" id="luz1"></div><div class="luz" id="luz2"></div>'); const g=pos('.r0',$('#tela'));
+ Object.assign($('#luz1').style,{left:c.x-206+'px',top:g.y-2+'px',width:'322px',height:'452px'}); tl.to('#luz1',{opacity:1,duration:.45},l-.2).to('#luz1',{opacity:0,duration:.4},F.a08-.15);
+ // um item à mão: 93,50 vira 89,90
+ const o=quando('a08','um'), dg=quando('a08','digitar'), cel=$('.r8 .pr'), [, ,cc]=PRODUTOS[8]; Object.assign($('#luz2').style,{left:c.x-1160+'px',top:c.y-3+'px',width:'1290px',height:c.h+6+'px'});
+ tl.to('#luz2',{opacity:1,duration:.4},o).to('#luz2',{opacity:0,duration:.4},F.a08+VOZ.a08.d+.45); cam.vai({x:0,cx:c.x-232,cy:c.cy},{z:2.65,cx:960,cy:540},o-.2,1.3);
+ cur.em(c.x-260,c.y+190,F.a08-.5); cur.vai({x:0,cx:c.cx+34,cy:c.cy+4},o+.2,.8); cur.clica(dg-.35); 
+ cel.parentElement.insertAdjacentHTML('beforeend','<i id="cx" style="position:absolute;inset:0;border:2px solid #008ac8;background:#fff;opacity:0"></i><u id="cd" style="position:absolute;right:9px;text-decoration:none;opacity:0;color:#1f3a68"></u>');
+ tl.set(['#cx','#cd'],{opacity:1},dg-.28); const fd=digita('#cd','89,90',dg-.1,7); conta('.r8 .lu',lucro(cc,93.5),lucro(cc,89.9),fd+.15,.7,x=>brl(x,4)); conta('.r8 .re',rentab(cc,93.5),rentab(cc,89.9),fd+.15,.7,x=>brl(x,4));
+ tl.set('#cx',{opacity:0},fd+.12).set('#cd',{opacity:0},fd+.12); const qq={k:0}; tl.fromTo(qq,{k:0},{k:1,duration:.001,ease:'none',immediateRender:false,onUpdate(){cel.textContent=qq.k>.5?'89,90':'93,50'}},fd+.12); som('tique',fd+.15,.8);
+ tl.fromTo($$('.r8 .ed'),{backgroundColor:'#8fdc9f'},{backgroundColor:'#d6efda',duration:.9,ease:'none',immediateRender:false},fd+.15)}
+
+/* Passo 4: aplicar */
+{const e=F.a09, k=quando('a09','clique'), r=quando('a09','Reajuste'), m=quando('a09','Marque'), fi=quando('a09','filiais'), d=quando('a09','data'), cf=quando('a09','confirme'); tl.to(['#fio','#trilho'],{autoAlpha:1,duration:.5},e-.2); passo(4,e-.05,F.a10-.35); dica(4,0,k,m); const b=pos('#bApl',$('#tela')); cam.vai({x:0,cx:b.cx-250,cy:b.cy+200},{z:1.4,cx:1290,cy:520},e-.35,1.2); cur.vai('#bApl',k-.05,.85); cur.clica(r+.3,'#bApl'); Erp.modal('#m2',r+.45); cam.vai({x:0,cx:720,cy:400},{z:1.52,cx:1310,cy:530},r+.45,1);
+ dica(4,1,m,quando('a09','defina')); {const x=pos($('#fil1 .cx'),$('#tela')); cur.vai({x:0,cx:x.cx,cy:x.cy},m+.15,.6)} cur.clica(fi+.3,'#fil1 .cx',{escala:.85}); tl.fromTo('#fil1 .cx i',{opacity:0,scale:.4},{opacity:1,scale:1,duration:.3,ease:'back.out(2.500)'},fi+.34); troca('#calc','71 produto(s) x 1 filial(is)',fi+.36); {const q={n:0}; tl.fromTo(q,{n:0},{n:71,duration:.55,immediateRender:false,onUpdate(){$('#calc2').textContent=Math.round(q.n)+' gravação(ões)'}},fi+.38)}
+ dica(4,2,quando('a09','defina'),cf-.05); cur.vai('#cVig',d-.4,.5,{fx:.3}); cur.clica(d+.15,'#cVig',{escala:1}); Erp.foca('#cVig',d+.18,cf-.1); digita('#cVig>span','02/01/2027',d+.35,11);
+ dica(4,3,cf-.05,F.a10-.4); cur.vai('#b2',cf-.55,.6); cur.clica(cf+.35,'#b2'); Erp.fechaModal('#m2',cf+.55); cur.some(cf+.6); cam.vai({x:0,...W},w(),cf+.6,1.1); Erp.toast('#ok',F.a10+.05); tl.to($$('.ed'),{opacity:0,duration:.6},F.a10+.2)}
+
+/* Resultado */
+{const e=F.a10, h=quando('a10','histórico'); tl.set('#fim71',{autoAlpha:1},e+.2).fromTo('#fim71 .n',{autoAlpha:0,y:60},{autoAlpha:1,y:0,duration:.7},e+.2).fromTo('#fim71 h2',{autoAlpha:0,y:36},{autoAlpha:1,y:0,duration:.7},quando('a10','preços')); conta('#n71',0,71,e+.3,1.5,n=>String(Math.round(n)),'power2.out'); for(let i=0;i<9;i++) som('tique',e+.35+i*.12,.35); tl.fromTo('#hist',{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.5},h-.1); cam.vai({x:0,...W},w(.82,1330,520),e+.6,5)}
+
+/* Fecho: quatro teclas, uma por palavra */
+{const e=F.a11; cena('#s9',e-.45); tl.fromTo('#s9',{opacity:0},{opacity:1,duration:.4,ease:'none'},e-.45); tl.fromTo('.tecla',{autoAlpha:0,y:120,scale:.8},{autoAlpha:1,y:0,scale:1,duration:.8,ease:'mola',stagger:.06},e-.3); som('whoosh',e-.35,.4);
+ $$('.tecla').forEach((k,i)=>{const q=quando('a11',['Filtrar','Reajustar','Conferir','Aplicar'][i])+.08; tl.to(k,{y:10,backgroundImage:'linear-gradient(#e9e9ee,#e5e5ea)',boxShadow:'0 0px 0 #d8d8dd, 0 14px 20px -10px rgba(20,30,50,.2)',color:CORES[i],duration:.09,ease:'power2.out'},q).to(k,{y:0,backgroundImage:'linear-gradient(#ffffff,#f6f6f8)',boxShadow:'0 10px 0 #d8d8dd, 0 34px 44px -14px rgba(20,30,50,.22)',duration:.3,ease:'back.out(2)'},q+.16); som('teclao',q,1)});
+ const s=quando('a11','Simples'); tl.to('.tecla',{autoAlpha:0,y:-90,scale:.86,duration:.45,ease:'power3.in',stagger:.04},s-.15); tl.fromTo('#marca',{autoAlpha:0,y:50,filter:'blur(12px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:1},s+.4); som('final',s+.5,.9); tl.to('#marca',{scale:1.05,duration:3.2,ease:'none'},s+.4)}
+pronto(FIM,{trilha:'tutorial',volume:.5});
+</script></html>

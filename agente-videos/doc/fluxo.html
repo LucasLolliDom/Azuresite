@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Fluxo do agente de vídeos</title><link rel="stylesheet" href="../base/base.css">
+<style>
+html,body{overflow:hidden}body{background:#f5f1ec;width:1680px;height:570px;position:relative}
+h1{position:absolute;left:64px;top:50px;font:500 52px "Funnel Sans";letter-spacing:-.04em;color:#1c1b1a}
+.l{position:absolute;left:64px;right:64px;top:154px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.c{height:330px;border-radius:30px;color:#fff;padding:28px 28px 26px;display:flex;flex-direction:column;position:relative}
+.c .i{width:50px;height:50px;stroke-width:1.6}.c b{font:500 40px/1 "Funnel Sans";letter-spacing:-.04em;margin-top:auto}.c p{font:500 20px/1.35 Inter;letter-spacing:-.015em;margin-top:12px;height:81px}
+.g{font:500 19px Inter;letter-spacing:-.01em;color:#6d665c;padding:16px 4px 0 28px}
+.s{position:absolute;right:28px;top:34px}.s .i{width:34px;height:34px;opacity:.75}
+</style><h1>Do código ao YouTube em cinco passos</h1><div class="l" id="l"></div>
+<script src="../base/icones.js"></script><script>
+const ic=n=>`<svg class="i" viewBox="0 0 24 24">${ICONES[n]}</svg>`;
+document.getElementById('l').innerHTML=[['file-diff','#008ac8','#fff','Lê','A alteração aprovada e o que mudou para quem usa','GitHub e Claude'],['mail','#ffad0a','#1c1b1a','Propõe','E-mail ao Geder: um roteiro e um botão por novidade','E-mail'],['clapperboard','#4ca747','#fff','Produz','Tela animada em código, com voz e trilha','Código e ElevenLabs'],['circle-check','#1b365d','#fff','Aprova','Vídeo em anexo: Geder aprova ou pede ajuste','E-mail'],['play','#c62828','#fff','Publica','Com título, descrição, capítulos e legenda','YouTube']].map(([i,c,t,n,p,g],k)=>`<div><div class="c" style="background:${c};color:${t}">${ic(i)}${k<4?`<span class="s">${ic('arrow-right')}</span>`:''}<b>${n}</b><p>${p}</p></div><div class="g">${g}</div></div>`).join('');
+</script></html>

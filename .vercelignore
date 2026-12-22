@@ -7,3 +7,4 @@ folha*.jpg
 .scrollcraft.json
 .env*
 .gitignore
+agente-videos/

@@ -1,0 +1,58 @@
+/* Telas do Azure Sistemas refeitas em HTML, a partir das telas reais mostradas no canal. */
+.erp{position:absolute;inset:0;font:13px/1.3 "Open Sans",sans-serif;color:#333;background:#eef3f6}
+.erp .topo{position:absolute;left:0;right:0;top:0;height:52px;background:#fff;border-bottom:1px solid #e3e7ea;display:flex;align-items:center;padding:0 16px;z-index:12}
+.erp .topo .marca{color:#1d2c54}
+.erp .topo .quem{margin-left:auto;display:flex;align-items:center;gap:10px;color:#6b7480;font-size:12.500px}
+.erp .topo .quem i{width:28px;height:28px;border-radius:50%;background:#dfe6ec;display:grid;place-items:center;color:#7c8894}
+.erp .lado{position:absolute;left:0;top:52px;bottom:0;width:236px;background:#1a1e25;color:#c9d0d8;z-index:11;overflow:hidden;clip-path:inset(0 180px 0 0)}
+.erp .lado .m{display:flex;align-items:center;height:42px;padding-left:18px;gap:19px;font-size:13.500px;white-space:nowrap;position:relative}
+.erp .lado .m .i{width:19px;height:19px}
+.erp .lado .m.on{background:var(--azul);color:#fff}
+.erp .lado .m em{margin-left:auto;margin-right:16px;font-style:normal;opacity:.6;font-size:13px}
+.erp .lado .sub{height:0;overflow:hidden;background:#12151a}
+.erp .lado .sub div{height:36px;display:flex;align-items:center;padding-left:56px;font-size:13px;color:#aeb7c1;white-space:nowrap}
+.erp .pag{position:absolute;left:56px;top:52px;right:0;bottom:0;padding:20px 22px}
+.erp .cartao{background:#fff;box-shadow:0 1px 4px rgba(20,40,60,.14);border-radius:3px;overflow:hidden}
+.erp .cab{height:46px;background:var(--azul);color:#fff;display:flex;align-items:center;padding:0 16px;font-size:16px;gap:10px}
+.erp .cab .x{margin-left:auto;opacity:.9}
+.erp .btn{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 13px;border:1px solid #cfd6dc;border-radius:4px;background:#fff;color:#33404b;font-size:13px;white-space:nowrap}
+.erp .btn.v{background:var(--verde);border-color:var(--verde);color:#fff;font-weight:600}
+.erp .btn.a{background:#337ab7;border-color:#2e6da4;color:#fff;font-weight:600}
+.erp .btn .i{width:14px;height:14px}
+.erp .campo{position:relative;height:40px;border:1px solid #cfd6dc;border-radius:4px;background:#fff;display:flex;align-items:center;padding:0 12px;font-size:14px;color:#2b3640;white-space:nowrap}
+.erp .campo label{position:absolute;left:9px;top:-8px;background:#fff;padding:0 4px;font-size:11px;color:#7b8792}
+.erp .campo .i{margin-left:auto;width:15px;height:15px;color:#7b8792}
+.erp .campo .foco{position:absolute;inset:-1px;border:2px solid var(--azul);border-radius:4px;opacity:0}
+.erp .lista{position:absolute;background:#fff;border:1px solid #cfd6dc;border-radius:4px;box-shadow:0 10px 26px rgba(20,40,60,.2);z-index:40;overflow:hidden;visibility:hidden;transform-origin:50% 0}
+.erp .lista div{height:34px;display:flex;align-items:center;padding:0 13px;font-size:13.500px;white-space:nowrap;position:relative}
+.erp .lista div.hi:before{content:"";position:absolute;inset:0;background:#dcecf7;opacity:var(--h,0)}
+.erp .lista div span{position:relative}
+.erp .barra{height:58px;background:#f4fafa;border-bottom:1px solid #e6edf0;display:flex;align-items:center;gap:10px;padding:0 14px}
+.erp .barra .alt{color:#7b8792;font-size:13.500px;margin-right:auto;display:flex;gap:8px;align-items:center}
+.erp .barra .alt .i{width:15px;height:15px;color:#4ca747}
+.erp .barra2{height:46px;display:flex;align-items:center;gap:8px;padding:0 14px}
+.erp .barra2 .ag{color:#8a959f;margin-right:auto}
+.erp .barra2 .busca{width:190px;height:32px;border:1px solid #d6dce1;border-radius:4px;display:flex;align-items:center;gap:7px;padding:0 9px;color:#9aa4ad}
+.erp .grade{font-family:"DejaVu Sans",Verdana,sans-serif;font-size:11.500px;letter-spacing:-.02em;border-top:1px solid #dde3e7}
+.erp .lin{display:flex;height:28px;border-bottom:1px solid #edf0f2;background:#fff}
+.erp .lin:nth-child(even){background:#f8fafa}
+.erp .lin>div{padding:0 9px;display:flex;align-items:center;justify-content:flex-end;border-right:1px solid #edf0f2;white-space:nowrap;overflow:hidden;position:relative;flex:none}
+.erp .lin>div.e{justify-content:flex-start}.erp .lin>div.c{justify-content:center}
+.erp .lin.h{height:32px;background:#fff;color:#7b8792;font-family:"Open Sans",sans-serif;font-size:12px;letter-spacing:0;border-bottom:1px solid #dde3e7}
+.erp .lin.f{height:30px;background:#fff;color:#8a959f}.erp .lin.f>div{justify-content:flex-start}
+.erp .lin b{color:#1f3a68;font-weight:700}
+.erp .lin .cz{color:#aab3bb}
+.erp .lin .pv{background:#ebf3f6;color:#1f3a68;font-weight:700}
+.erp .lin .ed{position:absolute;inset:0;background:#d6efda;border-left:3px solid #2f8f4e;opacity:0}
+.erp .lin span,.erp .lin b{position:relative}
+.erp .modal{position:absolute;background:#fff;border-radius:6px;box-shadow:0 30px 70px -10px rgba(10,25,40,.38),0 0 0 1px rgba(10,25,40,.08);z-index:60;visibility:hidden;overflow:hidden}
+.erp .modal .tit{height:50px;display:flex;align-items:center;padding:0 20px;font-size:16.500px;font-weight:600;color:#fff;background:var(--azul)}
+.erp .modal .corpo{padding:20px;font-size:13.500px;color:#55616c}
+.erp .modal .pe{display:flex;justify-content:flex-end;gap:10px;padding:14px 20px;border-top:1px solid #e8ecef;background:#fafbfc}
+.erp .veu{position:absolute;inset:0;background:rgba(246,248,250,.8);z-index:50;visibility:hidden}
+.erp .toast{position:absolute;right:22px;top:70px;background:#3c9b46;color:#fff;border-radius:6px;padding:15px 20px;font-size:15px;font-weight:600;display:flex;gap:11px;align-items:center;z-index:70;box-shadow:0 12px 30px rgba(20,60,30,.35);visibility:hidden}
+.erp .toast .i{width:20px;height:20px}
+.erp .cx{width:18px;height:18px;border:1.500px solid #aeb8c1;border-radius:3px;display:grid;place-items:center;flex:none;position:relative;background:#fff}
+.erp .cx i{position:absolute;inset:-1.500px;border-radius:3px;background:var(--azul);display:grid;place-items:center;color:#fff;opacity:0}
+.erp .cx i .i{width:13px;height:13px;stroke-width:3.500}
+.erp .luz{position:absolute;border-radius:8px;box-shadow:0 0 0 3000px rgba(251,251,253,.72);z-index:45;opacity:0;pointer-events:none}

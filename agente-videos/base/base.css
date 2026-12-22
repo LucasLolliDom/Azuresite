@@ -1,0 +1,31 @@
+/* Base comum a todos os vídeos: palco 1920x1080, fontes e cores da Azure. */
+@font-face{font-family:"Funnel Sans";src:url(fontes/funnel-sans-latin-wght-normal.woff2) format("woff2");font-weight:300 800}
+@font-face{font-family:"Inter";src:url(fontes/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Open Sans";src:url(fontes/open-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Open Sans";src:url(fontes/open-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:"Open Sans";src:url(fontes/open-sans-latin-700-normal.woff2) format("woff2");font-weight:700}
+:root{
+  --ink:#1d1d1f;--ink-2:#6e6e73;--paper:#fbfbfd;--creme:#faf9f5;
+  --azul:#008ac8;--marinho:#1b365d;--ambar:#ffad0a;--verde:#4ca747;--vermelho:#c62828;
+  --linha:#d2d2d7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#fff}
+body{font-family:Inter,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+#palco{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--paper)}
+.cena{position:absolute;inset:0;visibility:hidden}
+.t{font-family:"Funnel Sans",sans-serif;letter-spacing:-.035em;line-height:1.02;font-weight:500}
+.abs{position:absolute}
+.centro{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pal{display:inline-block;white-space:pre}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+.marca{display:block;fill:currentColor}
+.cursor{position:absolute;left:0;top:0;width:34px;height:34px;z-index:90;pointer-events:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.28));transform-origin:4px 3px}
+.clipe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Notebook genérico, sem marca */
+.note{position:absolute;transform-origin:0 0}
+.note .tampa{position:absolute;left:0;top:0;width:1496px;height:962px;background:#0b0b0d;border-radius:34px;box-shadow:0 0 0 2px #b9bcc2,0 0 0 3px #8d9097,0 50px 90px -30px rgba(20,25,40,.35)}
+.note .tela{position:absolute;left:28px;top:28px;width:1440px;height:900px;border-radius:10px;overflow:hidden;background:#eef3f6}
+.note .base{position:absolute;left:-110px;top:958px;width:1716px;height:32px;border-radius:6px 6px 26px 26px;background:linear-gradient(#e6e8ec,#c5c8ce 45%,#9ea1a8);box-shadow:0 34px 50px -18px rgba(20,25,40,.4)}
+.note .base:after{content:"";position:absolute;left:50%;top:0;width:240px;height:13px;margin-left:-120px;border-radius:0 0 14px 14px;background:#b3b6bc}

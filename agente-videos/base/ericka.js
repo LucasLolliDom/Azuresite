@@ -1,0 +1,10 @@
+const Ericka={painel(){const ac=(i,n,id='')=>`<div class="ac" ${id&&`id="${id}"`}>${ic(i)}${n}</div>`;
+ const V=[['Cimento e argamassa',18420],['Hidráulica',9870],['Elétrica',7240],['Tintas',5310]], C=[['Cimento e cal','2 boletos',12480],['Tubos e conexões','1 boleto',6215],['Transportadora','frete',1930]];
+ return `<div class="gav" id="gav"><div class="cb"><img src="../../sistemas/ericka.webp"><div><b>ERICKA</b><small>copiloto - Azure Sistemas</small></div><div class="ics">${ic('calendar-clock')}${ic('trash-2')}${ic('maximize-2')}${ic('x')}</div></div>
+ <div class="msgs"><div class="rolo" id="rolo"><div class="eu" id="u1">Quanto a gente vendeu ontem, por família de produto?</div>
+ <div class="ela" id="r1"><div class="rt">Vendas de ontem por família de produtos</div><div class="num">R$ <span id="v1">0</span></div>${V.map(([n,v],i)=>`<div class="bar b${i}"><span>${n}</span><i style="width:${v/18420*100}%"></i><b>${brl(v,0)}</b></div>`).join('')}<div class="acs">${ac('chart-line','Ver gráfico')}${ac('download','Exportar')}${ac('repeat','Agendar para repetir')}</div></div>
+ <div class="eu" id="u2">E o que eu tenho pra pagar hoje?</div>
+ <div class="ela" id="r2"><div class="rt">Contas a pagar com vencimento hoje</div><div class="num">R$ <span id="v2">0</span></div>${C.map(([n,s,v],i)=>`<div class="lnh l${i}">${n}<small>${s}</small><b>${brl(v)}</b></div>`).join('')}<div class="acs">${ac('chart-line','Ver gráfico')}${ac('download','Exportar')}${ac('repeat','Agendar para repetir','agd')}</div></div></div>
+ <div class="pts" id="pts"><i></i><i></i><i></i></div>
+ <div class="pop" id="pop"><h5>Repetir esta pergunta</h5><div class="seg"><u id="segu"></u><span id="dia">Diário</span><span>Semanal</span><span>Mensal</span></div><div class="hor">Horário<b id="hora">09:00</b></div><div class="ok" id="bAg"><span id="agt">Agendar</span></div></div></div>
+ <div class="ent"><div class="cxa"><em id="ph">Pergunte sobre estoque, vendas, faturamento...</em><span id="inp"></span><div class="env" id="env">${ic('send')}</div></div><p>A Ericka é a inteligência artificial da Azure Sistemas. Os números vêm dos seus relatórios.</p></div></div>`}};
