@@ -2,6 +2,8 @@
 # Prepara os trechos filmados: extrai os quadros que o HTML mostra um a um.
 cd "$(dirname "$0")"; T=../video/topo.mp4;
 x(){ mkdir -p build/clipes/$1; [ -s build/clipes/$1/0001.jpg ] || ffmpeg -v error -y -ss $3 -t $4 -i $2 -vf "${5:-null}" -q:v 2 build/clipes/$1/%04d.jpg; }
+# a serra de materiais do vídeo 05: quadros com transparência
+s=build/clipes/serra; mkdir -p $s; [ -s $s/0096.webp ] || ffmpeg -v error -y -c:v libvpx-vp9 -i clipes/serra.webm -c:v libwebp -q:v 92 $s/%04d.webp
 x porta clipes/porta.mp4 0 6 & x pergunta clipes/pergunta.mp4 0 6 & x aereo $T 0 3 & wait
 x fachada $T 6 3 & x tintas $T 9 3 & x cimento $T 21 3 & wait
 x doca $T 27 3 & x caminhao $T 30 3 & x predio $T 39 3 minterpolate=fps=48:mi_mode=mci:mc_mode=aobmc & wait

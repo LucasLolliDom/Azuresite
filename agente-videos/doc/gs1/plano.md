@@ -2,7 +2,7 @@
 
 Situação: **aguardando aprovação**. Nada foi gravado nem publicado.
 
-Duração 1:32, voz Fernanda, custo previsto de 21,3 créditos do Higgsfield (0 na versão econômica).
+Duração 1:32, voz Fernanda, custo de 0 créditos do Higgsfield.
 
 ## Roteiro e referências
 
@@ -15,10 +15,9 @@ Fundo branco, uma ideia por tela, letra grande. O jeito da Apple de explicar.
 > Esse bip se repete mais de dez bilhões de vezes por dia, no mundo inteiro.
 > Por trás dele está a GS1.
 
-Abre com o bip do caixa e a mão passando o produto. Corta seco para a pergunta entre dois ícones.
+Abre em animação: a luz do leitor cruza um código de barras e toca o bip do caixa. Corta seco para a pergunta entre dois ícones.
 
 - [Apple Support, What is two-factor authentication, em 0:00](https://www.youtube.com/watch?v=TI7cNT5aSbE&t=0s): Dois ícones e uma pergunta no centro, respondida em uma frase.
-- [OpenAI, ChatGPT Work, em 0:46](https://www.youtube.com/watch?v=yRc5HcGJ-Cs&t=46s): Cena filmada dentro de um cartão arredondado, sem quebrar o fundo branco.
 
 **0:09 a 0:19, Um número só dele** (`img/cena2.jpg`)
 
@@ -44,9 +43,8 @@ Aqui o branco dá lugar ao azul do site. A tela é a do sistema, com um produto 
 
 > Agora, essa ficha chega até o Azure.
 
-As barras se abrem e o azul do site aparece por dentro delas até tomar a tela. É o vídeo do topo desta página.
+O leitor passa no código de barras e apaga o branco. As barras acendem, giram e viram riscos de luz, que assentam no fundo azul do site. Enquanto isso, cimento, tubos, blocos, latas e tijolos sobem do chão como uma serra, e o logo da Azure nasce por trás do pico. No fim, a luz do leitor corre pelos materiais e mostra o que vem da GS1. O movimento segue o da montanha no vídeo “Azure Integrações” que você mandou. É o vídeo do topo desta página.
 
-- [Claude, Introducing Whiteboards, Sheets, and Data, em 0:00](https://www.youtube.com/watch?v=YewAJPawE7I&t=0s): O nome se transforma e a malha aparece atrás, em um movimento só.
 
 **0:34 a 0:40, Buscar na GS1** (`img/cena5.jpg`)
 
@@ -126,20 +124,34 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 - **Aviso de responsabilidade** Texto que fica na tela na cena “Confira antes de usar”: “Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo. Na dúvida, fale com o seu contador.” Vale passar pelo jurídico ou pelo contador de vocês.
 - **A busca já está liberada para todos os clientes?** No sistema, o botão depende de uma liberação no Painel GS1 e da permissão de cadastrar produto. Na empresa de demonstração ele aparece. Se nem todos tiverem, eu incluo “fale com o suporte para liberar”.
 - **O iMendes é contratado à parte?** A tela de configurações fala em contrato por filial, com mínimo de 12 meses. Se for isso, coloco “contratação à parte” no cartão, para ninguém achar que já está incluso.
-- **Cena filmada na abertura** Recomendo: 5 segundos de uma mão passando o produto no leitor. Custa 7,5 créditos. Sem ela, a abertura sai só em animação.
 
 ## Custo
 
 | O quê | Com o quê | Observação | Custo |
 |---|---|---|---|
 | Voz da Fernanda | ElevenLabs, sotaque brasileiro | até 2.000 créditos, já dentro do seu plano | R$ 0 a mais |
+| A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
-| Fundo azul do site | Código, com a imagem que o site já usa | sem custo | 0 |
-| Cena filmada, 5 segundos | Higgsfield, Cinema Studio | opcional | 7,5 créditos |
-| Música nova, 95 segundos | Higgsfield, ElevenLabs Music | ou uma das trilhas que já temos, por 0 | 13,8 créditos |
+| Música | Uma das três trilhas que já temos | sem gerar nada novo | 0 |
+| Abertura | Animação, no lugar da cena filmada |  | 0 |
+
+### Para onde foram os créditos até aqui
+
+Os 60 lançamentos mais recentes do extrato, de 22 e 23/12/2026, somam cerca de 67 créditos.
+
+| O quê | Detalhe | Gasta de novo? | Créditos |
+|---|---|---|---|
+| Músicas | três trilhas, usadas em todos os vídeos | Não: já temos as três | 26,5 |
+| Voz pelo Higgsfield | testes e regravações até acertar o sotaque e o “Azure” | Não: agora sai do seu plano do ElevenLabs | 17,7 |
+| Duas cenas filmadas | 7,5 créditos cada uma | Só se você pedir | 15,0 |
+| Análise dos vídeos de referência | para estudar ritmo e movimento | Não | 6,4 |
+| Imagens |  | Não | 1,5 |
 
 ## Arquivos
 
 - `videos/05-integracao-gs1.html`: quadros de estilo e a virada animada
 - `base/azul.js` e `base/azul.css`: o fundo azul do site para vídeo
+- `base/serra.js` e `base/serra.css`: a virada (leitor, riscos de luz, entrada do logo)
+- `tresd/materiais.py`: os materiais em 3D, feitos no Blender
+- `clipes/serra.webm`: os quadros já prontos, com fundo transparente
 - `roteiros/05-integracao-gs1.json`: falas

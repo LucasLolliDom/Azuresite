@@ -30,8 +30,11 @@ def final():
     for i,f in enumerate((261.63,392,523.25,783.99)): k=int(i*.03*SR); s=nota(f,2.4,.8); y[k:k+len(s)]+=.32*s
     return y
 def grave(): x=t(1.4); return .9*np.sin(2*np.pi*(46*x+9*(1-np.exp(-x*14))/1.4))*env(x,.004,.34)+.12*ruido(1.4,120,900)*env(x,.003,.12)
-FX={f.__name__:f for f in (clique,tecla,teclao,pop,tique,whoosh,passo,sucesso,cascata,final,grave)}
-GAN={'clique':.34,'tecla':.17,'teclao':.4,'pop':.2,'tique':.16,'whoosh':.16,'passo':.2,'sucesso':.26,'cascata':.17,'final':.24,'grave':.42}
+def bip(): x=t(.13); return .8*np.sign(np.sin(2*np.pi*2730*x))*np.minimum(1,x/.002)*np.minimum(1,(.13-x)/.012)*.35+.5*np.sin(2*np.pi*2730*x)*np.minimum(1,x/.002)*np.minimum(1,(.13-x)/.012)
+def sobe(): x=t(2.2); e=np.minimum(1,(x/1.1)**2)*np.minimum(1,np.maximum(0,(2.2-x)/.9))**1.4; return (.5*ruido(2.2,250,2600)+.28*ruido(2.2,1800,9000)*(x/2.2)+.3*np.sin(2*np.pi*(70*x+38*x**2)))*e
+def baque(): x=t(.28); return (.8*np.sin(2*np.pi*(74*x+5*(1-np.exp(-x*40))/1.))*env(x,.002,.06)+.35*ruido(.28,180,1500)*env(x,.0008,.022))*rng.uniform(.6,1)
+FX={f.__name__:f for f in (bip,sobe,baque,clique,tecla,teclao,pop,tique,whoosh,passo,sucesso,cascata,final,grave)}
+GAN={'bip':.3,'sobe':.34,'baque':.3,'clique':.34,'tecla':.17,'teclao':.4,'pop':.2,'tique':.16,'whoosh':.16,'passo':.2,'sucesso':.26,'cascata':.17,'final':.24,'grave':.42}
 voz=np.zeros((N+SR,2)); fx=np.zeros((N+3*SR,2))
 for f in M['falas']:
     y=le(f"{A}/voz/{f['id']}.mp3")[:int((f['d']+.05)*SR)]; y*=.115/np.sqrt((y[np.abs(y)>.01]**2).mean()); y[-480:]*=np.linspace(1,0,480)[:,None]; k=int(f['t']*SR); voz[k:k+len(y)]+=y[:len(voz)-k]

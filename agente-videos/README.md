@@ -30,7 +30,8 @@ Próximo: **05, Integração GS1**, aguardando aprovação. O plano está em `do
 - `voz/`: narração gravada na ElevenLabs com vozes brasileiras nativas: **Fernanda** nos tutoriais, **Marcos** na proposta e no filme da Ericka. A voz de cada vídeo fica no campo `voz` do roteiro.
 - `voz.py`: grava a narração. `python3 voz.py grava 01` regrava as falas do roteiro 01. Depois rode `python3 palavras.py`: ele mede o instante de cada palavra, e é isso que casa o clique com a voz. Nomes que a voz erra, como Azure, ficam na tabela `PRONUNCIA` do `voz.py`: ela corrige a fala sem mudar a legenda.
 - `trilha/`: uma música por formato.
-- `clipes/`: cenas geradas no Higgsfield.
+- `clipes/`: cenas filmadas e quadros em 3D já prontos (`serra.webm`, com fundo transparente).
+- `tresd/`: a pilha de materiais em 3D, feita no Blender, sem crédito. Para mudar: `pip install bpy`, edite e rode `python tresd/materiais.py SAIDA --de 1 --ate 96 --escala 75`. São uns 25 minutos sem placa de vídeo.
 - `base/`: marca, telas do sistema, cursor, câmera e efeitos.
 - `doc/`: imagem do fluxo.
 
@@ -39,4 +40,5 @@ Próximo: **05, Integração GS1**, aguardando aprovação. O plano está em `do
 - Só dados fictícios. Nunca tela com dados de cliente.
 - As telas dos vídeos 01 a 04 foram refeitas a partir dos vídeos públicos do canal. As do 05 vêm do próprio sistema, na empresa de demonstração. Confira com o sistema atual antes de publicar.
 - Nada é publicado sem aprovação.
+- Higgsfield só com pedido. O padrão é zero crédito: animação em código, 3D no Blender, voz na ElevenLabs e as trilhas que já existem.
 - Precisa de Node com Playwright, ffmpeg, Python com numpy e faster-whisper.

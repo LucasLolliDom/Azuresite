@@ -1,6 +1,6 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Integração GS1: quadros de estilo</title>
 <!-- Estudo feito antes do vídeo: um quadro por cena e o movimento da virada (cena 4). Ainda sem voz. -->
-<link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/erp.css"><link rel="stylesheet" href="../base/azul.css">
+<link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/erp.css"><link rel="stylesheet" href="../base/azul.css"><link rel="stylesheet" href="../base/serra.css">
 <style>
 #palco{background:#fff}
 .g{font:500 150px/1.03 "Funnel Sans";letter-spacing:-.05em;color:#1d1d1f}
@@ -15,6 +15,7 @@
 .ln{display:flex;align-items:center;height:92px;margin:0 52px;border-top:1.5px solid #eceef3;font:500 32px Inter;letter-spacing:-.02em}.ln:first-of-type{border:0}.ln span{width:270px;color:#8a8f9b}.ln b{font-weight:600;color:#1d1d1f}
 .bolha{position:absolute;height:74px;border-radius:37px;padding:0 34px;display:flex;align-items:center;font:600 30px Inter;letter-spacing:-.02em;color:#fff;background:#1f6bff;box-shadow:0 20px 40px -18px rgba(20,60,200,.6)}
 /* 4 */
+#lg4{display:flex;justify-content:center}#h4,#p4{position:absolute;left:0;right:0;text-align:center;font-family:"Funnel Sans"}#h4{top:236px;font-size:122px;font-weight:500;line-height:1.05;letter-spacing:-.045em;color:#fafafa}#p4{top:380px;font-size:40px;line-height:1.3;letter-spacing:-.02em;color:#d3dcf2}
 .no{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .lg{display:flex;align-items:center;gap:16px;color:#fff}.lg span{font:400 41px/1 "Funnel Sans";letter-spacing:-.05em;color:#d9dbe0}
 .no h1{font:500 128px/1.05 "Funnel Sans";letter-spacing:-.045em;margin-top:36px}.no p{font:400 40px/1.3 "Funnel Sans";letter-spacing:-.02em;color:#c9d2e8;margin-top:26px}
@@ -48,7 +49,8 @@
     <svg class="abs" style="left:0;top:0" width="1920" height="1080" fill="none"><path d="M640 520C760 520 800 520 940 520" stroke="#c9d3ea" stroke-width="5" stroke-dasharray="2 17" stroke-linecap="round"/></svg>
     <div class="ficha" style="left:960px;top:150px;width:800px;height:706px"><div style="height:146px;display:flex;align-items:center;gap:24px;padding:0 52px;font:600 40px Inter;letter-spacing:-.03em"><div id="mb" style="color:#111"></div>Ficha do produto</div><div class="ln" style="border-top:1.5px solid #eceef3"><span>Nome</span><b>Tinta acrílica fosca 18 L</b></div><div class="ln"><span>Marca</span><b>Marca Exemplo</b></div><div class="ln"><span>Peso bruto</span><b>25,3 kg</b></div><div class="ln"><span>NCM</span><b>3209.10.10</b></div><div class="ln"><span>CEST</span><b>24.001.00</b></div><div class="ln"><span>Imagem</span><b style="color:#1450d6">1 foto</b></div></div>
     <div class="bolha" style="left:700px;top:410px">Marca</div><div class="bolha" style="left:800px;top:560px;background:#1450d6">Peso</div><div class="bolha" style="left:640px;top:640px;background:#0b3fc4">Foto</div></div>
-  <div class="cena" id="s4"><div class="g abs" id="t4" style="left:0;right:0;top:770px;text-align:center;font-size:52px;letter-spacing:-.035em">Um número que é só deste produto.</div><div class="abs" id="n4" style="left:480px;top:596px;width:960px;display:flex;justify-content:space-between;font:500 78px 'Funnel Sans'"></div><div id="az" style="z-index:2"><div class="no" id="no4"><div class="lg" id="lg4"></div><h1 id="h4">Integração GS1</h1><p id="p4">Os dados do fabricante, direto no seu cadastro.</p></div><i id="preto" style="background:#111;z-index:5"></i></div></div>
+  <div class="cena" id="s4"><div id="az" class="serra"><div class="abs" id="topo4" style="left:0;right:0;top:0;text-align:center"><div id="lg4"></div></div></div><h1 id="h4">Integração GS1</h1><p id="p4">Os dados do fabricante, direto no seu cadastro.</p>
+    <div class="claro"><div class="abs" id="b4" style="left:480px;top:210px;color:#111"></div><div class="abs" id="n4" style="left:480px;top:596px;width:960px;display:flex;justify-content:space-between;font:500 78px 'Funnel Sans'"></div><div class="g abs" id="t4" style="left:0;right:0;top:770px;text-align:center;font-size:52px;letter-spacing:-.035em">Um número que é só deste produto.</div></div></div>
   <div class="cena" id="s5"><div id="az5"></div><div class="jan" id="jan"></div></div>
   <div class="cena" id="s6"><div id="az6"></div><div class="cmp" id="cmp" style="left:140px;top:58px;transform:scale(1.64)"></div></div>
   <div class="cena" id="s7"><div id="az7"></div><div class="abs g" style="left:0;right:0;top:136px;text-align:center;color:#fafafa;font-size:96px">Confira antes de usar.</div>
@@ -57,13 +59,13 @@
   <div class="cena" id="s8"><div id="az8"></div><div class="no" style="align-items:flex-start;padding-left:250px;text-align:left"><div class="g" style="color:#fafafa;font-size:168px"><span id="pl"><span>Marca</span></span><br>direto de<br>quem fabrica.</div></div></div>
   <div class="cena" id="s9"><div id="az9"></div><div class="no"><div class="lg" id="lg9" style="gap:26px"></div><p style="font-size:46px;margin-top:44px;color:#e4e9f6">Integração GS1</p></div></div>
 </div>
-<script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../base/kit.js"></script><script src="../base/azul.js"></script>
+<script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../base/kit.js"></script><script src="../base/azul.js"></script><script src="../base/serra.js"></script>
 <script>
 const COD='7891234567895', dig=[...COD].map(d=>`<span>${d}</span>`).join('');
 $('#i1').innerHTML=`<svg viewBox="0 0 24 24" width="150" height="150" fill="currentColor"><path d="M3 5h2v14H3zM6.500 5h1v14h-1zM9 5h2.500v14H9zM13 5h1v14h-1zM15.500 5h2v14h-2zM19 5h2v14h-2z"/></svg>`; $('#i2').innerHTML=ic('package','width:150px;height:150px;stroke-width:1.7');
 $('#bar').innerHTML=barrasSvg(COD,960,360); $('#num').innerHTML=$('#n4').innerHTML=dig; $('#mb').innerHTML=barrasSvg(COD,104,58);
 $('#lata').innerHTML=`<svg width="520" height="620" viewBox="0 0 520 620"><defs><linearGradient id="a" x2="1"><stop stop-color="#cfd6e2"/><stop offset=".18" stop-color="#fbfcfe"/><stop offset=".62" stop-color="#eef1f6"/><stop offset="1" stop-color="#b3bccb"/></linearGradient><linearGradient id="b" x2="1"><stop stop-color="#0a37ab"/><stop offset=".2" stop-color="#2b75ff"/><stop offset=".65" stop-color="#1c5df0"/><stop offset="1" stop-color="#08308f"/></linearGradient></defs><ellipse cx="262" cy="566" rx="214" ry="30" fill="#1a2b57" opacity=".13"/><path d="M58 150C40 20 480 20 462 150" fill="none" stroke="#a9b3c4" stroke-width="9"/><path d="M60 120V530C60 588 460 588 460 530V120Z" fill="url(#a)"/><path d="M60 232V452C60 508 460 508 460 452V232C460 288 60 288 60 232Z" fill="url(#b)"/><ellipse cx="260" cy="120" rx="200" ry="44" fill="#f7f9fc"/><ellipse cx="260" cy="120" rx="200" ry="44" fill="none" stroke="#c2cad8" stroke-width="7"/><ellipse cx="260" cy="122" rx="168" ry="33" fill="#e3e8f0"/><text x="112" y="366" fill="#fff" font-family="Funnel Sans" font-size="54" font-weight="600" letter-spacing="-2">Tinta acrílica</text><text x="112" y="416" fill="#cfe0ff" font-family="Funnel Sans" font-size="34" letter-spacing="-1">Fosca  ·  18 L</text></svg>`;
-$('#lg4').innerHTML=marca(188)+'<span>Sistemas</span>'; $('#lg9').innerHTML=marca(560)+'<span style="font-size:120px">Sistemas</span>';
+$('#lg4').innerHTML=marca(640,'color:#fff'); $('#b4').innerHTML=barrasSvg(COD,960,360);$('#lg9').innerHTML=marca(560)+'<span style="font-size:120px">Sistemas</span>';
 /* Tela real, medida em 23/12/2026 na empresa de demonstração. Os dados do produto são fictícios. */
 const cp=(x,y,w,r,v='',k='',x2='')=>`<div class="cp ${v?'':'z'} ${k}" style="left:${x}px;top:${y}px;width:${w}px">${v&&r?`<label>${r}</label>`:''}${v||r}${x2}</div>`, st=(x,y,t)=>`<div class="st" style="left:${x}px;top:${y}px">${t}</div>`;
 $('#jan').innerHTML=`<div class="cb">${ic('boxes','width:21px;height:21px')}Gestão de Produtos<i>${ic('x','width:13px;height:13px')}</i></div><div class="br"><div class="cp" style="position:static;width:538px">01893 - TINTA ACRIL FOSCA BR | GTIN: ${COD}</div><div class="bt" style="margin-left:26px">${ic('search')}Consulta Detalhada</div><div class="bt v">${ic('plus')}</div><div class="bt c" style="margin-left:auto">Cadastros Dependentes</div><div class="bt c">Voltar</div></div>
@@ -86,10 +88,15 @@ const FUNDOS=['#az5','#az6','#az7','#az8','#az9'].map(s=>new Azul(s)), A=new Azu
 $$('.malha i',FUNDOS[3].el).forEach(i=>{const x=+i.style.left.slice(0,-2),y=+i.style.top.slice(0,-2); if(x<1420&&y>200&&y<880) i.remove()});
 /* Quadros fixos: um por cena */
 [['#s1',0,2],['#s2',2,4],['#s3',4,6],['#s4',6,14.5],['#s5',14.5,16.5],['#s6',16.5,18.5],['#s7',18.5,20.5],['#s8',20.5,22.5],['#s9',22.5,24.5]].forEach(a=>cena(...a));
-/* Cena 4: as barras do código abrem e viram o fundo do site */
-const T=6.7; A.respira(6,22); abreEmBarras('#az',COD,960,390,960,360,T,1.55); tl.to(['#t4','#n4'],{autoAlpha:0,y:26,duration:.4,ease:'power2.in',stagger:.05},T-.25).to('#preto',{autoAlpha:0,duration:.75,ease:'power1.inOut'},T+.05);
-som('sobe',T,.8); A.onda(T+.95); tl.fromTo('#lg4',{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:.8},T+1.35); entra('#h4',T+1.5,{s:.12,d:.95}); entra('#p4',T+2,{s:.05,y:20});
-A.etiqueta(-1,-3,COD,T+2.2,3.4); A.etiqueta(2,3.5,'Marca',T+2.55,3.4); A.etiqueta(-3,2,'NCM',T+3.3,2.8); A.etiqueta(1,-4,'Peso',T+3.6,2.8); A.etiqueta(3,-2,'Foto',T+4.3,2.6); A.etiqueta(-2,4,'CEST',T+4.6,2.4);
+/* Cena 4: o leitor passa no código, as barras viram riscos de luz, os materiais sobem e o logo nasce por trás deles */
+const T=6.7, SR=new Serra('#az',COD,{t:T}); gsap.set($('.malha',A.el),{autoAlpha:0}); $('.atras',SR.el).append($('#topo4')); A.respira(6,22);
+tl.fromTo(['#az .seda','#az .grao'],{autoAlpha:0},{autoAlpha:1,duration:2.1,ease:'power1.inOut'},T+1.15).fromTo('#az .bruma',{autoAlpha:0},{autoAlpha:1,duration:2.4,ease:'power1.inOut'},T+1);
+[[90,-30],[-120,-24],[70,-34]].forEach(([x,y],i)=>tl.fromTo($$('#az .bruma i')[i],{x:-x,y:0},{x,y,duration:8,ease:'none'},T));
+SR.monta(T+.8,{fps:30,n:96}); SR.passa(T+4.4,2.3);
+[[-4.3,1.15,'Peso: 50 kg',4.95],[-2.75,3.3,'Foto',5.3],[.2,2.2,'NCM',5.6],[3.05,1.3,'Marca',6]].forEach(([c,r,x,q])=>A.etiqueta(c,r,x,T+q,0));
+som('bip',T+.3,1); som('sobe',T+.55,1); [1.55,1.72,1.86,2.05,2.17,2.36,2.5,2.66,2.79,2.95,3.1,3.32].forEach((q,i)=>som('baque',T+q,.35+.04*i)); som('grave',T+2.3,.8); tl.fromTo('#lg4',{y:700},{y:112,duration:2,ease:'expo.out'},T+2.2).fromTo('#lg4',{autoAlpha:0},{autoAlpha:1,duration:.12,ease:'none'},T+2.2);
+tl.fromTo('#az .sol',{autoAlpha:0,scale:.45,y:160},{autoAlpha:1,scale:1,y:0,duration:1.1,ease:'power2.out'},T+1.75).to('#az .sol',{autoAlpha:.34,scale:1.12,duration:2.2,ease:'power1.inOut'},T+2.95);
+entra('#h4',T+3.05,{s:.1,d:.95}); entra('#p4',T+3.5,{s:.045,y:18});
 const C5=new Cursor('#s5',64), C6=new Cursor('#s6',64), C8=new Cursor('#s8',74); gsap.set(C5.el,{autoAlpha:0}); C5.em(300+1.98*548,-420+1.98*499,15.95); gsap.set([C6.el,C8.el],{autoAlpha:0}); C6.em(140+1.64*930,58+1.64*566,16); C8.em(705,440,20);
-pronto(24.5);
+pronto(24.5,{trilha:'tutorial',volume:.8});
 </script></html>
