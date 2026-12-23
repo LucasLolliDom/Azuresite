@@ -14,6 +14,8 @@ O resultado sai em `build/`. Para conferir o visual sem renderizar tudo: `node r
 
 A proposta (`04`) usa trechos dos outros três: gere `01`, `02` e `03`, rode `./clipes.sh` de novo e só então gere a `04`.
 
+Próximo: **05, Integração GS1**, aguardando aprovação. O plano está em `doc/gs1/plano.md`.
+
 ## Os três formatos
 
 | Formato | Quando usar | Duração | Voz | Modelo |
@@ -35,6 +37,6 @@ A proposta (`04`) usa trechos dos outros três: gere `01`, `02` e `03`, rode `./
 ## Regras
 
 - Só dados fictícios. Nunca tela com dados de cliente.
-- As telas foram refeitas a partir dos vídeos públicos do canal. Confira com o sistema atual antes de publicar.
+- As telas dos vídeos 01 a 04 foram refeitas a partir dos vídeos públicos do canal. As do 05 vêm do próprio sistema, na empresa de demonstração. Confira com o sistema atual antes de publicar.
 - Nada é publicado sem aprovação.
 - Precisa de Node com Playwright, ffmpeg, Python com numpy e faster-whisper.
