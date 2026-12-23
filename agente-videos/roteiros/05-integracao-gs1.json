@@ -45,7 +45,11 @@
     },
     {
       "id": "g09",
-      "texto": "Os dados vêm do fabricante: confira e salve. E, na mesma tela, o iMendes ajuda com a tributação."
+      "texto": "Os dados vêm do fabricante: confira e salve."
+    },
+    {
+      "id": "g09b",
+      "texto": "E, para a tributação, tem o iMendes, na mesma tela."
     },
     {
       "id": "g10",

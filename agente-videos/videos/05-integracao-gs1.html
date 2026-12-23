@@ -104,7 +104,7 @@
 <script>
 const COD='7891234567895', dig=[...COD].map(d=>`<span>${d}</span>`).join(''), T=28.4, FIM=96.2;
 /* a voz: cada fala no seu lugar da música */
-Object.entries({g01:1,g02:6.85,g03:9.9,g04:19.3,g05:27.5,g06:35.3,g07:41.5,g08:47.9,g09:54.15,g10:61.75,g10a:66.05,g10b:70.6,g10c:75.4,g10d:80.15,g11:85.9}).forEach(([i,t])=>fala(i,t));
+Object.entries({g01:1,g02:6.85,g03:9.9,g04:19.3,g05:27.5,g06:35.3,g07:41.5,g08:47.9,g09:54.15,g09b:57.66,g10:61.75,g10a:66.05,g10b:70.6,g10c:75.4,g10d:80.15,g11:85.9}).forEach(([i,t])=>fala(i,t));
 const Q=quando, pousa=(el,t,o={})=>tl.fromTo(el,{autoAlpha:0,y:o.y??60,scale:o.s??.94},{autoAlpha:1,y:0,scale:1,duration:o.d??.7,ease:o.e??'mola'},t);
 /* texto que entra junto com a voz: uma palavra de cada vez, no instante em que é dita */
 function dito(el,id,k=0,adianta=.08){const f=FALAS.find(f=>f.id===id); palavras(el).forEach((e,i)=>tl.fromTo(e,{autoAlpha:0,y:30,filter:'blur(9px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.55},f.t+f.p[Math.min(f.p.length-1,i+k)][1]-adianta))}
@@ -233,7 +233,7 @@ tl.set('#jan2',{...N2},55).to('#cmp2',{autoAlpha:0,y:C0.y+40,scale:C0.scale*.97,
 gsap.set('#fj2',{autoAlpha:0}); tl.fromTo('#fj2',{autoAlpha:0,scale:.7},{autoAlpha:1,scale:1,duration:.5,ease:'mola',immediateRender:false},56.4);
 [['#nd2','TINTA ACRILICA FOSCA BRANCA 18L'],['#nmar','MARCA EXEMPLO'],['#npc','25,3 Kg'],['#npv','24,1 Kg'],['#nncm','32091010'],['#ncest','2400100']].forEach(([i,x],k)=>{preenche(i,x,56.42+k*.1); som('tique',56.42+k*.1,.8)}); som('sucesso',56.95,.7);
 tl.fromTo('#av',{autoAlpha:1,y:120},{autoAlpha:1,y:0,duration:.5,immediateRender:false},56.55).to('#av',{y:120,duration:.28,ease:'power2.in'},61.42);
-tl.to('#jan2',{...M1,duration:1.05,ease:'azure'},Q('g09','na')-.25); som('whoosh',Q('g09','na')-.2,.5); anel('#bim','#jan2',Q('g09','imendes')-.05,1.5); som('tique',Q('g09','imendes')-.05,1);
+tl.to('#jan2',{...M1,duration:1.05,ease:'azure'},57.94); som('whoosh',57.99,.5); anel('#bim','#jan2',59.54,1.5); som('tique',59.54,1);
 tl.to('#jan2',{autoAlpha:0,y:M1.y+90,duration:.3,ease:'power2.in'},61.44);
 
 /* ---------- 1:02 O que a GS1 gera de valor pra você, lojista? ---------- */

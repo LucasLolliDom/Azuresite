@@ -67,7 +67,8 @@ As linhas entram uma a uma. Clique em Aplicar, o aviso verde aparece e os campos
 
 **0:54 a 1:02, Confira e salve** (`img/cena7.jpg`)
 
-> Os dados vêm do fabricante: confira e salve. E, na mesma tela, o iMendes ajuda com a tributação.
+> Os dados vêm do fabricante: confira e salve.
+> E, para a tributação, tem o iMendes, na mesma tela.
 
 Sem cena de alerta: o produto novo se preenche na própria tela e a câmera desce até o bloco do iMendes. O aviso de responsabilidade fica embaixo, em letra pequena.
 
@@ -140,7 +141,7 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 
 | O quê | Com o quê | Observação | Custo |
 |---|---|---|---|
-| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 637 créditos no total, já dentro do seu plano | R$ 0 a mais |
+| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 660 créditos no total, já dentro do seu plano | R$ 0 a mais |
 | A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
 | Música original | ElevenLabs, no seu plano | jazz, a que você escolheu, com os bips do leitor | R$ 0 a mais |
