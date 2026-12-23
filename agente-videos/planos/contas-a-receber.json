@@ -9,14 +9,14 @@
  "abre": "c3",
  "abreLegenda": "As imagens desta página são quadros do próprio vídeo, com dados fictícios.",
  "voz": {"motor": "eleven_v4", "voz": "Fernanda", "id": "KHmfNHtEjHhLK9eER20w"},
- "trilha": "receber-swing",
- "musica": "Swing com clarinete e vibrafone, feito para este vídeo",
+ "trilha": "receber-jazz-quente",
+ "musica": "Jazz quente de piano, sax e trombone, feito para este vídeo",
  "decidido": [
   ["As telas antigas", "O vídeo fala em atualização das diversas telas antigas do CMSys, sem dizer quantas."],
   ["Como se fala CMSys", "Cê-eme-sis."],
   ["Para quem", "Já está liberado para todos os clientes."],
   ["O boleto no lançamento", "A voz diz “se quiser”, porque a tela pede um banco de cobrança."],
-  ["O som", "Uma música nova a cada vídeo, no gosto do jazz, e nenhum efeito sonoro."],
+  ["O som", "Uma música nova a cada vídeo, no gosto do jazz, sem violino nem melodia aguda atrás da voz, e nenhum efeito sonoro."],
   ["O fecho", "Sem o código de barras, que é do vídeo da GS1. Agora a frase vira o nome, e isso vale para todos."],
   ["O visual", "Sem o fundo azul. O sistema ocupa a tela inteira, e as cenas de texto ficam em branco."]
  ],

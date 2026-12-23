@@ -40,7 +40,7 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 ## 4. Vídeo, só depois do ok
 
 1. `python3 tomada.py NN` (leitura corrida, cortada por frase: fica mais natural), depois `python3 palavras.py` (tempo de cada palavra).
-   Música: **uma nova por vídeo**, no gosto da casa (jazz, swing, samba-jazz, clássico leve; banda de verdade). Em `musica.py`, copie a receita mais próxima, mude instrumentos, tom e melodia, e rode `python3 musica.py LETRA build/musica/LETRA`. Depois `python3 trilha.py LETRA nome VIRADA FIM` corta no compasso para a banda entrar na virada e a última nota cair no fecho.
+   Música: **uma nova por vídeo**, no gosto da casa (jazz e swing quentes, com piano, contrabaixo, sax tenor, trombone; banda de verdade). **Nunca violino, flauta ou clarinete na frente**: melodia aguda atrás da voz já foi recusada. Em `musica.py`, parta da receita H, mude instrumentos, tom e melodia, e rode `python3 musica.py LETRA build/musica/LETRA`. Depois `python3 trilha.py LETRA nome VIRADA FIM` corta no compasso para a banda entrar na virada e o último acorde cair quando o nome chega ao centro. `python3 instrumentos.py trilha/nome.mp3` confirma que não entrou violino.
 2. Escreva a linha do tempo no fim do HTML, dentro do `document.fonts.load(…)` como no 08, e termine com `pronto(duração,{fotos:{c1:4.9,…}})`: são os instantes que viram imagem no plano. Marque tudo por `quando(fala, palavra)`, nunca por número solto.
 3. `node render.mjs NN-ID --folha 1,5,9 --col 3` para conferir. Depois `node render.mjs NN-ID` em segundo plano e `python3 som.py NN-ID`.
 4. Mudança pequena: `python3 remenda.py NN-ID DE ATE` refaz só o trecho; depois `som.py`.
@@ -60,7 +60,7 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 | `new Tela('#j5')` | câmera de uma janela `cheia`: `.ja(alvo,z,t)`, `.vai(alvo,z,t,d,{cx,cy})`; z 1 é a tela toda, e a borda nunca aparece |
 | `passa('#c7','#c9',t)`, `rola('#c10',t,d)` | troca de tela com empurrão; página que sobe e sai |
 | `liga(el,'on',t,ate)`, `acende(anel,t,ate)` | liga uma classe entre dois instantes; contorno azul |
-| `new Fecho(raiz,{linha,onde}).toca({linha:[…],no,logo,extra,t})` | fecho padrão: a frase vira o nome; `t` é a última nota da música |
+| `new Fecho(raiz,{linha,onde}).toca({linha:[…],no,logo,extra,t})` | fecho padrão: a frase vira o nome; o último acorde da música cai em `t`+1,3 |
 | `Md.janela, campo, caixa, faixa, grade, bt, anel` | telas dos módulos novos, em `base/modulo.js` |
 
 ## Regras da casa

@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Novo Contas a Receber</title>
 <!-- Vídeo 08, lançamento do novo Contas a Receber. Dados todos fictícios; o "hoje" do vídeo é 15/01/2027.
      Sem fundo colorido: texto no branco, e o sistema de borda a borda (Md.janela com cheia:true e a câmera Tela, em base/modulo.js).
-     A banda entra em 14,4 s ("Chegou") e a última nota cai em 69,7 s, quando o nome começa a ir para o centro: python3 trilha.py F receber-swing 14.4 70.2. Sem efeitos sonoros -->
+     A banda entra em 14,4 s ("Chegou") e o último acorde cai em 71 s, quando o nome chega ao centro: python3 trilha.py H receber-jazz-quente 14.4 71. Sem efeitos sonoros -->
 <link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/modulo.css">
 <style>
 #palco,.cena{background:#fff}#c4,#c5{background:none}
@@ -191,6 +191,6 @@ rola('#c11',65.6,.5);
 cena('#c12',65.6); tl.set('#c12',{zIndex:0},0).set('#c11',{zIndex:3},65.6); {const q=p=>Q('r12',p)-.12, U=69.7;
 new Fecho('#c12',{linha:'Novo Contas a Receber,',onde:'Financeiro › Contas a Receber'}).toca({linha:[q('Novo'),q('Contas'),q('a'),q('Receber')],no:Q('r12','no',2)-.12,logo:q('Azure'),extra:q('Sistemas'),t:U})}
 [c4,c5,c6,c7,c10].forEach(c=>tl.set(c.el,{autoAlpha:0},0));
-pronto(FIM,{trilha:'receber-swing',trilhaDe:0,fade:.6,volume:1.1,vozAcima:11.5,efeitos:false,fotos:{c1:4.9,c2:9.6,c3:18.6,c4:24.9,c5:31.4,c6:36.5,c7:42.7,c8:46.6,c9:52.4,c10:57.3,c11:64.8,c12:73}});
+pronto(FIM,{trilha:'receber-jazz-quente',trilhaDe:0,fade:.6,volume:1.1,vozAcima:11.5,efeitos:false,fotos:{c1:4.9,c2:9.6,c3:18.6,c4:24.9,c5:31.4,c6:36.5,c7:42.7,c8:46.6,c9:52.4,c10:57.3,c11:64.8,c12:73}});
 });
 </script></body></html>

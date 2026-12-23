@@ -4,7 +4,7 @@ Situação: **plano aprovado, vídeo aguardando aprovação**. Gerado por `node 
 
 Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: as diversas telas antigas do CMSys foram atualizadas, e agora é um lugar só, fácil de entender.
 
-Duração 1:14, voz Fernanda, música: swing com clarinete e vibrafone, feito para este vídeo, 0 créditos do Higgsfield.
+Duração 1:14, voz Fernanda, música: jazz quente de piano, sax e trombone, feito para este vídeo, 0 créditos do Higgsfield.
 
 ## O que ficou combinado
 
@@ -12,7 +12,7 @@ Duração 1:14, voz Fernanda, música: swing com clarinete e vibrafone, feito pa
 - **Como se fala CMSys** Cê-eme-sis.
 - **Para quem** Já está liberado para todos os clientes.
 - **O boleto no lançamento** A voz diz “se quiser”, porque a tela pede um banco de cobrança.
-- **O som** Uma música nova a cada vídeo, no gosto do jazz, e nenhum efeito sonoro.
+- **O som** Uma música nova a cada vídeo, no gosto do jazz, sem violino nem melodia aguda atrás da voz, e nenhum efeito sonoro.
 - **O fecho** Sem o código de barras, que é do vídeo da GS1. Agora a frase vira o nome, e isso vale para todos.
 - **O visual** Sem o fundo azul. O sistema ocupa a tela inteira, e as cenas de texto ficam em branco.
 

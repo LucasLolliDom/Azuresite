@@ -1,5 +1,6 @@
 """Compõe trilhas originais na ElevenLabs, com as partes nos tempos do roteiro. Uso: python3 musica.py C build/musica/C   (--saldo mostra o uso do plano)
-Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha. A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica. F: swing com clarinete. G: samba-jazz.
+Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha. A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica. F: swing com clarinete e violino, recusada por ser aguda. G: samba-jazz, com flauta. H: jazz quente de piano, sax tenor e trombone.
+Melodia sempre no grave ou no médio: nada de violino, flauta ou clarinete na frente (lista AGUDO).
 Cada vídeo tem a sua música: copie a mais próxima, troque instrumentos, tom e melodia, e acerte as durações pelos tempos da voz.
 Depois rode bips.py, que põe os bips do leitor (tirados da A) e fecha o volume."""
 import json,sys,urllib.request,urllib.error,os
@@ -53,13 +54,20 @@ P={
  ('[Chorus]\n{flute and brass enter with the main melody}',19200,['bright samba jazz chorus','flute, trumpet and trombone play a catchy melody together','swinging samba drums on ride cymbal','piano comping','bouncy upright bass','joyful, elegant, brazilian','F major']),
  ('[Solo]',14400,['cool piano solo','bass and brushes','light nylon guitar','lower volume','smooth and warm']),
  ('[Last chorus]',21600,['full band returns','flute and brass with the main melody','lively samba drums','exuberant, festive, building naturally to a finish']),
- ('[Ending]\n{tight final brass chord, piano rings out}',4800,['final chord together','natural room decay'])]}
+ ('[Ending]\n{tight final brass chord, piano rings out}',4800,['final chord together','natural room decay'])],
+'H':[ # vídeo 08, jazz quente de piano, contrabaixo, sax tenor e trombone, tudo no grave e no médio. 150 BPM, compasso de 1,6 s: entra em 14,4 s e fecha em 70,4 s
+ ('[Theme]',14400,['instrumental','warm small-group jazz swing','150 BPM','live acoustic band recorded in a warm room','piano plays a light and catchy melody in the middle register','walking upright bass','soft brushed drums','light, witty and charming','dark, round, mellow tone','leaves room for a narrator','B flat major']),
+ ('[Chorus]\n{the whole band comes in together}',19200,['joyful swinging chorus','tenor saxophone and trombone play the melody together in a low warm register','swinging full drum kit','walking bass','piano comping','stylish, happy, feet tapping','round warm sound','B flat major']),
+ ('[Solo]',12800,['relaxed piano solo in the middle register','upright bass and brushes','lower volume','warm and cool']),
+ ('[Last chorus]',24000,['full band returns','tenor saxophone, baritone saxophone and trombone together','swinging drums with sticks','exuberant and stylish','warm low brass','building naturally to a finish']),
+ ('[Ending]\n{classic jazz ending, last chord rings out}',4800,['short tag','final chord together on piano and low brass','natural room decay'])]}
 NEG=['vocals','singing','lyrics','spoken word','electronic','synthesizer','EDM','techno','808','drum machine','sidechain','corporate stock music','ukulele','whistling','sound effects','risers','whoosh','impacts']
+AGUDO=['violin','fiddle','string section','flute','piccolo','clarinet','soprano saxophone','high trumpet','high-pitched lead','shrill','piercing','squeaky'] # recusado no vídeo 08: melodia aguda atrás da voz
 H={'xi-api-key':os.environ.get('ELEVENLABS_API_KEY','ambiente'),'content-type':'application/json'}
 def saldo(): return json.load(urllib.request.urlopen(urllib.request.Request('https://api.elevenlabs.io/v1/user/subscription',headers=H),timeout=20))['character_count']
 if __name__=='__main__':
     if sys.argv[1:2]==['--saldo']: print(saldo()); sys.exit()
     k=sys.argv[1]; sai=sys.argv[2] if len(sys.argv)>2 else k
-    corpo=json.dumps({'model_id':'music_v2_5','composition_plan':{'chunks':[{'text':t,'duration_ms':d,'positive_styles':s,'negative_styles':NEG,'context_adherence':'high'} for t,d,s in P[k]]}}).encode()
+    corpo=json.dumps({'model_id':'music_v2_5','composition_plan':{'chunks':[{'text':t,'duration_ms':d,'positive_styles':s,'negative_styles':NEG+(AGUDO if k>'G' else []),'context_adherence':'high'} for t,d,s in P[k]]}}).encode()
     try: r=urllib.request.urlopen(urllib.request.Request('https://api.elevenlabs.io/v1/music?output_format=mp3_48000_192',corpo,H),timeout=105); open(sai+'.mp3','wb').write(r.read()); print(sai,'ok',{h:v for h,v in r.headers.items() if 'song' in h.lower() or 'cost' in h.lower() or 'character' in h.lower()})
     except urllib.error.HTTPError as e: print('ERRO',e.code,e.read()[:600])

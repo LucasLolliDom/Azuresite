@@ -64,7 +64,7 @@ class Fecho{
     const no=$('.no',d), n=$('.nome',d), vao=corpo*.27, W=no.offsetWidth+vao+n.offsetWidth*k, x0=960-W/2;
     const t=document.createElement('span'); t.style.cssText='display:inline-block;width:0;height:0'; no.append(t); const r=(t.offsetTop-corpo/2)/corpo; t.remove(); // linha de base: "no" assenta junto do nome
     Object.assign(no.style,{left:x0+'px',top:y2-corpo/2-r*(corpo-120*k)+'px'}); this.de={x:x0+no.offsetWidth+vao,y:y2-n.offsetHeight*k/2,scale:k}; this.ate={x:960-n.offsetWidth/2,y:cy-n.offsetHeight/2,scale:1}}
-  /* linha, no, logo, extra: quando cada parte é dita; t: quando o nome começa a ir para o centro */
+  /* linha, no, logo, extra: quando cada parte é dita; t: quando o nome começa a ir para o centro; o último acorde da música cai em t+1,3, quando ele chega */
   toca({linha,no,logo,extra,t,d=1.5}){const e=s=>$(s,this.el), sobe=(x,q)=>tl.fromTo(x,{autoAlpha:0,y:40,filter:'blur(12px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.95},q);
     palavras(e('.l1')).forEach((p,i)=>sobe(p,linha[i])); sobe(e('.no'),no); sobe(e('.lg'),logo); sobe(e('.ex'),extra);
     tl.set(e('.nome'),this.de,0).to(e('.nome'),{...this.ate,duration:d,ease:'azure'},t).to(e('.l1'),{autoAlpha:0,y:-70,filter:'blur(10px)',duration:.7,ease:'power2.inOut'},t).to(e('.no'),{autoAlpha:0,x:-60,filter:'blur(10px)',duration:.6,ease:'power2.inOut'},t);

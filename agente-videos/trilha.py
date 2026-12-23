@@ -1,7 +1,7 @@
 """Ajusta uma música nova ao vídeo: acha as batidas, a entrada da banda e a última nota, corta e emenda no tempo forte.
-Uso: python3 trilha.py F receber-swing 14.4 70.2
-     (build/musica/F.mp3 vira trilha/receber-swing.mp3, com a banda entrando em 14,4 s e a última nota perto de 70,2 s)
-     python3 trilha.py F            só mostra o mapa: andamento, onde a música muda e onde acaba
+Uso: python3 trilha.py H receber-jazz-quente 14.4 71
+     (build/musica/H.mp3 vira trilha/receber-jazz-quente.mp3, com a banda entrando em 14,4 s e a última nota perto de 71 s)
+     python3 trilha.py H            só mostra o mapa: andamento, onde a música muda e onde acaba
 A ordem é: a voz primeiro (python3 tomada.py NN), depois a música nos tempos dela, e por fim a imagem no tempo das duas."""
 import os,subprocess,sys,numpy as np
 A=os.path.dirname(os.path.abspath(__file__)); SR=48000; sr=22050; H=256; fr=sr/H
