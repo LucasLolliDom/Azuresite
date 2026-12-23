@@ -29,6 +29,7 @@ AZURE_EMPRESA=.. AZURE_USUARIO=.. AZURE_SENHA=.. node olha.mjs PASTA /Rota foto:
 
 1. Copie `planos/contas-a-receber.json` para `planos/ID.json` e troque o conteúdo. `prefixo` são as letras das falas (`r` já está em uso: escolha outra que não exista em `voz/`).
 2. Desenhe `videos/NN-ID.html` copiando a estrutura do 08: uma `<div class="cena" id="c1">` por cena, **já no quadro final**. Telas com `base/modulo.js`. Nada de linha do tempo ainda.
+   Visual: **sem fundo colorido**. Texto em preto no branco; o sistema de borda a borda (`cheia:true`), com a câmera andando dentro dele. As cores vêm do próprio sistema.
 3. Copie `capas/contas-a-receber.html` para `capas/ID.html`.
 4. `node plano.mjs ID` gera tudo e avisa o que estiver errado (capítulo curto, título longo, cena sem desenho).
 5. Confira uma vez, em uma folha só: `montage build/plano-ID/img/c*.jpg -tile 3x -geometry 820x+8+8 folha.jpg`.
@@ -38,8 +39,9 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 
 ## 4. Vídeo, só depois do ok
 
-1. `python3 voz.py grava NN`, depois `python3 palavras.py` (tempo de cada palavra).
-2. Escreva a linha do tempo no fim do HTML e termine com `pronto(duração)`. Marque tudo por `quando(fala, palavra)`, nunca por número solto.
+1. `python3 tomada.py NN` (leitura corrida, cortada por frase: fica mais natural), depois `python3 palavras.py` (tempo de cada palavra).
+   Música: `python3 guia.py nome "0-7 14-34 …"` recorta o jazz por compasso e diz quando a banda entra e quando cai a última batida. Case a virada e a assinatura com esses dois instantes.
+2. Escreva a linha do tempo no fim do HTML, dentro do `document.fonts.load(…)` como no 08, e termine com `pronto(duração,{fotos:{c1:4.9,…}})`: são os instantes que viram imagem no plano. Marque tudo por `quando(fala, palavra)`, nunca por número solto.
 3. `node render.mjs NN-ID --folha 1,5,9 --col 3` para conferir. Depois `node render.mjs NN-ID` em segundo plano e `python3 som.py NN-ID`.
 4. Mudança pequena: `python3 remenda.py NN-ID DE ATE` refaz só o trecho; depois `som.py`.
 5. `node plano.mjs ID` de novo: troca os tempos previstos pelos reais.
@@ -56,15 +58,18 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 | `new Camera(el,raiz)` | `.ja(alvo,{z})`, `.vai(alvo,{z,cx,cy},t,d)` |
 | `new Cursor(raiz)` | `.em(x,y,t)`, `.vai(alvo,t,d)`, `.clica(t,alvo)` |
 | `som(nome,t,vol)` | clique, tecla, pop, sucesso |
-| `new Azul('#c4')` | fundo azul do site: `.respira(t,d)`, `.onda(t)` |
+| `new Tela('#j5')` | câmera de uma janela `cheia`: `.ja(alvo,z,t)`, `.vai(alvo,z,t,d,{cx,cy})`; z 1 é a tela toda, e a borda nunca aparece |
+| `passa('#c7','#c9',t)`, `rola('#c10',t,d)` | troca de tela com empurrão; página que sobe e sai |
+| `liga(el,'on',t,ate)`, `acende(anel,t,ate)` | liga uma classe entre dois instantes; contorno azul |
 | `new Assina(raiz,{cor,tinta}).toca(t)`, `frase(raiz,linhas)` | fecho com o logo letra por letra |
 | `Md.janela, campo, caixa, faixa, grade, bt, anel` | telas dos módulos novos, em `base/modulo.js` |
 
 ## Regras da casa
 
-- Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs. Música: jazz que já temos (`trilha/gs1-jazz.mp3`), com os bips.
+- Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs. Música: o jazz que já temos, recortado com `guia.py`, e os bips.
 - Voz bem acima da música. Nada de trilha "techzinha".
 - Serve para qualquer loja: nada que puxe para um ramo. Clientes, valores e bancos sempre de exemplo.
+- Nada de fundo azul atrás do sistema ou do texto: só branco ou o próprio sistema.
 - Fecho com o logo todo preto. Nada impositivo ("cadastro completo") e nada que não dê para provar (tempo ganho, "automático").
 - Dado tributário na tela: aviso simples de contador ou iMendes.
 - Capa: cor lisa e um cartão, ou só o nome. Letra grande, sem rosto e sem seta.

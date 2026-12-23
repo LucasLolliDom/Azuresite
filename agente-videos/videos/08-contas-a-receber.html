@@ -1,18 +1,23 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Novo Contas a Receber</title>
-<!-- Vídeo 08. PLANO: cada .cena já está no quadro final (node plano.mjs contas-a-receber fotografa todas).
-     Depois de aprovado, falta só a linha do tempo no fim do arquivo. Dados todos fictícios; o "hoje" do vídeo é 15/01/2027. -->
-<link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/azul.css"><link rel="stylesheet" href="../base/modulo.css">
+<!-- Vídeo 08, lançamento do novo Contas a Receber. Dados todos fictícios; o "hoje" do vídeo é 15/01/2027.
+     Sem fundo colorido: texto no branco, e o sistema de borda a borda (Md.janela com cheia:true e a câmera Tela, em base/modulo.js).
+     A banda entra em 14,4 s ("Chegou") e a última batida cai em 70,05 s (o ponto da assinatura): python3 guia.py receber-jazz "0-7 14-34 44-52 24-28 48-55.02" -->
+<link rel="stylesheet" href="../base/base.css"><link rel="stylesheet" href="../base/modulo.css">
 <style>
-#palco{background:#fff}
+#palco,.cena{background:#fff}#c5{background:none}
 .g{position:absolute;font:500 158px/1 "Funnel Sans";letter-spacing:-.05em;color:#1d1d1f;white-space:nowrap}
-.fx{position:absolute;width:20px;border-radius:10px;background:var(--c)}
-.ve{position:absolute;width:480px;height:520px;top:206px;border-radius:26px;background:#f1f2f5;box-shadow:inset 0 0 0 2px #dfe2e8;overflow:hidden}.ve u{position:absolute;left:0;right:0;top:0;height:64px;background:#dfe2e8}.ve i{position:absolute;height:22px;border-radius:7px;background:#dde0e7}
-.vn{position:absolute;top:762px;width:480px;text-align:center;font:500 78px/1 "Funnel Sans";letter-spacing:-.045em}
-.cap{position:absolute;left:0;right:0;text-align:center;font:500 38px/1.3 Inter;letter-spacing:-.025em;color:#7b808c}
-.br{color:#fafafa}#c3 .malha,#c4 .malha,#c11 .malha{display:none}
-.et{position:absolute;height:74px;border-radius:37px;padding:0 34px;display:flex;align-items:center;font:600 38px Inter;letter-spacing:-.03em;color:#fff;white-space:nowrap;box-shadow:0 18px 40px -12px rgba(10,20,50,.5)}
-.rs{position:absolute;left:150px;right:150px;height:200px;display:flex;align-items:center;justify-content:space-between;color:#fafafa;font:500 88px/1 "Funnel Sans";letter-spacing:-.045em;padding-left:64px}.rs+.rs{border-top:2px solid rgba(255,255,255,.18)}.rs b{font-weight:500;font-size:124px;font-variant-numeric:tabular-nums}
-.rs:before{content:"";position:absolute;left:0;top:46px;bottom:46px;width:20px;border-radius:10px;background:var(--c)}
+.fx{position:absolute;width:20px;border-radius:10px;background:var(--c);transform-origin:50% 0}
+/* telas antigas: janelas neutras */
+.ve{position:absolute;border-radius:16px;background:#f4f5f7;box-shadow:0 0 0 2px #d9dce3,0 24px 50px -22px rgba(30,40,70,.35);overflow:hidden;transform-origin:50% 50%}.ve u{position:absolute;left:0;right:0;top:0;height:46px;background:#d9dce3}.ve i{position:absolute;height:15px;border-radius:5px;background:#dfe2e8}
+#uma{position:absolute;left:560px;top:240px;width:800px;height:470px;border-radius:26px;background:#fff;box-shadow:0 0 0 2px #e3e5ea,0 40px 90px -36px rgba(30,40,70,.4)}
+#uma .fx{left:70px;width:16px;height:76px;border-radius:8px}#uma i{position:absolute;height:26px;border-radius:9px;background:#e6e8ed;transform-origin:0 50%}
+.bk{position:absolute;left:0;top:0;width:24px;height:158px;border-radius:12px;background:var(--c)}
+.cap{position:absolute;left:0;right:0;text-align:center;font:500 44px/1.3 Inter;letter-spacing:-.03em;color:#7b808c}
+#c4 .md{box-shadow:0 0 0 1px #e3e5ea,0 40px 90px -34px rgba(30,40,70,.42)}#c4 .gb.sob{background:#dfe9fb;box-shadow:inset 0 0 0 2px #1f6bff}
+.et{position:absolute;height:28px;border-radius:14px;padding:0 14px;display:flex;align-items:center;font:600 15px Inter;letter-spacing:-.02em;color:#fff;white-space:nowrap;z-index:4}.ch{position:absolute;width:4px;border-radius:2px;z-index:4;transform-origin:50% 0}
+.md .gr .cx .i,.md .ck .cx .i{opacity:0}.md .gr .on .cx .i,.md .ck.on .cx .i{opacity:1}
+.rs{position:absolute;left:170px;right:170px;height:200px;display:flex;align-items:center;justify-content:space-between;color:#1d1d1f;font:500 92px/1 "Funnel Sans";letter-spacing:-.045em;padding-left:64px}.rs b{font-weight:500;font-size:124px;font-variant-numeric:tabular-nums}.rs u{position:absolute;left:64px;right:0;top:0;height:2px;background:#e5e7ec;transform-origin:0 50%}
+.rs .fx{left:0;top:42px;height:116px}
 </style>
 <body><div id="palco">
 <div class="cena" id="c1"></div>
@@ -28,80 +33,167 @@
 <div class="cena" id="c11"></div>
 <div class="cena" id="c12"></div>
 </div>
-<script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../voz/tempos.js"></script><script src="../base/kit.js"></script><script src="../base/azul.js"></script><script src="../base/assina.js"></script><script src="../base/modulo.js"></script>
+<script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../voz/tempos.js"></script><script src="../base/kit.js"></script><script src="../base/assina.js"></script><script src="../base/modulo.js"></script>
 <script>
+window.TEMPO=1; // plano.mjs espera a linha do tempo
 const VERM='#e5383b', HOJE='#45496b', ABERTO='#008ac8', bota=(c,h)=>$(c).insertAdjacentHTML('beforeend',h);
-['#c3','#c4','#c5','#c6','#c7','#c8','#c9','#c10','#c11'].forEach(c=>new Azul(c));
+const CORES=[VERM,HOJE,ABERTO];
+Promise.all(['500 99px "Funnel Sans"','400 99px "Funnel Sans"','14px Inter','500 14px Inter','600 14px Inter','14px "Open Sans"','700 14px "Open Sans"'].map(x=>document.fonts.load(x))).then(()=>{ // as medidas dependem das letras já carregadas
 
 /* 1. As três perguntas: as cores são as mesmas da consulta */
-[['Quem falta pagar?',VERM],['O que vence hoje?',HOJE],['Quanto vai entrar?',ABERTO]].forEach(([t,c],i)=>bota('#c1',`<div class="fx" style="--c:${c};left:236px;top:${236+i*216}px;height:158px"></div><div class="g p${i}" style="left:304px;top:${232+i*216}px;${i<2?'color:#c3c7d0':''}">${t}</div>`));
+['Quem falta pagar?','O que vence hoje?','Quanto vai entrar?'].forEach((t,i)=>bota('#c1',`<div class="fx f${i}" style="--c:${CORES[i]};left:236px;top:${236+i*216}px;height:158px"></div><div class="g p${i}" style="left:304px;top:${232+i*216}px">${t}</div>`));
 
-/* 2. Três telas: representação neutra, sem imitar o CMSys */
-['Lançar','Baixar','Consultar'].forEach((n,i)=>{const x=200+i*520, L=[[36,104,190],[260,104,184],[36,158,408],[36,212,120],[176,212,268],[36,292,408],[36,336,408],[36,380,408],[36,424,250]]; bota('#c2',`<div class="ve" style="left:${x}px"><u></u>${L.map(([a,b,w])=>`<i style="left:${a}px;top:${b}px;width:${w}px"></i>`).join('')}</div><div class="vn" style="left:${x}px">${n}</div>`)});
-bota('#c2','<div class="cap" style="top:890px;font-size:44px">Antes, no CMSys</div>');
-
-/* 3. A virada */
-bota('#c3',`<div class="g br" style="left:0;right:0;text-align:center;top:318px;font-size:196px">Contas a Receber</div><div class="cap" style="top:556px;font-size:60px;color:#d3dcf2">Do CMSys para uma tela nova</div><div style="position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;color:#fff">${marca(330)}</div>`);
+/* 2 e 3. Diversas telas antigas: desenho neutro, sem imitar o CMSys. Elas se juntam, viram uma, e a uma vira o nome */
+const VE=[[150,120,620,400],[1130,90,600,420],[640,60,560,380],[96,430,560,400],[1230,440,600,400],[430,330,600,420],[830,400,620,430],[660,230,620,420]];
+VE.forEach(([x,y,w,a],i)=>{const m=[[.07,.2,.3],[.5,.2,.4],[.07,.34,.86],[.07,.43,.86],[.07,.52,.6],[.07,.68,.22],[.34,.68,.22],[.07,.82,.5]]; bota('#c2',`<div class="ve v${i}" style="left:${x}px;top:${y}px;width:${w}px;height:${a}px"><u></u>${m.slice(i%3).map(([p,q,r])=>`<i style="left:${p*w}px;top:${q*a}px;width:${r*w*(1-.08*((i*3)%4))}px"></i>`).join('')}</div>`)});
+bota('#c2','<div id="uma">'+CORES.map((c,i)=>`<div class="fx" style="--c:${c};top:${72+i*125}px"></div><i class="l${i}" style="left:122px;top:${97+i*125}px;width:${[330,270,300][i]}px"></i><i class="l${i}" style="right:70px;top:${97+i*125}px;width:${[150,120,170][i]}px"></i>`).join('')+'</div><div class="cap" id="antes" style="top:912px">Antes, no CMSys</div>');
+bota('#c2',CORES.map((c,i)=>`<div class="bk k${i}" style="--c:${c}"></div>`).join('')+`<div id="tt3" style="position:absolute;left:0;top:300px;width:1920px;height:220px;overflow:hidden"><div class="g" id="h3" style="left:330px;top:14px;font-size:190px">Contas a Receber</div></div><div class="cap" id="s3" style="top:566px;font-size:58px">Do CMSys para uma tela nova</div><div id="m3" style="position:absolute;left:0;right:0;top:760px;display:flex;justify-content:center;color:#1d1d1f">${marca(300)}</div>`);
 
 /* 4. Menu */
 {const B=[['Novo Lançamento','','file-text'],['Consulta Geral','','search'],['Boletos Pendentes','pagos no caixa, falta baixar no banco','dollar-sign'],['Permissões Avançadas','para usuários do módulo','users']];
-bota('#c4',Md.janela('j4',{x:150,y:96,w:560,h:540,z:1.65,tit:'Menu Contas a Receber',menu:false},B.map(([a,b,c],i)=>`<div class="gb ${i===3?'w':''} b${i}" style="left:24px;right:24px;top:${100+i*108}px;height:96px">${ic(c)}${a}${b?`<small>${b}</small>`:''}</div>`).join('')));
-bota('#c4','<div class="g br" style="left:1180px;top:404px;font-size:146px;line-height:1.02">Escolha<br>e comece.</div>')}
+bota('#c4',Md.janela('j4',{x:150,y:94,w:560,h:540,z:1.65,tit:'Menu Contas a Receber',menu:false},B.map(([a,b,c],i)=>`<div class="gb ${i===3?'w':''} b${i}" style="left:24px;right:24px;top:${100+i*108}px;height:96px">${ic(c)}${a}${b?`<small>${b}</small>`:''}</div>`).join('')));
+bota('#c4','<div class="g" id="h4" style="left:1180px;top:394px;font-size:146px;line-height:1.02">Escolha<br>e comece.</div>')}
 
 /* 5 e 6. Lançamento: a mesma janela, com a câmera em dois lugares */
-const lanca=(id,y,parc)=>Md.janela(id,{x:84,y,w:1168,h:parc?1160:830,z:1.5,tit:'Lançamento - Contas a Receber'},
+const lanca=(id,parc)=>Md.janela(id,{cheia:true,w:1168,h:1090,tit:'Lançamento - Contas a Receber'},
   Md.em(0,80,'','width:100%;height:60px;background:#f3f3f3;border-bottom:1px solid #e2e2e2')+Md.em(20,96,Md.bt('Consultar Títulos','e','search')+' '+Md.bt('‹','e')+' '+Md.bt('›','e')+' '+Md.bt('+','v'),'display:flex;gap:6px')
  +Md.em(24,164,`${ic('calendar')}DADOS PRINCIPAIS`,'display:flex;gap:9px;align-items:center;font-weight:700;color:#666')
- +Md.campo('fi'+id,24,204,546,'Filial','1 - Loja Exemplo')+Md.campo('cl'+id,598,204,546,'Cliente','CLIENTE EXEMPLO 01')
+ +Md.campo('fi'+id,24,204,546,'Filial','1 - Loja Exemplo')+Md.campo('cl'+id,598,204,546,'Cliente','CLIENTE EXEMPLO 01')+(parc?'':Md.campo('cv'+id,598,204,546,'Cliente'))
  +Md.campo('ca'+id,24,254,546,'Categoria','RECEITAS')+Md.campo('cc'+id,598,254,546,'Centro de Custo','Receita de Vendas')
  +Md.campo('co'+id,24,304,546,'Conta Contábil (Plano de Conta)','Receita de vendas - Clientes')+Md.campo('td'+id,598,304,546,'Tipo de Documento','Duplicata')
  +Md.campo('hi'+id,24,354,1120,'Histórico/Observação (13/80)','Venda a prazo',{ico:''})
  +Md.campo('vb'+id,24,404,176,'Vencimento Base','15/02/2027',{ico:'calendar'})+Md.campo('ed'+id,216,404,176,'Emissão Documento','15/01/2027',{ico:'calendar'})+Md.campo('dc'+id,408,404,176,'Definir competência pela','Data de Emissão',{obr:0})+Md.campo('cp'+id,600,404,150,'Competência','01/2027',{ico:'calendar'})+Md.campo('nd'+id,766,404,150,'Número do Documento','5001',{ico:''})+Md.caixa('cb'+id,934,402,'Controla recebimento<br>por boleto',true)
- +`<div class="qd" id="lm${id}" style="left:24px;top:460px;width:546px;height:134px"><h5 style="margin-top:20px">LIMITE DE CRÉDITO DO CLIENTE</h5><div style="display:flex;justify-content:space-around;margin-top:16px;text-align:center;font-size:17px;color:#666"><div><b>Limite</b><br>R$ 5.000,00</div><div><b>Disponível</b><br><span style="color:#2f8f4e;font-weight:700">R$ 3.200,00</span></div></div></div>`
+ +`<div class="qd" id="lm${id}" style="left:24px;top:460px;width:546px;height:134px"><h5 style="margin-top:20px">LIMITE DE CRÉDITO DO CLIENTE</h5><div style="display:flex;justify-content:space-around;margin-top:16px;text-align:center;font-size:17px;color:#666"><div><b>Limite</b><br><span class="n1">R$ 5.000,00</span></div><div><b>Disponível</b><br><span class="n2" style="color:#2f8f4e;font-weight:700">R$ 3.200,00</span></div></div></div>`
  +`<div class="qd" style="left:598px;top:460px;width:546px;height:134px"><h5 style="margin-top:16px">VALOR TOTAL DO TÍTULO A RECEBER</h5>${Md.campo('vt'+id,96,42,354,'Valor','1.200,00',{obr:0,ico:''})}${Md.caixa('lq'+id,96,84,'Lançamento quitado')}${Md.caixa('rt'+id,96,107,'Ratear entre centro de custos')}</div>`
  +Md.faixa('pa'+id,24,612,1120,'Parcelamento',parc)
  +(parc?Md.campo('tp'+id,24,670,260,'Tipo de parcelamento','Fixo',{obr:0})+Md.campo('qt'+id,300,670,130,'Quantidade','3',{obr:0,ico:''})+Md.campo('pe'+id,446,670,230,'Periodicidade Parcelas','Mensal',{obr:0})+Md.em(692,672,Md.bt('Gerar Parcelas','a','check'))
    +Md.grade('gp'+id,24,722,[['PARCELA',150],['DATA VENCIMENTO',330],['% PARCELA',300,'d'],['VALOR PARCELA',338,'d']],[['1','15/02/2027','33,34','400,00'],['2','15/03/2027','33,33','400,00'],['3','15/04/2027','33,33','400,00']])
    +Md.faixa('bf'+id,24,846,1120,'Dados para baixa futura',false)+Md.faixa('bo'+id,24,892,1120,'Boleto de cobrança',true)+Md.caixa('eb'+id,24,944,'Emitir boleto de cobrança para este título',true)+Md.campo('bc'+id,24,984,360,'Banco de cobrança','001 - Banco Exemplo')+Md.caixa('ee'+id,408,992,'Enviar o boleto por e-mail ao cliente depois de gravar',true)
   :Md.faixa('bf'+id,24,658,1120,'Dados para baixa futura',false)+Md.faixa('bo'+id,24,704,1120,'Boleto de cobrança',false)));
-bota('#c5',lanca('j5',70,false)); Md.anel('#lmj5','#j5'); Md.anel('#clj5','#j5',5,13);
-bota('#c6',lanca('j6',-640,true)); Md.anel('#gpj6','#j6'); Md.anel('#ebj6','#j6',8);
+bota('#c5',lanca('j5',false)); const aLim=Md.anel('#lmj5','#j5');
+$('#j5').insertAdjacentHTML('beforeend','<div class="lst" id="ls5" style="left:598px;top:240px;width:546px">'+[1,2,3,4].map(i=>`<div class="o${i}">CLIENTE EXEMPLO 0${i}</div>`).join('')+'</div>');
+bota('#c6',lanca('j6',true)); const aBol=Md.anel('#ebj6','#j6',8);
 
 /* 7 e 8. Consulta */
 const T=[['12',1,3,1250,0],['13',2,3,480,0],['14',1,1,320.5,0],['15',2,2,890,0],['15',1,4,150,0],['15',1,1,64.9,0],['16',3,6,1465,0],['18',1,2,720,200],['18',4,5,210,0],['20',1,1,96,0],['21',2,4,540,0],['22',1,3,1120,0]];
 const COLS=[['',30],['Lancto',84],['Parcela',62],['Total Parcelas',66],['Docto',80],['Cliente',262,'e'],['Boleto Pendente',78],['CNAB Gerado',78],['Vencto',118],['Valor Título',110,'d'],['Valor Pago',98,'d'],['Valor Saldo',110,'d']];
 const dia=(d,c='')=>+d<15?[`${d}/01/2027`,'s at '+c,VERM]:+d===15?[`${d}/01/2027`,'s ho '+c,HOJE]:[`${d}/01/2027`,c];
-const soma=i=>T.reduce((s,l)=>s+l[i],0), consulta=(id,o,on=[])=>Md.janela(id,{w:1216,h:o.h||660,...o},
+const soma=i=>T.reduce((s,l)=>s+l[i],0), consulta=(id,on)=>Md.janela(id,{cheia:true,w:1216,h:684},
   Md.em(20,18,`${ic('search')}Consulta de Títulos a Receber`,'').replace('<div style="','<div class="tt" style="')+Md.em(1112,16,Md.bt('Voltar','','undo-2'))
- +Md.em(20,66,'Legendas')+Md.em(0,58,[['Cancelar','trash-2'],['Reativar','check'],['Receber','download'],['Boleto recebido','circle-check'],['Boleto pendente','copy']].map(([t,i])=>Md.bt(t,'a',i)).join(''),'left:auto;right:20px;display:flex;gap:6px').replace('left:0px;','')
+ +Md.em(20,66,'Legendas')+Md.em(0,58,[['Cancelar','trash-2'],['Reativar','check'],['Receber','download'],['Boleto recebido','circle-check'],['Boleto pendente','copy']].map(([t,i])=>Md.bt(t,'a '+i,i)).join(''),'left:auto;right:20px;display:flex;gap:6px').replace('left:0px;','')
  +Md.em(438,102,Md.bt('Filtros','f','funnel'))+Md.em(548,107,'Vencimento <b>12/01/2027</b> a <b>22/01/2027</b> · Somente Abertos','color:#666')+Md.em(1004,102,`<span class="bt" style="width:192px;color:#999">${ic('search')}Procurar...</span>`)
- +Md.grade('g'+id,20,142,COLS,T.map(([d,a,n,v,p],i)=>[Md.marca(on.includes(i)),[1001+i,'s',ABERTO],a,n,5001+i,'CLIENTE EXEMPLO '+String(i%8+1).padStart(2,'0'),'','',dia(d),brl(v),brl(p),brl(v-p)]),{on,tot:['',`Total: ${T.length}`,'','','','','','','',brl(soma(3)),brl(soma(4)),brl(soma(3)-soma(4))]})
+ +Md.grade('g'+id,20,142,COLS,T.map(([d,a,n,v,p],i)=>[Md.marca(true),[1001+i,'s',ABERTO],a,n,5001+i,'CLIENTE EXEMPLO '+String(i%8+1).padStart(2,'0'),'','',dia(d),brl(v),brl(p),brl(v-p)]),{tot:['',`Total: ${T.length}`,'','','','','','','',brl(soma(3)),brl(soma(4)),brl(soma(3)-soma(4))]})
  +(on.length?Md.em(0,506,'Totais de Títulos Selecionados','left:auto;right:26px;font:700 12px \'DejaVu Sans\';color:#666').replace('left:0px;','')+`<div class="sel" id="s${id}" style="right:20px;top:530px;width:640px;height:78px;align-items:center;justify-content:space-around;text-align:right"><div style="text-align:center"><b style="font-size:32px;line-height:1;margin:0 0 5px">${on.length}</b>Selecionados</div><div>Total Títulos<b>R$ ${brl(on.reduce((s,i)=>s+T[i][3],0))}</b></div><div>Total Recebido<b>R$ ${brl(on.reduce((s,i)=>s+T[i][4],0))}</b></div><div>Total Saldo a Receber<b>R$ ${brl(on.reduce((s,i)=>s+T[i][3]-T[i][4],0))}</b></div></div>`:''));
-bota('#c7',consulta('j7',{x:-760,y:-150,z:2.1})); bota('#c7',`<div class="et" style="right:1106px;top:${-150+2.1*(142+33+34)-37}px;background:${VERM}">Atrasado</div><div class="et" style="right:1106px;top:${-150+2.1*(142+33+34+69)-37}px;background:${HOJE}">Vence hoje</div>`);
-bota('#c8',consulta('j8',{x:66,y:84,z:1.47},[0,1])); Md.anel('#sj8','#j8');
+bota('#c7',consulta('j7',[0,1])); const aTot=Md.anel('#sj7','#j7'), LIN=T.map((_,i)=>$('#gj7 .l'+i));
+[['Atrasado',VERM,0],['Vence hoje',HOJE,3]].forEach(([t,c,l],i)=>$('#j7').insertAdjacentHTML('beforeend',`<div class="ch h${i}" style="left:752px;top:${142+34+l*23+3}px;height:63px;background:${c}"></div><div class="et e${i}" style="right:${1216-742}px;top:${142+34+l*23+20.5}px;background:${c}">${t}</div>`));
 
 /* 9. Receber */
 {const R=[[1001,1,3,'01','12',1250,1.25,25],[1002,2,3,'02','13',480,.32,9.6]], sm=i=>R.reduce((s,l)=>s+l[i],0);
-bota('#c9',Md.janela('j9',{x:84,y:70,w:1168,h:640,z:1.5,tit:'Recebimento - Contas a Receber'},
+bota('#c9',Md.janela('j9',{cheia:true,w:1168,h:657,tit:'Recebimento - Contas a Receber'},
   Md.em(0,80,'','width:100%;height:60px;background:#f3f3f3;border-bottom:1px solid #e2e2e2')+Md.em(20,96,Md.bt('Consultar Títulos','e','search')+Md.bt('‹','e')+Md.bt('›','e')+Md.bt('+','v'),'display:flex;gap:6px')
  +Md.em(24,166,'TÍTULOS SELECIONADOS','font-weight:700;color:#666')+Md.em(1060,158,Md.bt('Baixar','a','download'))
  +Md.grade('g9',24,200,[['Lancto',72],['Parcela',60],['Total Parcelas',66],['Cliente',222,'e'],['Vencto',114],['Valor Título',98,'d'],['Valor Desconto',98,'d'],['Valor Juros',92,'d'],['Valor Multa',92,'d'],['Valor Pago',94,'d'],['Valor Saldo',106,'d']],R.map(([l,a,n,c,d,v,j,m])=>[[l,'s',ABERTO],a,n,'CLIENTE EXEMPLO '+c,dia(d),brl(v),['0,00','ed'],[brl(j),'ed'],[brl(m),'ed'],'0,00',brl(v+j+m)]),{tot:['2 Títulos','','','','',brl(sm(5)),'0,00',brl(sm(6)),brl(sm(7)),'0,00',brl(sm(5)+sm(6)+sm(7))]})
  +Md.faixa('fd9',24,336,1120,'Pagamentos com Formas Diversas',true)+Md.em(0,384,Md.bt('Novo Recebimento','v','plus'),'left:auto;right:24px').replace('left:0px;','')
  +Md.campo('fp9',24,440,546,'Forma de Pagamento','1 - Dinheiro')+Md.campo('dt9',598,440,264,'Data Pagto','15/01/2027',{ico:'calendar'})+Md.campo('vl9',880,440,264,'Valor Pagamento',brl(sm(5)+sm(6)+sm(7)),{ico:''})
  +`<div style="position:absolute;left:24px;top:500px;width:1120px;height:92px;background:#d1ebf1;border:1px solid #b9dfe8;border-radius:4px;display:flex;align-items:center;justify-content:space-around;color:#0c5460;text-align:right;font-size:14px">${[['Total Títulos',sm(5)],['Total Recebido',0],['Saldo a receber',sm(5)+sm(6)+sm(7)]].map(([a,b])=>`<div>${a}<br><b style="font-size:20px">R$ ${brl(b)}</b></div>`).join('')}</div>`));
-const a=pos('#g9 .l0 span:nth-child(7)',$('#j9')), b=pos('#g9 .l1 span:nth-child(9)',$('#j9')); $('#j9').insertAdjacentHTML('beforeend',`<div class="anel" style="left:${a.x+8}px;top:${a.y-4}px;width:${b.x+b.w-a.x-10}px;height:${b.y+b.h-a.y+8}px"></div>`)}
+const a=pos('#g9 .l0 span:nth-child(7)',$('#j9')), b=pos('#g9 .l1 span:nth-child(9)',$('#j9')); $('#j9').insertAdjacentHTML('beforeend',`<div class="anel" id="a9" style="left:${a.x+8}px;top:${a.y-4}px;width:${b.x+b.w-a.x-10}px;height:${b.y+b.h-a.y+8}px"></div>`)}
 
 /* 10. Boletos pendentes */
-bota('#c10',Md.janela('j10',{x:84,y:214,w:1168,h:434,z:1.5},
+const B10=[['12/01/2027','03',1,1009,'18',410],['13/01/2027','02',3,1014,'19',265.3],['14/01/2027','03',5,1021,'20',320.5],['14/01/2027','01',6,1024,'25',189.9],['15/01/2027','03',4,1030,'28',742],['15/01/2027','02',2,1033,'29',98.7]];
+bota('#c10',Md.janela('j10',{cheia:true,w:1168,h:657},
   Md.em(20,18,`${ic('dollar-sign')}Boletos Pendentes de Baixa no Banco`).replace('<div style="','<div class="tt" style="')+Md.em(1066,16,Md.bt('Voltar','','undo-2'))
  +`<div style="position:absolute;left:20px;top:60px;width:1128px;height:36px;display:flex;border:1px solid #ddd;font:14px/34px Inter;text-align:center"><div style="flex:1;font-weight:600">A baixar no banco</div><div style="flex:1;background:#f5f5f5;border-left:1px solid #ddd">Estornados após a baixa</div></div>
   <div style="position:absolute;left:20px;top:108px;width:1128px;padding:13px 20px;background:#ebebeb;border-radius:4px;color:#666;font-size:15px;line-height:1.5">Títulos com boleto que o cliente pagou na <b>Frente de Caixa</b>. O título já está baixado, mas o boleto continua ativo no banco: peça a baixa no banco (internet banking ou remessa) e depois marque aqui.</div>`
- +Md.em(0,196,Md.bt('Marcar baixa feita no banco','a','check'),'left:auto;right:20px').replace('left:0px;','')
- +Md.grade('g10',20,240,[['',34],['Pago no caixa em',126],['Caixa',70],['Cliente',256,'e'],['Título',84],['Vencimento',120],['Banco',170,'e'],['Nº do boleto',134],['Valor pago',132,'d']],[['14/01/2027','03',1,1021,'20',320.5],['14/01/2027','01',6,1024,'25',189.9],['15/01/2027','03',4,1030,'28',742]].map(([a,b,c,t,v,x],i)=>[Md.marca(i===0),a,b,'CLIENTE EXEMPLO 0'+c,t,v+'/01/2027','001 - Banco Exemplo','000'+(t+4100),brl(x)]),{on:[0],tot:['','3 boleto(s)','','','','','','',brl(1252.4)]})));
+ +Md.em(0,196,Md.bt('Marcar baixa feita no banco','a mb','check'),'left:auto;right:20px').replace('left:0px;','')
+ +Md.grade('g10',20,240,[['',34],['Pago no caixa em',126],['Caixa',70],['Cliente',256,'e'],['Título',84],['Vencimento',120],['Banco',170,'e'],['Nº do boleto',134],['Valor pago',132,'d']],B10.map(([a,b,c,t,v,x],i)=>[Md.marca(true),a,b,'CLIENTE EXEMPLO 0'+c,t,v+'/01/2027','001 - Banco Exemplo','000'+(t+4100),brl(x)]),{tot:['','6 boleto(s)','','','','','','',brl(B10.reduce((s,l)=>s+l[5],0))]})));
 
 /* 11. As três respostas, com os números da consulta */
-[['Quem falta pagar','3 atrasados',VERM],['O que vence hoje','R$ '+brl(T.filter(l=>l[0]==='15').reduce((s,l)=>s+l[3]-l[4],0)),'#aab4ff'],['Quanto vai entrar','R$ '+brl(soma(3)-soma(4)),'#35b6f2']].forEach(([a,b,c],i)=>bota('#c11',`<div class="rs" style="top:${240+i*200}px;--c:${c}">${a}<b>${b}</b></div>`));
+const VH=T.filter(l=>l[0]==='15').reduce((s,l)=>s+l[3]-l[4],0), VT=soma(3)-soma(4), RESP=[['Quem falta pagar',3,n=>Math.round(n)+' atrasados'],['O que vence hoje',VH,n=>'R$ '+brl(n)],['Quanto vai entrar',VT,n=>'R$ '+brl(n)]];
+RESP.forEach(([a],i)=>bota('#c11',`<div class="rs r${i}" style="top:${220+i*214}px">${i?'<u></u>':''}<div class="fx" style="--c:${CORES[i]}"></div><span>${a}</span><b></b></div>`));
 
-/* 12. Fecho: logo todo preto */
-bota('#c12',`<div class="centro" style="color:#1d1d1f"><div style="display:flex;align-items:center;gap:30px">${marca(620)}<span style="font:400 124px/1 'Funnel Sans';letter-spacing:-.05em">Sistemas</span></div><div style="margin-top:58px;font:500 44px Inter;letter-spacing:-.03em;color:#6e6e73">Financeiro › Contas a Receber</div></div>`);
+/* ================= LINHA DO TEMPO ================= */
+const FIM=73.6, F0=[.6,5.9,10.35,20.75,27.05,32.75,37.45,43.85,47.45,53.8,59.6,66.35]; F0.forEach((t,i)=>fala('r'+String(i+1).padStart(2,'0'),t)); const Q=quando;
+
+/* 0:00 cada pergunta empurra a anterior para o cinza */
+cena('#c1',0,5.75);
+[Q('r01','Quem'),Q('r01','O'),Q('r01','Quanto')].forEach((t,i)=>{tl.fromTo('#c1 .f'+i,{scaleY:0},{scaleY:1,duration:.6},t-.1); entra('#c1 .p'+i,t-.1,{s:.07,d:.6}); som('pop',t-.06,.55); if(i) tl.to('#c1 .p'+(i-1),{color:'#c3c7d0',duration:.4},t)});
+for(let i=0;i<3;i++) tl.to(['#c1 .f'+i,'#c1 .p'+i],{autoAlpha:0,y:-46,duration:.3,ease:'power2.in'},5.3+i*.05);
+
+/* 0:06 as telas antigas abrem no compasso e depois se juntam em uma */
+cena('#c2',5.6,20.55);
+VE.forEach(([x,y,w,a],i)=>{const t=5.8+i*.4, e='#c2 .v'+i; tl.fromTo(e,{autoAlpha:0,scale:.86,y:40},{autoAlpha:1,scale:1,y:0,duration:.5,ease:'mola'},t); som('baque',t,.5);
+  const j=11.35+(7-i)*.09; tl.to(e,{x:(i%2?1:-1)*(8+i%3*5),y:-8-i%4*6,duration:j-t-.5,ease:'sine.inOut'},t+.5).to(e,{x:960-(x+w/2),y:475-(y+a/2),scaleX:800/w,scaleY:470/a,duration:1.5,ease:'azure'},j).to(e,{autoAlpha:0,duration:.2},j+1.45)});
+entra('#antes',Q('r02','CMSys')-.1,{s:.05}); some('#antes',11.2);
+const J=13.35; som('whoosh',11.9,.8); som('teclao',J+.02,.6); tl.fromTo('#uma',{autoAlpha:0},{autoAlpha:1,duration:.2},J-.25).fromTo('#uma',{scale:1.05},{scale:1,duration:.5,ease:'back.out(3)',immediateRender:false},J);
+CORES.forEach((_,i)=>{const t=J-.2+i*.11; tl.fromTo($$('#uma .fx')[i],{scaleY:0},{scaleY:1,duration:.4},t).fromTo('#uma .l'+i,{scaleX:0},{scaleX:1,duration:.5},t+.05); som('tique',t+.05,.8)});
+/* 0:14 a banda: a janela se fecha nas três cores, elas correm para a esquerda e o nome sai de trás */
+const W3=$('#h3').offsetWidth, L3=960-(W3+150)/2, bx=i=>L3+i*38, cx=i=>960-50+i*38; $('#h3').style.left=L3+150+'px'; const V=14.4;
+tl.to('#uma',{scaleX:.13,scaleY:.34,duration:.34,ease:'power3.in'},V-.36).set('#uma',{autoAlpha:0},V-.02);
+CORES.forEach((_,i)=>{const e='#c2 .k'+i; tl.set(e,{autoAlpha:0},0).fromTo(e,{x:cx(i),y:330,scaleY:.3},{autoAlpha:1,x:cx(i),y:330,scaleY:1,duration:.4,ease:'mola',immediateRender:false},V-.02+i*.04).to(e,{x:bx(i),duration:.8,ease:'azure'},V+.32+i*.03)}); som('grave',V,.7);
+{const p={k:0}; tl.set('#tt3',{autoAlpha:0},0).set('#tt3',{autoAlpha:1},V+.3).fromTo('#tt3',{clipPath:`inset(0 0 0 ${cx(2)+40}px)`},{clipPath:`inset(0 0 0 ${bx(2)+40}px)`,duration:.8,ease:'azure',immediateRender:false},V+.38); tl.fromTo('#h3',{x:-W3*.5},{x:0,duration:.95,ease:'azure',immediateRender:false},V+.34)}
+entra('#s3',Q('r03','Azure')-.35,{s:.05}); tl.fromTo('#m3',{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:.7},Q('r03','mais')-.1);
+[17.6,18.4,19.2].forEach(t=>CORES.forEach((_,i)=>tl.to('#c2 .k'+i,{scaleY:.7,duration:.16,ease:'power2.out',yoyo:true,repeat:1},t+i*.07))); // as três cores batem com a banda
+tl.to(['#tt3','#s3','#m3','#c2 .k0','#c2 .k1','#c2 .k2'],{autoAlpha:0,y:'-=60',duration:.35,ease:'power2.in',stagger:.02},19.95);
+
+/* 0:20 menu: o cursor passa em cada opção quando a voz fala, volta e clica */
+cena('#c4',20.3,27.3); tl.fromTo('#j4',{autoAlpha:0,y:160},{autoAlpha:1,y:0,duration:.85},20.4); som('whoosh',20.4,.5);
+[0,1,2,3].forEach(i=>tl.fromTo('#j4 .b'+i,{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:.5},20.72+i*.09)); entra('#h4',Q('r04','caminho')-.25,{s:.12});
+const c4=new Cursor('#c4',52), P4=i=>({cx:150+1.65*(330+i*14),cy:94+1.65*(154+i*108)}), H=[Q('r04','lançar'),Q('r04','consultar'),Q('r04','boletos')]; c4.em(1010,1000,20.3); tl.set(c4.el,{autoAlpha:0},20.3); c4.mostra(22);
+H.forEach((t,i)=>{c4.vai(P4(i),t-.52,.55); liga('#j4 .b'+i,'sob',t-.05,i<2?H[i+1]-.12:26.2); som('tique',t-.03,.8)}); c4.vai(P4(0),26.05,.5); liga('#j4 .b3','sob',99); {const L=$('#j4 .b0'); CLIPES.push(x=>{if(x>=26.42) L.classList.add('sob')})} c4.clica(26.62,'#j4 .b0');
+/* o botão se abre até virar a tela */
+cena('#c5',26.75,32.62); tl.set('#c5',{zIndex:4},26.75).fromTo('#c5',{clipPath:'inset(259px 885px 663px 190px round 8px)'},{clipPath:'inset(0px 0px 0px 0px round 0px)',duration:.75,ease:'azure',immediateRender:false},26.75).fromTo('#j5',{opacity:.0},{opacity:1,duration:.25,ease:'none',immediateRender:false},26.75); som('whoosh',26.8,.7);
+
+/* 0:27 lançamento: escolhe o cliente, e o limite se preenche */
+const T5=new Tela('#j5'), c5=new Cursor('#j5',26); T5.ja(null,1,26.7); c5.em(760,560,27.3); c5.vai('#clj5',27.55,.62,{fx:.72}); T5.vai('#clj5',1.55,27.5,.95);
+const E1=Q('r05','Escolha'), E2=Q('r05','cliente')+.42, E3=Q('r05','limite'); c5.clica(E1+.12); tl.set('#ls5',{autoAlpha:0},0).fromTo('#ls5',{autoAlpha:0,y:-8},{autoAlpha:1,y:0,duration:.2,immediateRender:false},E1+.2); c5.vai('#ls5 .o1',E1+.35,.4,{fx:.4}); liga('#ls5 .o1','s',E1+.6); c5.clica(E2); tl.set(['#ls5','#cvj5'],{autoAlpha:0},E2+.1).set('#clj5',{autoAlpha:0},0).set('#clj5',{autoAlpha:1},E2+.1); ['#cbj5','#cbj6'].forEach(e=>$(e).classList.add('on'));
+{const n=$$('#lmj5 .n1,#lmj5 .n2'); ['5000','3200'].forEach((v,i)=>conta(n[i],0,+v,E3+.05,.9,x=>x<1?'R$ –':'R$ '+brl(x)))} T5.vai('#lmj5',1.62,E2+.2,.9,{cx:900}); c5.vai({cx:640,cy:640},E2+.35,.8); acende(aLim,E3+.05); som('sucesso',E3+.5,.6);
+
+/* 0:32 parcelas e boleto: a mesma janela, com as duas partes abertas */
+cena('#c6',32.6,38.2); const T6=new Tela('#j6'), c6=new Cursor('#j6',26);
+T5.vai('#paj5',1,31.85,.6,{cy:330}); c5.vai('#paj5',31.85,.58,{fx:.2}); c5.clica(32.48,'#paj5'); T6.ja('#paj6',1,32.55,{cy:330}); {const p=pos('#paj5',$('#j5')); c6.em(p.x+p.w*.2-4*26/34,p.cy-3*26/34,32.55)}
+['#tpj6','#qtj6','#pej6','#gpj6'].forEach((e,i)=>tl.fromTo(e,{autoAlpha:0,y:-10},{autoAlpha:1,y:0,duration:.3},32.62+i*.04));
+{const b=$('#gpj6').previousElementSibling; b.id='ge6'; tl.fromTo(b,{autoAlpha:0},{autoAlpha:1,duration:.3},32.7); c6.vai('#ge6',32.7,.5); c6.clica(33.24,'#ge6')} T6.vai('#gpj6',1,32.75,.7,{cy:560});
+[0,1,2].forEach(i=>{tl.fromTo('#gpj6 .l'+i,{autoAlpha:0,y:-16},{autoAlpha:1,y:0,duration:.35},33.36+i*.1); som('tique',33.4+i*.1,1)});
+const E6=Q('r06','boleto')-.05; T6.vai('#ebj6',1.55,33.95,.95,{cx:620}); c6.vai('#ebj6',34.3,.8,{fx:.03}); c6.clica(E6,'#ebj6 .cx'); liga('#ebj6','on',E6+.05); $('#eej6').classList.add('on'); acende(aBol,E6+.1); ['#bcj6','#eej6'].forEach((e,i)=>tl.fromTo(e,{autoAlpha:0,y:-10},{autoAlpha:1,y:0,duration:.35},E6+.2+i*.1)); som('pop',E6+.22,.5);
+
+/* 0:37 consulta: a cor avisa */
+passa('#c6','#c7',36.95); cena('#c7',36.95); const T7=new Tela('#j7'), c7=new Cursor('#j7',24), q7=i=>'#gj7 .l'+i;
+T7.ja(null,1,36.9); T7.vai('#gj7 .l3 span:nth-child(9)',1.62,Q('r07','cor')-.15,1,{cx:1090,cy:560});
+const Ve=Q('r07','vermelho'), Az=Q('r07','azul'), SI=43.2, claro=(ls,o,t)=>tl.to(ls.map(i=>LIN[i]),{opacity:o,duration:.35,ease:'none'},t);
+claro([3,4,5,6,7,8,9,10,11],.28,Ve-.05); claro([3,4,5],1,Az-.05); claro([0,1,2],.28,Az-.05); claro([0,1,2,6,7,8,9,10,11],1,SI-.1);
+[Ve,Az].forEach((t,i)=>{tl.fromTo('#j7 .h'+i,{scaleY:0,autoAlpha:0},{scaleY:1,autoAlpha:1,duration:.4},t).fromTo('#j7 .e'+i,{autoAlpha:0,x:22,scale:.8},{autoAlpha:1,x:0,scale:1,duration:.45,ease:'mola'},t+.05); som('pop',t+.05,.7); tl.to(['#j7 .h'+i,'#j7 .e'+i],{autoAlpha:0,duration:.25},SI-.1)});
+/* 0:43 marca dois, o total aparece */
+const M1=Q('r08','Marque')+.18, M2=Q('r08','títulos')+.3; T7.vai('#gj7 .l1 span:nth-child(5)',1.75,SI-.1,.8); c7.em(330,420,SI-.1); c7.vai(q7(0)+' .cx',SI,.72); c7.clica(M1); c7.vai(q7(1)+' .cx',M1+.16,.3); c7.clica(M2); liga(LIN[0],'on',M1+.04); liga(LIN[1],'on',M2+.04);
+{const S7=$('#sj7'), tq=S7.previousElementSibling, n=$$('b',S7); tl.fromTo([tq,S7],{autoAlpha:0,y:14},{autoAlpha:1,y:0,duration:.35},M1+.12); troca(n[0],'1',0.01); troca(n[0],'2',M2+.05);
+ const du=(e,v1,v2)=>{const q={n:0}; tl.fromTo(q,{n:0},{n:v1,duration:.3,ease:'none',immediateRender:false,onUpdate(){e.textContent='R$ '+brl(q.n)}},M1+.1).fromTo(q,{n:v1},{n:v2,duration:.8,ease:'power3.out',immediateRender:false,onUpdate(){e.textContent='R$ '+brl(q.n)}},M2+.45)}; du(n[1],1250,1730); du(n[3],1250,1730)}
+T7.vai('#sj7',1.6,M2+.22,.75); c7.vai({cx:640,cy:640},M2+.3,.7); acende(aTot,Q('r08','embaixo')-.1,47.3); som('sucesso',Q('r08','aparece')+.1,.5);
+
+/* 0:47 receber */
+const RB=Q('r09','Receber'); T7.vai('#j7 .bt.download',1.5,47.3,.95,{cx:1100,cy:330}); c7.vai('#j7 .bt.download',47.75,1.05); c7.clica(RB+.05,'#j7 .bt.download');
+passa('#c7','#c9',RB+.25); cena('#c9',RB+.25,54.2); const T9=new Tela('#j9'), J1=Q('r09','Juros'), J2=Q('r09','multa'), J3=Q('r09','desconto'); T9.ja(null,1,RB+.2); T9.vai('#a9',1.62,J1-.5,.95,{cx:1010,cy:470});
+{const cel=(l,n)=>$(`#g9 .l${l} span:nth-child(${n})`), tot=$$('#g9 .tt2 span'), soma2=(e,a,b,t)=>conta(e,a,b,t,.5); acende($('#a9'),J1-.1); const R=[[1250,1.25,25],[480,.32,9.6]];
+ R.forEach(([v,j,m],l)=>{[[8,j,J1],[9,m,J2]].forEach(([n,x,t])=>digita(Object.assign(cel(l,n),{textContent:'0,00'}),brl(x),t+l*.22,16,{som:false})); som('tecla',J1+.3+l*.12,.3); som('tecla',J2+.42+l*.12,.3); const s=cel(l,11), q={n:v}; s.textContent=brl(v); [[v,v+j,J1+.45],[v+j,v+j+m,J2+.45]].forEach(([a,b,t])=>tl.fromTo(q,{n:a},{n:b,duration:.4,immediateRender:false,onUpdate(){s.textContent=brl(q.n)}},t+l*.1))});
+ const qd=(e,a,t)=>{const q={n:a[0]}; e.textContent=brl(a[0]); a.slice(1).forEach((b,i)=>tl.fromTo(q,{n:a[i]},{n:b,duration:.4,immediateRender:false,onUpdate(){e.textContent=brl(q.n)}},t[i]))}; qd(tot[7],[0,1.57],[J1+.5]); qd(tot[8],[0,34.6],[J2+.5]); qd(tot[10],[1730,1731.57,1766.17],[J1+.5,J2+.5]);
+ [0,1].forEach(l=>tl.fromTo(cel(l,7),{backgroundColor:'rgba(31,107,255,0)'},{backgroundColor:'rgba(31,107,255,.2)',duration:.25,yoyo:true,repeat:1,ease:'none'},J3+l*.08))}
+T9.vai(null,1,Q('r09','mesma')+.1,1.1);
+
+/* 0:54 boletos pagos no caixa */
+passa('#c9','#c10',53.4); cena('#c10',53.4,59.9); const T10=new Tela('#j10'), c10=new Cursor('#j10',25), L10=B10.map((_,i)=>$('#g10 .l'+i)), En=Q('r10','entra'), Ba=Q('r10','baixa'); T10.ja(null,1,53.35);
+L10.forEach((l,i)=>{tl.fromTo(l,{autoAlpha:0,x:60},{autoAlpha:1,x:0,duration:.4},En-.1+i*.08); som('tique',En-.05+i*.08,.7)}); T10.vai('#g10 .l0 span:nth-child(2)',1.45,En-.2,1.1,{cx:260,cy:470});
+c10.em(420,560,55.2); tl.set(c10.el,{autoAlpha:0},55.2); c10.mostra(55.9); c10.vai('#g10 .l0 .cx',56,.7); c10.clica(56.78); liga(L10[0],'on',56.82); T10.vai('#g10 .l0 span:nth-child(6)',1.4,56.95,.8,{cx:760,cy:520}); c10.vai('#j10 .mb',56.95,.75,{fx:.4}); c10.clica(Ba+.05,'#j10 .mb');
+tl.to(L10[0],{x:1200,duration:.45,ease:'power2.in'},Ba+.2).to(L10[0],{height:0,borderBottomWidth:0,duration:.3,ease:'power2.inOut'},Ba+.6); som('sucesso',Ba+.4,.7);
+{const s=$$('#g10 .tt2 span'), v=B10.reduce((s,l)=>s+l[5],0); troca(s[1],'5 boleto(s)',Ba+.6); conta(s[8],v,v-B10[0][5],Ba+.6,.4)}
+
+/* 0:59 as três respostas */
+cena('#c11',58.9,66.1); tl.set('#c10',{zIndex:5},58.9); rola('#c10',58.95,.62); som('whoosh',59,.9);
+[Q('r11','Quem'),Q('r11','o'),Q('r11','quanto')].forEach((t,i)=>{const e='#c11 .r'+i, [,v,f]=RESP[i]; tl.fromTo(e+' .fx',{scaleY:0},{scaleY:1,duration:.55},t-.08); if(i) tl.fromTo(e+' u',{scaleX:0},{scaleX:1,duration:.7},t-.1); entra(e+' span',t-.08,{s:.07,d:.6}); tl.fromTo(e+' b',{autoAlpha:0,x:50},{autoAlpha:1,x:0,duration:.5},t+.28); conta(e+' b',0,v,t+.28,i?1.1:.6,f); som('pop',t,.6); som(i?'cascata':'tique',t+.3,.6)});
+rola('#c11',65.6,.5); som('whoosh',65.6,.8);
+
+/* 1:06 fecho: a frase entra com a voz, vira um ponto e o ponto vira o nome, todo preto */
+cena('#c12',65.6); tl.set('#c12',{zIndex:0},0).set('#c11',{zIndex:3},65.6); {const f=FALAS.find(f=>f.id==='r12'), w=(a,b)=>f.p.slice(a,b).map(p=>f.t+p[1]-.08); frase('#c12',[{txt:'Novo Contas a Receber,',ts:w(0,4)},{txt:'no Azure Sistemas.',ts:w(4,7)}],{corpo:112})}
+{const t=70.05; tl.set('#c12 .frase',{autoAlpha:0},t); const a=new Assina('#c12',{w:600,corpo:120,cor:'#000',tinta:'#000'}).toca(t); som('bip',t,.55); [.125,.29,.46].forEach((q,i)=>som('tique',t+q,.8+.2*i)); som('pop',t+.62,.6); a.L.forEach((_,i)=>som('tecla',t+.79+i/24,.8)); som('grave',t+.79,.55);
+ bota('#c12','<div class="cap" id="onde" style="top:690px">Financeiro › Contas a Receber</div>'); tl.fromTo('#onde',{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.6},t+1.45)}
+[c4,c5,c6,c7,c10].forEach(c=>tl.set(c.el,{autoAlpha:0},0));
+pronto(FIM,{trilha:'receber-jazz',trilhaDe:0,fade:.35,volume:1.1,vozAcima:11,fotos:{c1:4.9,c2:9.6,c3:18.6,c4:24.9,c5:31.4,c6:36.5,c7:42.7,c8:46.6,c9:52.4,c10:57.3,c11:64.8,c12:73}});
+});
 </script></body></html>

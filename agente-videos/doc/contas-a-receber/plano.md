@@ -1,23 +1,24 @@
 # Contas a Receber: o plano do vídeo
 
-Situação: **plano, aguardando aprovação**. Gerado por `node plano.mjs contas-a-receber` a partir de `planos/contas-a-receber.json`: mude lá, não aqui.
+Situação: **plano aprovado, vídeo aguardando aprovação**. Gerado por `node plano.mjs contas-a-receber` a partir de `planos/contas-a-receber.json`: mude lá, não aqui.
 
-Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: o Contas a Receber saiu do CMSys e agora é um lugar só, fácil de entender.
+Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: as diversas telas antigas do CMSys foram atualizadas, e agora é um lugar só, fácil de entender.
 
-Duração prevista 1:13, voz Fernanda, música: o jazz do vídeo da gs1, 0 créditos do Higgsfield.
+Duração 1:14, voz Fernanda, música: o jazz do vídeo da gs1, recortado para este, 0 créditos do Higgsfield.
 
-## Para confirmar
+## O que ficou combinado
 
-- **Eram mesmo três telas no CMSys?** No menu do Azure há três opções: Lançamento, Baixa e Manutenção de títulos. Hoje as três abrem a tela nova. O servidor do CMSys não abriu daqui, então não vi a tela antiga: no vídeo ela é só um desenho cinza. Se você me mandar uma foto da tela antiga, eu uso a verdadeira.
-- **Como vocês falam “CMSys”?** A voz precisa saber. Vou gravar “cê-eme-sis”, se você não disser outra coisa.
-- **Já está liberado para todos os clientes?** Na empresa de demonstração está. Se for aos poucos, eu troco o final por “fale com o suporte para ativar”.
-- **O boleto no lançamento vale para todo mundo?** A tela pede um banco de cobrança. Por isso a voz diz “se quiser”, e a descrição avisa que o banco precisa estar configurado.
+- **As telas antigas** O vídeo fala em atualização das diversas telas antigas do CMSys, sem dizer quantas.
+- **Como se fala CMSys** Cê-eme-sis.
+- **Para quem** Já está liberado para todos os clientes.
+- **O boleto no lançamento** A voz diz “se quiser”, porque a tela pede um banco de cobrança.
+- **O visual** Sem o fundo azul. O sistema ocupa a tela inteira, e as cenas de texto ficam em branco.
 
 ## As três perguntas
 
 Fundo branco, letra grande, uma ideia por vez. As cores das barras são as mesmas da consulta do sistema e voltam até o fim.
 
-**0:00 a 0:05, O que todo lojista quer saber** (`img/c1.jpg`)
+**0:00 a 0:06, O que todo lojista quer saber** (`img/c1.jpg`)
 
 > Quem falta pagar? O que vence hoje? Quanto ainda vai entrar?
 
@@ -25,35 +26,35 @@ Cada pergunta entra no tempo da voz e empurra a anterior, que clareia. A barra c
 
 - [Apple Support, What is two-factor authentication, em 0:00](https://www.youtube.com/watch?v=TI7cNT5aSbE): Uma pergunta no centro, respondida em seguida.
 
-**0:05 a 0:11, Cada tarefa em uma tela** (`img/c2.jpg`)
+**0:06 a 0:10, As telas antigas** (`img/c2.jpg`)
 
-> No CMSys, cada tarefa ficava em uma tela: lançar, baixar e consultar.
+> No CMSys, isso ficava em diversas telas antigas.
 
-O cursor pula de uma janela para a outra, e cada nome acende quando a voz fala. Sem criticar o sistema antigo.
+Janelas cinza vão se abrindo umas sobre as outras, no ritmo da música. É um desenho neutro, sem criticar o sistema antigo.
 
-- [Notion, Notetaker, em 0:00](https://www.youtube.com/watch?v=cpGUz4a8W1A): Cursor grande, que conduz o olhar.
+- [Notion, Notetaker, em 0:00](https://www.youtube.com/watch?v=cpGUz4a8W1A): Poucos elementos, e um movimento que conduz o olhar.
 
-**0:11 a 0:19, A virada** (`img/c3.jpg`)
+**0:10 a 0:20, A virada** (`img/c3.jpg`)
 
-> Agora é tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender.
+> Agora elas foram atualizadas, e está tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender.
 
-As três janelas deslizam, encaixam uma na outra e viram uma só. O branco dá lugar ao azul do site e a banda entra.
+As janelas se juntam e viram uma só. Ela some no branco, o nome entra grande, em preto, e a banda entra junto.
 
 - [Claude, Salesforce in Claude, em 0:00](https://www.youtube.com/watch?v=t6z0Ea0GwSk): A frase que entra palavra por palavra e termina na marca.
 
 ## Como funciona
 
-A tela é a do sistema, sobre o azul do site. A câmera chega perto do que a voz está dizendo.
+O sistema ocupa a tela inteira, sem moldura e sem fundo. A câmera anda dentro dele e chega perto do que a voz está dizendo.
 
-**0:19 a 0:25, Escolha e comece** (`img/c4.jpg`)
+**0:20 a 0:27, Escolha e comece** (`img/c4.jpg`)
 
 > Você abre e já vê o caminho: lançar, consultar ou acompanhar os boletos.
 
-Os quatro botões grandes do menu entram um a um. O cursor vai para Novo Lançamento.
+O menu abre no branco e os quatro botões entram um a um. O clique em Novo Lançamento leva para dentro do sistema.
 
-- [Claude, Getting started with connectors, em 0:16](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=16s): Janela solta sobre a cor da marca.
+- [Claude, Getting started with connectors, em 0:16](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=16s): Janela solta, com espaço em volta.
 
-**0:25 a 0:31, O limite aparece na hora** (`img/c5.jpg`)
+**0:27 a 0:32, O limite aparece na hora** (`img/c5.jpg`)
 
 > Vai lançar? Escolha o cliente, e o limite de crédito dele aparece na hora.
 
@@ -61,7 +62,7 @@ O cliente é escolhido e a câmera desce para o quadro do limite, que se preench
 
 - [Claude, Getting started with connectors, em 0:51](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=51s): Aproximação até o campo, com cursor natural.
 
-**0:31 a 0:36, Parcelas e boleto** (`img/c6.jpg`)
+**0:32 a 0:37, Parcelas e boleto** (`img/c6.jpg`)
 
 > Divida em parcelas e, se quiser, já emita o boleto por ali mesmo.
 
@@ -69,7 +70,7 @@ Um clique em Gerar Parcelas e as três linhas caem no lugar. Depois, a opção d
 
 - [Notion, Database Syncs, em 0:49](https://www.youtube.com/watch?v=h0nbsLqruF8&t=49s): Dados que se encaixam nas linhas.
 
-**0:36 a 0:42, A cor avisa** (`img/c7.jpg`)
+**0:37 a 0:44, A cor avisa** (`img/c7.jpg`)
 
 > Na consulta, a cor avisa: vermelho está atrasado, azul-escuro vence hoje.
 
@@ -77,7 +78,7 @@ As mesmas cores da abertura. As etiquetas aparecem na palavra certa e o resto da
 
 - [Claude, Introducing Whiteboards, Sheets, and Data, em 0:47](https://www.youtube.com/watch?v=YewAJPawE7I&t=47s): Tudo fica no lugar e só a parte importante muda.
 
-**0:42 a 0:46, O total embaixo** (`img/c8.jpg`)
+**0:44 a 0:47, O total embaixo** (`img/c8.jpg`)
 
 > Marque os títulos, e o total aparece embaixo.
 
@@ -85,7 +86,7 @@ Dois títulos são marcados e os números do total contam até o valor.
 
 - [Notion, Notetaker, em 0:00](https://www.youtube.com/watch?v=cpGUz4a8W1A): Aproximações curtas em cada clique.
 
-**0:46 a 0:53, Receber** (`img/c9.jpg`)
+**0:47 a 0:54, Receber** (`img/c9.jpg`)
 
 > O cliente pagou? Clique em Receber. Juros, multa e desconto ficam na mesma linha.
 
@@ -93,7 +94,7 @@ O botão Receber abre a tela com os dois títulos. Juros e multa são digitados 
 
 - [Notion, Database Syncs, em 0:31](https://www.youtube.com/watch?v=h0nbsLqruF8&t=31s): O estado muda na tela, sem trocar de lugar.
 
-**0:53 a 0:59, O boleto que foi pago no caixa** (`img/c10.jpg`)
+**0:54 a 0:59, O boleto que foi pago no caixa** (`img/c10.jpg`)
 
 > E o boleto pago no caixa entra em uma lista, pra você não esquecer a baixa no banco.
 
@@ -113,7 +114,7 @@ Cada resposta conta até o valor, no tempo da música. São os números da consu
 
 - [Claude, Introducing Whiteboards, Sheets, and Data, em 0:47](https://www.youtube.com/watch?v=YewAJPawE7I&t=47s): Uma informação grande por vez.
 
-**1:06 a 1:13, Fecho** (`img/c12.jpg`)
+**1:06 a 1:14, Fecho** (`img/c12.jpg`)
 
 > Novo Contas a Receber, no Azure Sistemas.
 

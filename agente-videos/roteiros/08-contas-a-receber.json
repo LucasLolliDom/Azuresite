@@ -2,10 +2,10 @@
   "gerado": "node plano.mjs contas-a-receber",
   "formato": "lancamento",
   "ferramenta": "Contas a Receber",
-  "situacao": "plano, aguardando aprovação",
+  "situacao": "plano aprovado, vídeo aguardando aprovação",
   "titulo": "Novo Contas a Receber no Azure: tudo em um lugar só",
-  "descricao": "O Contas a Receber saiu do CMSys e ganhou uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar.",
-  "trilha": "gs1-jazz",
+  "descricao": "O Contas a Receber foi atualizado: as diversas telas antigas do CMSys deram lugar a uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar.",
+  "trilha": "receber-jazz",
   "voz": {
     "motor": "eleven_v4",
     "voz": "Fernanda",
@@ -18,11 +18,11 @@
     },
     {
       "id": "r02",
-      "texto": "No CMSys, cada tarefa ficava em uma tela: lançar, baixar e consultar."
+      "texto": "No CMSys, isso ficava em diversas telas antigas."
     },
     {
       "id": "r03",
-      "texto": "Agora é tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."
+      "texto": "Agora elas foram atualizadas, e está tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."
     },
     {
       "id": "r04",

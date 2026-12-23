@@ -3,36 +3,37 @@
  "video": "08-contas-a-receber",
  "formato": "lancamento",
  "ferramenta": "Contas a Receber",
- "situacao": "plano, aguardando aprovação",
+ "situacao": "plano aprovado, vídeo aguardando aprovação",
  "titulo": "Contas a Receber: o plano do vídeo",
- "chamada": "Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: o Contas a Receber saiu do CMSys e agora é um lugar só, fácil de entender.",
- "abre": "c4",
- "abreLegenda": "As imagens desta página são os quadros finais do vídeo, com dados fictícios. Depois da aprovação, só falta dar movimento e voz.",
+ "chamada": "Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: as diversas telas antigas do CMSys foram atualizadas, e agora é um lugar só, fácil de entender.",
+ "abre": "c3",
+ "abreLegenda": "As imagens desta página são quadros do próprio vídeo, com dados fictícios.",
  "voz": {"motor": "eleven_v4", "voz": "Fernanda", "id": "KHmfNHtEjHhLK9eER20w"},
- "trilha": "gs1-jazz",
- "musica": "O jazz do vídeo da GS1",
- "decidir": [
-  ["Eram mesmo três telas no CMSys?", "No menu do Azure há três opções: Lançamento, Baixa e Manutenção de títulos. Hoje as três abrem a tela nova. O servidor do CMSys não abriu daqui, então não vi a tela antiga: no vídeo ela é só um desenho cinza. Se você me mandar uma foto da tela antiga, eu uso a verdadeira."],
-  ["Como vocês falam “CMSys”?", "A voz precisa saber. Vou gravar “cê-eme-sis”, se você não disser outra coisa."],
-  ["Já está liberado para todos os clientes?", "Na empresa de demonstração está. Se for aos poucos, eu troco o final por “fale com o suporte para ativar”."],
-  ["O boleto no lançamento vale para todo mundo?", "A tela pede um banco de cobrança. Por isso a voz diz “se quiser”, e a descrição avisa que o banco precisa estar configurado."]
+ "trilha": "receber-jazz",
+ "musica": "O jazz do vídeo da GS1, recortado para este",
+ "decidido": [
+  ["As telas antigas", "O vídeo fala em atualização das diversas telas antigas do CMSys, sem dizer quantas."],
+  ["Como se fala CMSys", "Cê-eme-sis."],
+  ["Para quem", "Já está liberado para todos os clientes."],
+  ["O boleto no lançamento", "A voz diz “se quiser”, porque a tela pede um banco de cobrança."],
+  ["O visual", "Sem o fundo azul. O sistema ocupa a tela inteira, e as cenas de texto ficam em branco."]
  ],
  "partes": [
   {"titulo": "As três perguntas", "texto": "Fundo branco, letra grande, uma ideia por vez. As cores das barras são as mesmas da consulta do sistema e voltam até o fim.", "cenas": [
    {"q": "c1", "titulo": "O que todo lojista quer saber", "falas": ["Quem falta pagar? O que vence hoje? Quanto ainda vai entrar?"], "respiro": 0.8,
     "descricao": "Cada pergunta entra no tempo da voz e empurra a anterior, que clareia. A barra colorida cresce junto.",
     "refs": [["TI7cNT5aSbE", 0, "Apple Support, What is two-factor authentication", "Uma pergunta no centro, respondida em seguida."]]},
-   {"q": "c2", "titulo": "Cada tarefa em uma tela", "falas": ["No CMSys, cada tarefa ficava em uma tela: lançar, baixar e consultar."], "respiro": 0.5,
-    "descricao": "O cursor pula de uma janela para a outra, e cada nome acende quando a voz fala. Sem criticar o sistema antigo.",
-    "refs": [["cpGUz4a8W1A", 0, "Notion, Notetaker", "Cursor grande, que conduz o olhar."]]},
-   {"q": "c3", "titulo": "A virada", "falas": ["Agora é tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."], "respiro": 1.6,
-    "descricao": "As três janelas deslizam, encaixam uma na outra e viram uma só. O branco dá lugar ao azul do site e a banda entra.",
+   {"q": "c2", "titulo": "As telas antigas", "falas": ["No CMSys, isso ficava em diversas telas antigas."], "respiro": 0.5,
+    "descricao": "Janelas cinza vão se abrindo umas sobre as outras, no ritmo da música. É um desenho neutro, sem criticar o sistema antigo.",
+    "refs": [["cpGUz4a8W1A", 0, "Notion, Notetaker", "Poucos elementos, e um movimento que conduz o olhar."]]},
+   {"q": "c3", "titulo": "A virada", "falas": ["Agora elas foram atualizadas, e está tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."], "respiro": 1.6,
+    "descricao": "As janelas se juntam e viram uma só. Ela some no branco, o nome entra grande, em preto, e a banda entra junto.",
     "refs": [["t6z0Ea0GwSk", 0, "Claude, Salesforce in Claude", "A frase que entra palavra por palavra e termina na marca."]]}
   ]},
-  {"titulo": "Como funciona", "texto": "A tela é a do sistema, sobre o azul do site. A câmera chega perto do que a voz está dizendo.", "cenas": [
+  {"titulo": "Como funciona", "texto": "O sistema ocupa a tela inteira, sem moldura e sem fundo. A câmera anda dentro dele e chega perto do que a voz está dizendo.", "cenas": [
    {"q": "c4", "titulo": "Escolha e comece", "falas": ["Você abre e já vê o caminho: lançar, consultar ou acompanhar os boletos."], "respiro": 0.4,
-    "descricao": "Os quatro botões grandes do menu entram um a um. O cursor vai para Novo Lançamento.",
-    "refs": [["_jjSS0qGFbI", 16, "Claude, Getting started with connectors", "Janela solta sobre a cor da marca."]]},
+    "descricao": "O menu abre no branco e os quatro botões entram um a um. O clique em Novo Lançamento leva para dentro do sistema.",
+    "refs": [["_jjSS0qGFbI", 16, "Claude, Getting started with connectors", "Janela solta, com espaço em volta."]]},
    {"q": "c5", "titulo": "O limite aparece na hora", "falas": ["Vai lançar? Escolha o cliente, e o limite de crédito dele aparece na hora."], "respiro": 0.4,
     "descricao": "O cliente é escolhido e a câmera desce para o quadro do limite, que se preenche na palavra “limite”.",
     "refs": [["_jjSS0qGFbI", 51, "Claude, Getting started with connectors", "Aproximação até o campo, com cursor natural."]]},
@@ -83,7 +84,7 @@
  ],
  "youtube": {
   "titulo": "Novo Contas a Receber no Azure: tudo em um lugar só",
-  "abre": ["O Contas a Receber saiu do CMSys e ganhou uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar."],
+  "abre": ["O Contas a Receber foi atualizado: as diversas telas antigas do CMSys deram lugar a uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar."],
   "blocos": [
    ["ONDE FICA", ["Menu Financeiro, opção Contas a Receber."]],
    ["O QUE VOCÊ FAZ NA TELA NOVA", ["• Lança o título e vê o limite de crédito do cliente na hora.", "• Divide em parcelas e, se quiser, já emite o boleto.", "• Vê pela cor o que está atrasado e o que vence hoje.", "• Marca os títulos e confere o total embaixo.", "• Recebe com juros, multa e desconto na mesma linha.", "• Acompanha os boletos pagos no caixa que faltam baixar no banco."]]
@@ -94,5 +95,5 @@
   "tags": "contas a receber, azure sistemas, financeiro, títulos a receber, boleto, limite de crédito, baixa de títulos, erp para loja, sistema para loja, controle financeiro"
  },
  "capas": [["cartao", "Recomendada", "As três cores do sistema em um cartão, sobre uma cor lisa."], ["nome", "A mais limpa", "Só o nome, em branco."]],
- "depois": ["Gravo a voz da Fernanda e meço cada palavra.", "Dou movimento a estas mesmas cenas, no tempo da voz e do jazz.", "Mando o vídeo pronto, com legenda e com os capítulos nos tempos certos.", "Nada vai para o YouTube sem o seu ok."]
+ "depois": ["Você assiste e me diz se quer mudar algo.", "Trecho pequeno eu refaço só ele, sem gerar tudo de novo.", "Nada vai para o YouTube sem o seu ok."]
 }

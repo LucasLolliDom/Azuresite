@@ -49,7 +49,7 @@ class Cursor{constructor(raiz,tam=34,svg=SETA){this.raiz=$(raiz); this.el=docume
   vai(a,t,d=.7,o={}){const r=a.cx!=null?a:pos(a,this.raiz), x=(o.fx!=null?r.x+r.w*o.fx:r.cx)-4*this.k, y=(o.fy!=null?r.y+r.h*o.fy:r.cy)-3*this.k; const {x:x0,y:y0}=this.p, dx=x-x0, dy=y-y0, L=Math.hypot(dx,dy)||1, c=(o.curva??.12)*L, mx=x0+dx/2-dy/L*c, my=y0+dy/2+dx/L*c, q={k:0}, el=this.el;
     tl.fromTo(q,{k:0},{k:1,duration:d,ease:'azure',immediateRender:false,onUpdate(){const k=q.k,u=1-k; gsap.set(el,{x:u*u*x0+2*u*k*mx+k*k*x,y:u*u*y0+2*u*k*my+k*k*y})}},t); this.p={x,y}; return t+d}
   clica(t,alvo,o={}){tl.to(this.el,{scale:.8,duration:.08,ease:'power2.out'},t).to(this.el,{scale:1,duration:.28,ease:'back.out(3)'},t+.09); som(o.som||'clique',t+.02,o.v??1);
-    if(alvo){alvo=typeof alvo==='string'?$(alvo):alvo; tl.to(alvo,{scale:o.escala??.965,filter:'brightness(.94)',duration:.08,ease:'power2.out'},t).to(alvo,{scale:1,filter:'brightness(1)',duration:.3,ease:'back.out(2.500)'},t+.1)} return t+.1}}
+    if(alvo){alvo=typeof alvo==='string'?$(alvo):alvo; alvo.style.filter||='brightness(1)'; /* sem isso o brilho parte do zero e o botão pisca preto */ tl.to(alvo,{scale:o.escala??.965,filter:'brightness(.94)',duration:.08,ease:'power2.out'},t).to(alvo,{scale:1,filter:'brightness(1)',duration:.3,ease:'back.out(2.500)'},t+.1)} return t+.1}}
 
 /* Digitação e contagem */
 function digita(el,txt,t,cps=16,o={}){el=typeof el==='string'?$(el):el; const q={n:0}, ini=o.ini??''; tl.fromTo(q,{n:0},{n:txt.length,duration:txt.length/cps,ease:'none',immediateRender:false,onUpdate(){el.textContent=ini+txt.slice(0,Math.round(q.n))}},t);

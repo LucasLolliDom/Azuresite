@@ -65,7 +65,7 @@ if M['falas']: # legenda em blocos curtos, no tempo das palavras
         ps=f['texto'].split(); ws=f['p']; tt=lambda i:f['t']+ws[min(len(ws)-1,round(i*len(ws)/len(ps)))][1]; b=[]; ini=0
         for i,p in enumerate(ps):
             b.append(p); txt=' '.join(b)
-            if i==len(ps)-1 or (p[-1] in '.?!:' and len(txt)>14) or len(txt)>46 or (p[-1]==',' and len(txt)>30): L.append([tt(ini) if ini else f['t'],None,txt]); ini=i+1; b=[]
+            if i==len(ps)-1 or (p[-1] in '.?!:' and len(txt)>14) or (len(txt)>46 and not any(x[-1] in '.?!:' for x in ps[i+1:i+3])) or (p[-1]==',' and len(txt)>30): L.append([tt(ini) if ini else f['t'],None,txt]); ini=i+1; b=[]
         L[-1][1]=f['t']+f['d']
     for i,l in enumerate(L):
         if l[1] is None: l[1]=L[i+1][0]-.02

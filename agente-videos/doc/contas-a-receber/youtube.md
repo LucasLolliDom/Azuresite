@@ -2,8 +2,6 @@
 
 Capas: `node capa.mjs contas-a-receber cartao nome` gera em `build/`. Recomendada: cartao.
 
-Os tempos dos capítulos são previstos. Rode `node plano.mjs contas-a-receber` depois do vídeo pronto para trocar pelos reais.
-
 ## Título
 
 ```
@@ -13,7 +11,7 @@ Novo Contas a Receber no Azure: tudo em um lugar só
 ## Descrição
 
 ```
-O Contas a Receber saiu do CMSys e ganhou uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar.
+O Contas a Receber foi atualizado: as diversas telas antigas do CMSys deram lugar a uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar.
 
 ONDE FICA
 Menu Financeiro, opção Contas a Receber.
@@ -28,10 +26,10 @@ O QUE VOCÊ FAZ NA TELA NOVA
 
 CAPÍTULOS
 0:00 As três perguntas de todo dia
-0:11 O novo Contas a Receber
-0:25 Lançar: limite, parcelas e boleto
-0:36 Consultar: a cor avisa
-0:46 Receber: juros, multa e desconto
+0:10 O novo Contas a Receber
+0:27 Lançar: limite, parcelas e boleto
+0:37 Consultar: a cor avisa
+0:47 Receber: juros, multa e desconto
 0:59 Tudo no mesmo lugar
 
 FALE COM A GENTE
