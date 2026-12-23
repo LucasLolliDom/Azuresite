@@ -155,7 +155,7 @@ tl.to('.ficha',{y:460,duration:.55,ease:'power3.in',stagger:.02},F.h02-.35); som
 
 /* 1. A ideia: um código, e o resto vem */
 cena('#sa',F.h02-.1,F.h03+.35); {const d=Q('h02','digita'), b=Q('h02','barras'), v=Q('h02','dados'), g=Q('h02','GS1'); entra('#ha1',d-.25,{s:.07}); entra('#ha2',v-.2,{s:.07}); surge('#cpo',F.h02,{y:90}); som('whoosh',F.h02,.4); surge('.cc',F.h02+.25,{y:120,g:.07});
- const fd=digita('#dg',COD,d+.15,9.5), ca=new Cursor('#sa',64); ca.em(1700,1010,0); gsap.set(ca.el,{autoAlpha:0}); ca.mostra(d+.7); ca.vai(P('#bba','#sa'),d+.8,.85); const c=Math.max(fd+.1,b+.35); ca.clica(c,'#bba'); som('bip',c+.05,.4); ca.some(c+.5);
+ const fd=digita('#dg',COD,d+.15,9.5), ca=new Cursor('#sa',64); ca.em(1700,1010,0); tl.set(ca.el,{autoAlpha:0},0); ca.mostra(d+.7); ca.vai(P('#bba','#sa'),d+.8,.85); const c=Math.max(fd+.1,b+.35); ca.clica(c,'#bba'); som('bip',c+.05,.4); ca.some(c+.5);
  gsap.set('.cc .vv',{autoAlpha:0}); gsap.set('.cc .sel',{autoAlpha:0}); $$('.cc').forEach((e,i)=>{const q=v+.12+i*.3; tl.to($('.osso',e),{autoAlpha:0,duration:.15},q).fromTo($('.vv',e),{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.5,immediateRender:false},q).fromTo($('.sel',e),{autoAlpha:0,scale:.3},{autoAlpha:1,scale:1,duration:.4,ease:'back.out(2.5)',immediateRender:false},q+.12); som('pop',q,.7)});
  tl.to(['#cpo','#ca','#ha1','#ha2'],{autoAlpha:0,y:-50,duration:.35,ease:'power2.in',stagger:.03},F.h03-.35)}
 
