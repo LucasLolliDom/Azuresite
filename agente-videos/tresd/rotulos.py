@@ -12,3 +12,5 @@ im=Image.new('RGB',(1320,880),'#d9d2c4'); d=ImageDraw.Draw(im); d.rectangle((0,5
 im=Image.new('RGB',(2048,512),'#1450d6'); d=ImageDraw.Draw(im); d.rectangle((0,0,2048,26),fill='#ffad0a')
 for o in (0,1024): d.text((o+110,120),'Tinta acrílica',font=F(104),fill='#fff'); d.text((o+112,262),'Fosca branca, 18 L',font=F(50),fill='#c9d8ff'); barras(d,o+112,366,250,92,'#fff')
 im.save(A+'/rotulo.png')
+# frente inteira do saco, para o retrato do produto
+im=Image.new('RGB',(1320,880),'#ddd6c8'); d=ImageDraw.Draw(im); d.rectangle((0,190,1320,590),fill='#1450d6'); d.rectangle((0,172,1320,190),fill='#ffad0a'); d.text((110,250),'CIMENTO',font=F(196),fill='#fff'); d.text((114,474),'Uso geral',font=F(64),fill='#c9d8ff'); d.text((110,642),'50 kg',font=F(104),fill='#1450d6'); barras(d,900,640,290,110,'#fff'); im.save(A+'/saco-frente.png')

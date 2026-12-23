@@ -1,7 +1,7 @@
 {
   "formato": "lancamento",
   "ferramenta": "Integração GS1",
-  "situacao": "aguardando aprovação",
+  "situacao": "em produção",
   "titulo": "Integração GS1: os dados do fabricante no seu cadastro",
   "descricao": "Busque na GS1 o que o fabricante registrou e leve para o cadastro do produto. Os dados são informados pelo fabricante: confira com o seu contador antes de usar.",
   "trilha": "gs1-jazz",

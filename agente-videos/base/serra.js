@@ -17,7 +17,7 @@ class Serra{
     const tra=new Path2D; tra.moveTo(...P[0]); for(let i=1;i<N;i++) tra.quadraticCurveTo(...P[i],(P[i][0]+P[i+1][0])/2,(P[i][1]+P[i+1][1])/2); tra.lineTo(...P[N]);
     c.strokeStyle=g; if(!z){c.lineWidth=lar*k; c.stroke(tra); return} // z: quanto o traço já é luz (0 = barra chapada)
     for(const [w,o] of [[1,1-.72*z],[.62,.5*z],[.3,.6*z]]){c.globalAlpha=o; c.lineWidth=Math.max(.8,lar*w*k); c.stroke(tra)} const h=c.createLinearGradient(...P[0],...P[N]); h.addColorStop(.12,'#ffffff00'); h.addColorStop(.5+.2*Math.sin(q.off),'#f2f7ff'+t); h.addColorStop(.9,'#ffffff00'); c.globalAlpha=.85*z; c.strokeStyle=h; c.lineWidth=Math.max(.9,lar*.11*k); c.stroke(tra); c.globalAlpha=1}
-  async desenha(t){const T=this.t, a=t-T; if(a<-.6||a>12) return; const lim=v=>Math.max(0,Math.min(1,v)), sai=v=>1-(1-v)**3, io=v=>v<.5?4*v**3:1-(-2*v+2)**3/2;
+  async desenha(t){const T=this.t, a=t-T; if(a<-.6||a>12){$('.claro',this.el.parentNode).style.clipPath=a>0?'inset(0 0 0 100%)':''; return this.luz()} const lim=v=>Math.max(0,Math.min(1,v)), sai=v=>1-(1-v)**3, io=v=>v<.5?4*v**3:1-(-2*v+2)**3/2;
     const [s,n,f]=['.rs','.rn','.rf'].map(q=>$(q,this.el).getContext('2d')); for(const c of [s,n,f]){c.setTransform(1,0,0,1,0,0); c.globalCompositeOperation='source-over'; c.clearRect(0,0,c.canvas.width,c.canvas.height); c.globalCompositeOperation='lighter'}
     const X=this.varre(a), some=1-lim((a-2.0)/1.5); // o leitor cruza a tela e apaga o branco por onde passa
     $('.claro',this.el.parentNode).style.clipPath=`inset(0 0 0 ${Math.max(0,X)}px)`;

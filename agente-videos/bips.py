@@ -10,7 +10,7 @@ def tom(y):
     for i in range(0,len(m)-n,n): h+=np.bincount(pc,np.abs(np.fft.rfft(m[i:i+n]*np.hanning(n)))[ok],12)
     return int(np.argmax([np.corrcoef(np.roll(MA,q),h)[0,1] for q in range(12)]))
 #            bpm, batidas entre bips, bips sozinhos, estouro (s no original), mudo (s no original)
-C={'C':('gs1-jazz',150,2,4,25.6,(22.4,24.0)),'D':('gs1-rock',140,2,4,27.43,None),'E':('gs1-classica',120,2,4,28.0,None)}
+C={'C':('gs1-jazz',150,2,6,25.6,(22.4,24.0)),'D':('gs1-rock',140,2,4,27.43,None),'E':('gs1-classica',120,2,4,28.0,None)}
 for k,(nome,bpm,p,n0,dro,mudo) in C.items():
     y=le(M+k+'.mp3'); q=60/bpm; t0=tom(y); op=[(261.63*2**(((t0+g)%12)/12+o_),(t0+g)%12) for g in (0,4,7) for o_ in (2,3,4)]; f,alvo=min(op,key=lambda z:abs(np.log2(z[0]/f0))); r=f/f0; x=np.interp(np.arange(0,len(b)-1,r),np.arange(len(b)),b)
     y/=np.sqrt((y[int(5*SR):int(20*SR)]**2).mean())/.09
@@ -19,10 +19,11 @@ for k,(nome,bpm,p,n0,dro,mudo) in C.items():
     lead=n0*p*q; o=np.zeros((int(lead*SR)+len(y),2)); o[int(lead*SR):]+=y
     def bip(t,g):
         i=int(t*SR); s=x[:max(0,len(o)-i)]; o[i:i+len(s)]+=s[:,None]*g
-    for i in range(n0): bip(i*p*q,.26)
+    G=1.9 if k=='C' else 1 # no vídeo 05 a abertura é só o bip: ele precisa aparecer
+    for i in range(n0): bip(i*p*q,.26*G)
     for i in range(8): bip(lead+i*p*q,.26*(.55-.045*i))
-    bip(lead+dro-2+.28,.3)
-    v=np.sqrt((y**2).mean(1)); fim=lead+(np.nonzero(np.convolve(v,np.ones(2400)/2400,'same')>.012)[0][-1])/SR; o=o[:int((fim+1.5)*SR)] if len(o)>int((fim+1.5)*SR) else np.vstack([o,np.zeros((int((fim+1.5)*SR)-len(o),2))]); bip(fim+.35,.2)
+    bip(lead+dro-2+.28,.3*G**.6)
+    v=np.sqrt((y**2).mean(1)); fim=lead+(np.nonzero(np.convolve(v,np.ones(2400)/2400,'same')>.012)[0][-1])/SR; o=o[:int((fim+1.5)*SR)] if len(o)>int((fim+1.5)*SR) else np.vstack([o,np.zeros((int((fim+1.5)*SR)-len(o),2))]); bip(fim+.35,.2*G)
     raw=o.astype(np.float32).tobytes(); L=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af','ebur128=framelog=quiet','-f','null','-'],input=raw,capture_output=True).stderr.decode(); lu=float(L.split('I:')[-1].split('LUFS')[0]); 
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','-','-af',f'volume={-14.5-lu}dB,alimiter=limit=0.84:attack=3:release=60:level=0','-ar','48000','-b:a','192k',R+nome+'.mp3'],input=raw,check=True)
-    print(nome,round(len(o)/SR,1),'s, tom',NOM[t0],', bip',NOM[alvo],round(f),'Hz, estouro em',round(lead+dro,2),'s')
+    print(nome,round(len(o)/SR,1),'s, tom',NOM[t0],', bip',NOM[alvo],round(f),'Hz, estouro em',round(lead+dro,2),'s, último bip em',round(fim+.35,2))
