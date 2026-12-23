@@ -18,6 +18,7 @@ A integração GS1 tem dois vídeos, com as mesmas informações:
 
 - **05, Integração GS1**: lançamento, 1min36. O plano está em `doc/gs1/plano.md`.
 - **06, GS1 passo a passo**: tutorial no formato do vídeo 01, 2min03. Explica o que é a GS1 e depois mostra os quatro passos na tela. Aguardando aprovação.
+- **07, GS1 para qualquer loja**: o vídeo 05 sem a pilha de materiais e com produtos de vários ramos (autopeças, maquiagem, tinta), 1min36. Mesma voz e mesma música, sem gasto novo. Aguardando aprovação.
 
 ## Os três formatos
 
@@ -35,13 +36,13 @@ A integração GS1 tem dois vídeos, com as mesmas informações:
 - `trilha/`: uma música por formato, mais as três opções do vídeo 05 (`gs1-jazz`, `gs1-rock` e `gs1-classica`), compostas com `musica.py` e finalizadas com `bips.py`. O vídeo 05 usa a de jazz, a escolhida. O `guia.py` monta o mesmo jazz no tamanho do vídeo 06 (`gs1-jazz-guia`): começo calmo na explicação e a banda entrando no passo 1.
 - `clipes/`: cenas filmadas e quadros em 3D já prontos (`serra.webm`, com fundo transparente).
 - `tresd/`: a pilha de materiais em 3D, feita no Blender, sem crédito. Para mudar: `pip install bpy`, edite e rode `python tresd/materiais.py SAIDA --de 1 --ate 96 --escala 75`. São uns 25 minutos sem placa de vídeo.
-- `base/`: marca, telas do sistema, cursor, câmera e efeitos.
+- `base/`: marca, telas do sistema, cursor, câmera e efeitos. O `assina.js` é a assinatura animada (frase, ponto, símbolo e nome letra por letra) e serve para qualquer vídeo.
 - `doc/`: imagem do fluxo.
 
 ## Regras
 
 - Só dados fictícios. Nunca tela com dados de cliente.
-- As telas dos vídeos 01 a 04 foram refeitas a partir dos vídeos públicos do canal. As do 05 e do 06 vêm do próprio sistema, na empresa de demonstração. Confira com o sistema atual antes de publicar.
+- As telas dos vídeos 01 a 04 foram refeitas a partir dos vídeos públicos do canal. As do 05, 06 e 07 vêm do próprio sistema, na empresa de demonstração. Confira com o sistema atual antes de publicar.
 - Nada é publicado sem aprovação.
 - Higgsfield só com pedido. O padrão é zero crédito: animação em código, 3D no Blender, voz e música no plano da ElevenLabs.
 - Precisa de Node com Playwright, ffmpeg, Python com numpy e faster-whisper.

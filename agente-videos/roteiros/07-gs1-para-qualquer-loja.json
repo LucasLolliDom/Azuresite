@@ -1,0 +1,79 @@
+{
+  "formato": "lancamento",
+  "ferramenta": "Integração GS1",
+  "situacao": "em produção",
+  "titulo": "Integração GS1: os dados do fabricante no seu cadastro, em qualquer tipo de loja",
+  "descricao": "Busque na GS1 o que o fabricante registrou e leve para o cadastro do produto. Os dados são informados pelo fabricante: confira com o seu contador antes de usar.",
+  "trilha": "gs1-jazz",
+  "voz": {
+    "motor": "eleven_v4",
+    "voz": "Fernanda",
+    "id": "KHmfNHtEjHhLK9eER20w"
+  },
+  "falas": [
+    {
+      "id": "g01",
+      "texto": "Esse bip se repete mais de dez bilhões de vezes por dia, no mundo inteiro."
+    },
+    {
+      "id": "g02",
+      "texto": "Por trás dele está a GS1."
+    },
+    {
+      "id": "g03",
+      "texto": "A GS1 é a organização, sem fins lucrativos, que cuida do código de barras. É por ela que cada produto tem um número só dele."
+    },
+    {
+      "id": "g04",
+      "texto": "E quem preenche a ficha desse número é o próprio fabricante: nome, marca, foto, peso e classificação fiscal."
+    },
+    {
+      "id": "g05",
+      "texto": "Agora, essa ficha chega até o Azure."
+    },
+    {
+      "id": "g06",
+      "texto": "No cadastro do produto, digite o código de barras e clique em Buscar na GS1."
+    },
+    {
+      "id": "g07",
+      "texto": "O sistema mostra, lado a lado, o que está no seu cadastro e o que o fabricante registrou."
+    },
+    {
+      "id": "g08",
+      "texto": "Você marca o que quer levar, confere e salva."
+    },
+    {
+      "id": "g08b",
+      "texto": "Para dados tributários, recomendamos um contador ou o iMendes."
+    },
+    {
+      "id": "g08c",
+      "texto": "Produto novo? O botão é o mesmo."
+    },
+    {
+      "id": "g10",
+      "texto": "E o que a GS1 gera de valor pra você, lojista?"
+    },
+    {
+      "id": "g10a",
+      "texto": "Mais tempo: menos coisa pra digitar."
+    },
+    {
+      "id": "g10b",
+      "texto": "Cadastro completo, com nome, marca, foto e peso."
+    },
+    {
+      "id": "g10c",
+      "texto": "Menos erro: peso e medidas vêm direto de quem fabrica."
+    },
+    {
+      "id": "g10d",
+      "texto": "E código trocado? Você percebe antes da nota."
+    },
+    {
+      "id": "g11",
+      "texto": "Integração GS1, no Azure Sistemas. O dado de quem fabrica, no cadastro da sua loja."
+    }
+  ]
+}
