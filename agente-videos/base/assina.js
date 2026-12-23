@@ -52,3 +52,21 @@ function rola(el,t,d=1.1,{h=1300,ease='power2.in'}={}){
   CLIPES.push(x=>{const a=(x-t)/d; if(a<0){if(el._r===id){el.style.transform=''; el.style.filter=''; el._r=0} return}
     el._r=id; const u=Math.min(1,a), v=(e(Math.min(1,u+.012))-e(Math.max(0,u-.012)))/.024, b=u<1?Math.min(26,v*h/d/190):0;
     el.style.transform=`translate(0,${-h*e(u)}px)`; f.setAttribute('stdDeviation','0 '+b.toFixed(2)); el.style.filter=b>.6?`url(#${id})`:''})}
+/* Fecho padrão dos vídeos: a frase entra com a voz, já com o logo no lugar da palavra Azure. As outras palavras saem e o nome desliza
+   até o centro, sem corte e sem troca de desenho. A entrada pelas barras (Assina) é a identidade dos vídeos da GS1. */
+class Fecho{
+  constructor(raiz,{linha,antes='no',extra='Sistemas',onde='',tinta='#000',corpo=112,w=600}={}){
+    const d=this.el=document.createElement('div'); Object.assign(d.style,{position:'absolute',inset:0,color:'#1d1d1f',willChange:'transform'}); $(raiz).append(d);
+    const f=`font:500 ${corpo}px/1 'Funnel Sans';letter-spacing:-.045em;white-space:nowrap;position:absolute`, k=this.k=.8, cy=524, y1=462, y2=600;
+    d.innerHTML=`<div class="l1" style="${f};left:0;right:0;text-align:center;top:${y1-corpo/2}px">${linha}</div><div class="no" style="${f};left:0;top:0">${antes}</div>
+      <div class="nome" style="position:absolute;left:0;top:0;display:flex;align-items:center;gap:26px;white-space:nowrap;transform-origin:0 0;color:${tinta}"><span class="lg" style="display:flex">${marca(w)}</span><span class="ex" style="font:400 120px/1 'Funnel Sans';letter-spacing:-.05em">${extra}</span></div>
+      <div class="onde" style="position:absolute;left:0;right:0;top:${cy+150}px;text-align:center;font:500 44px Inter;letter-spacing:-.03em;color:#7b808c">${onde}</div>`;
+    const no=$('.no',d), n=$('.nome',d), vao=corpo*.27, W=no.offsetWidth+vao+n.offsetWidth*k, x0=960-W/2;
+    const t=document.createElement('span'); t.style.cssText='display:inline-block;width:0;height:0'; no.append(t); const r=(t.offsetTop-corpo/2)/corpo; t.remove(); // linha de base: "no" assenta junto do nome
+    Object.assign(no.style,{left:x0+'px',top:y2-corpo/2-r*(corpo-120*k)+'px'}); this.de={x:x0+no.offsetWidth+vao,y:y2-n.offsetHeight*k/2,scale:k}; this.ate={x:960-n.offsetWidth/2,y:cy-n.offsetHeight/2,scale:1}}
+  /* linha, no, logo, extra: quando cada parte é dita; t: quando o nome começa a ir para o centro */
+  toca({linha,no,logo,extra,t,d=1.5}){const e=s=>$(s,this.el), sobe=(x,q)=>tl.fromTo(x,{autoAlpha:0,y:40,filter:'blur(12px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.95},q);
+    palavras(e('.l1')).forEach((p,i)=>sobe(p,linha[i])); sobe(e('.no'),no); sobe(e('.lg'),logo); sobe(e('.ex'),extra);
+    tl.set(e('.nome'),this.de,0).to(e('.nome'),{...this.ate,duration:d,ease:'azure'},t).to(e('.l1'),{autoAlpha:0,y:-70,filter:'blur(10px)',duration:.7,ease:'power2.inOut'},t).to(e('.no'),{autoAlpha:0,x:-60,filter:'blur(10px)',duration:.6,ease:'power2.inOut'},t);
+    tl.fromTo(e('.onde'),{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:1},t+d*.72).fromTo(this.el,{scale:1},{scale:1.025,duration:4.5,ease:'sine.out'},t); return this}
+}

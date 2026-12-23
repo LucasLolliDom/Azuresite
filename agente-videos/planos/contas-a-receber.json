@@ -9,13 +9,15 @@
  "abre": "c3",
  "abreLegenda": "As imagens desta página são quadros do próprio vídeo, com dados fictícios.",
  "voz": {"motor": "eleven_v4", "voz": "Fernanda", "id": "KHmfNHtEjHhLK9eER20w"},
- "trilha": "receber-jazz",
- "musica": "O jazz do vídeo da GS1, recortado para este",
+ "trilha": "receber-swing",
+ "musica": "Swing com clarinete e vibrafone, feito para este vídeo",
  "decidido": [
   ["As telas antigas", "O vídeo fala em atualização das diversas telas antigas do CMSys, sem dizer quantas."],
   ["Como se fala CMSys", "Cê-eme-sis."],
   ["Para quem", "Já está liberado para todos os clientes."],
   ["O boleto no lançamento", "A voz diz “se quiser”, porque a tela pede um banco de cobrança."],
+  ["O som", "Uma música nova a cada vídeo, no gosto do jazz, e nenhum efeito sonoro."],
+  ["O fecho", "Sem o código de barras, que é do vídeo da GS1. Agora a frase vira o nome, e isso vale para todos."],
   ["O visual", "Sem o fundo azul. O sistema ocupa a tela inteira, e as cenas de texto ficam em branco."]
  ],
  "partes": [
@@ -27,7 +29,7 @@
     "descricao": "Janelas cinza vão se abrindo umas sobre as outras, no ritmo da música. É um desenho neutro, sem criticar o sistema antigo.",
     "refs": [["cpGUz4a8W1A", 0, "Notion, Notetaker", "Poucos elementos, e um movimento que conduz o olhar."]]},
    {"q": "c3", "titulo": "A virada", "falas": ["Agora elas foram atualizadas, e está tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."], "respiro": 1.6,
-    "descricao": "As janelas se juntam e viram uma só. Ela some no branco, o nome entra grande, em preto, e a banda entra junto.",
+    "descricao": "Um movimento só, sem parar: as janelas viram uma, a câmera entra nela, e as três cores do cartão viram as três cores do nome. A banda entra junto.",
     "refs": [["t6z0Ea0GwSk", 0, "Claude, Salesforce in Claude", "A frase que entra palavra por palavra e termina na marca."]]}
   ]},
   {"titulo": "Como funciona", "texto": "O sistema ocupa a tela inteira, sem moldura e sem fundo. A câmera anda dentro dele e chega perto do que a voz está dizendo.", "cenas": [
@@ -58,8 +60,8 @@
     "descricao": "Cada resposta conta até o valor, no tempo da música. São os números da consulta mostrada antes.",
     "refs": [["YewAJPawE7I", 47, "Claude, Introducing Whiteboards, Sheets, and Data", "Uma informação grande por vez."]]},
    {"q": "c12", "titulo": "Fecho", "falas": ["Novo Contas a Receber, no Azure Sistemas."], "respiro": 3.6,
-    "descricao": "A mesma assinatura que você aprovou: ponto, símbolo e o nome letra por letra, com o logo todo preto. Embaixo, onde a tela fica no menu.",
-    "refs": [["t6z0Ea0GwSk", 0, "Claude, Salesforce in Claude", "A animação final do vídeo."]]}
+    "descricao": "A frase já nasce com o logo no lugar da palavra Azure. As outras palavras saem e o nome desliza até o centro, todo preto. É o fecho padrão dos próximos vídeos. Embaixo, onde a tela fica no menu.",
+    "refs": [["t6z0Ea0GwSk", 0, "Claude, Salesforce in Claude", "A frase que termina na marca."]]}
   ]}
  ],
  "tabelas": [

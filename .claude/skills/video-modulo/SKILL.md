@@ -40,7 +40,7 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 ## 4. Vídeo, só depois do ok
 
 1. `python3 tomada.py NN` (leitura corrida, cortada por frase: fica mais natural), depois `python3 palavras.py` (tempo de cada palavra).
-   Música: `python3 guia.py nome "0-7 14-34 …"` recorta o jazz por compasso e diz quando a banda entra e quando cai a última batida. Case a virada e a assinatura com esses dois instantes.
+   Música: **uma nova por vídeo**, no gosto da casa (jazz, swing, samba-jazz, clássico leve; banda de verdade). Em `musica.py`, copie a receita mais próxima, mude instrumentos, tom e melodia, e rode `python3 musica.py LETRA build/musica/LETRA`. Depois `python3 trilha.py LETRA nome VIRADA FIM` corta no compasso para a banda entrar na virada e a última nota cair no fecho.
 2. Escreva a linha do tempo no fim do HTML, dentro do `document.fonts.load(…)` como no 08, e termine com `pronto(duração,{fotos:{c1:4.9,…}})`: são os instantes que viram imagem no plano. Marque tudo por `quando(fala, palavra)`, nunca por número solto.
 3. `node render.mjs NN-ID --folha 1,5,9 --col 3` para conferir. Depois `node render.mjs NN-ID` em segundo plano e `python3 som.py NN-ID`.
 4. Mudança pequena: `python3 remenda.py NN-ID DE ATE` refaz só o trecho; depois `som.py`.
@@ -57,20 +57,22 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 | `digita(el,txt,t)`, `conta(el,a,b,t,d)`, `troca(el,txt,t)` | digitação, número que conta, troca de texto |
 | `new Camera(el,raiz)` | `.ja(alvo,{z})`, `.vai(alvo,{z,cx,cy},t,d)` |
 | `new Cursor(raiz)` | `.em(x,y,t)`, `.vai(alvo,t,d)`, `.clica(t,alvo)` |
-| `som(nome,t,vol)` | clique, tecla, pop, sucesso |
 | `new Tela('#j5')` | câmera de uma janela `cheia`: `.ja(alvo,z,t)`, `.vai(alvo,z,t,d,{cx,cy})`; z 1 é a tela toda, e a borda nunca aparece |
 | `passa('#c7','#c9',t)`, `rola('#c10',t,d)` | troca de tela com empurrão; página que sobe e sai |
 | `liga(el,'on',t,ate)`, `acende(anel,t,ate)` | liga uma classe entre dois instantes; contorno azul |
-| `new Assina(raiz,{cor,tinta}).toca(t)`, `frase(raiz,linhas)` | fecho com o logo letra por letra |
+| `new Fecho(raiz,{linha,onde}).toca({linha:[…],no,logo,extra,t})` | fecho padrão: a frase vira o nome; `t` é a última nota da música |
 | `Md.janela, campo, caixa, faixa, grade, bt, anel` | telas dos módulos novos, em `base/modulo.js` |
 
 ## Regras da casa
 
-- Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs. Música: o jazz que já temos, recortado com `guia.py`, e os bips.
+- Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs.
+- Som: só voz e música. **Nenhum efeito sonoro** (whoosh, pop, clique, bip): `pronto(…,{efeitos:false})`.
 - Voz bem acima da música. Nada de trilha "techzinha".
 - Serve para qualquer loja: nada que puxe para um ramo. Clientes, valores e bancos sempre de exemplo.
 - Nada de fundo azul atrás do sistema ou do texto: só branco ou o próprio sistema.
-- Fecho com o logo todo preto. Nada impositivo ("cadastro completo") e nada que não dê para provar (tempo ganho, "automático").
+- Fecho: `new Fecho(…)`, com o logo todo preto. A entrada pelas barras (`Assina`) é só dos vídeos da GS1.
+- Movimento contínuo: nada para e recomeça. Uma cena de texto parada ganha uma aproximação lenta (`scale` até 1,03, com `will-change:transform`), e a próxima começa antes de a anterior acabar.
+- Nada impositivo ("cadastro completo") e nada que não dê para provar (tempo ganho, "automático").
 - Dado tributário na tela: aviso simples de contador ou iMendes.
 - Capa: cor lisa e um cartão, ou só o nome. Letra grande, sem rosto e sem seta.
 - O repositório é público. Vídeo não listado, detalhe interno e dado de cliente ficam em `build/`, que não sobe.

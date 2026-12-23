@@ -60,7 +60,7 @@ function troca(el,txt,t){el=typeof el==='string'?$(el):el; const a=el._u??el.tex
 /* Trecho filmado: quadros já extraídos, mostrados na cadência certa */
 function clipe(el,nome,t0,{de=0,passo=2,fps=60}={}){el=typeof el==='string'?$(el):el; const n=QUADROS[nome]; CLIPES.push(t=>{const k=Math.max(0,Math.min(n-1,Math.round(de*24)+Math.floor(Math.max(0,t-t0)*fps/passo+1e-6))); const vis=t>=t0-.5&&t<=t0+20; if(!vis) return; const src=`../build/clipes/${nome}/${String(k+1).padStart(4,'0')}.jpg`; if(el.dataset.s!==src){el.dataset.s=src; el.src=src; return el.decode()}})}
 
-/* Fim: publica o que o renderizador precisa */
-function pronto(dur,extra={}){window.DUR=dur; window.META={dur,sons:SONS,falas:FALAS.map(({p,...f})=>({...f,p})),...extra}; tl.set({}, {}, dur);
+/* Fim: publica o que o renderizador precisa. efeitos:false deixa só voz e música: é a regra dos vídeos novos */
+function pronto(dur,extra={}){window.DUR=dur; window.META={dur,sons:extra.efeitos===false?[]:SONS,falas:FALAS.map(({p,...f})=>({...f,p})),...extra}; tl.set({}, {}, dur);
   window.seek=async t=>{tl.time(t,false); await Promise.all(CLIPES.map(f=>f(t)))};
   document.fonts.ready.then(async()=>{await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode().catch(()=>{}))); await seek(0); window.OK=true; if(location.hash==='#ver'){tl.play()}})}

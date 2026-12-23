@@ -1,5 +1,6 @@
 """Compõe trilhas originais na ElevenLabs, com as partes nos tempos do roteiro. Uso: python3 musica.py C build/musica/C   (--saldo mostra o uso do plano)
-Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha. A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica.
+Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha. A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica. F: swing com clarinete. G: samba-jazz.
+Cada vídeo tem a sua música: copie a mais próxima, troque instrumentos, tom e melodia, e acerte as durações pelos tempos da voz.
 Depois rode bips.py, que põe os bips do leitor (tirados da A) e fecha o volume."""
 import json,sys,urllib.request,urllib.error,os
 G=['instrumental','polished modern commercial film score','tight and punchy mix','120 BPM','straight 4/4 groove']
@@ -40,8 +41,20 @@ P={
  ('[Tutti]\n{full orchestra enters at once}',24000,['grand joyful orchestral tutti in the style of a lively comic opera overture','galloping strings','bright trumpets and french horns','timpani and cymbal crashes','triumphant, festive, energetic']),
  ('[Quiet variation]',16000,['only soft strings, harp and solo clarinet','gentle and sincere','low volume']),
  ('[Finale]',14000,['full orchestra returns','fast strings and brass fanfare','accelerating excitement','building to a finish']),
- ('[Ending]\n{two classic final chords}',8000,['tutti final chords','clean grand ending'])]}
-NEG=['vocals','singing','lyrics','spoken word','electronic','synthesizer','EDM','techno','808','drum machine','sidechain','corporate stock music','ukulele','whistling']
+ ('[Ending]\n{two classic final chords}',8000,['tutti final chords','clean grand ending'])],
+'F':[ # vídeo 08, swing de clube: clarinete, vibrafone e violão. 150 BPM, compasso de 1,6 s: entra em 14,4 s e fecha em 70,4 s
+ ('[Theme]',14400,['instrumental','hot club swing jazz combo','150 BPM','live acoustic band recorded in a warm room','rhythm acoustic guitar playing la pompe','walking upright bass','soft brushes','solo clarinet playing a light, curious and catchy melody','intimate and charming','leaves room for a narrator','G major']),
+ ('[Chorus]\n{the whole band comes in together, smiling}',19200,['joyful swinging chorus','clarinet and vibraphone play the melody together','violin answers','full brushed drum kit and crisp ride cymbal','walking bass','elegant, happy, feet tapping','G major']),
+ ('[Solo]',12800,['relaxed vibraphone solo','upright bass and brushes','light guitar comping','warm and cool','lower volume']),
+ ('[Last chorus]',24000,['full band returns','clarinet, violin and small brass section together','swinging drums with sticks','exuberant and stylish','building naturally to a finish']),
+ ('[Ending]\n{classic swing tag ending, last chord rings out}',4800,['short tag','final chord together','natural room decay'])],
+'G':[ # vídeo 08, samba-jazz de trio com sopros. 100 BPM, compasso de 2,4 s: entra em 14,4 s e fecha em 69,6 s
+ ('[Theme]',14400,['instrumental','brazilian samba jazz trio','100 BPM','live acoustic band recorded in a warm room','piano with syncopated bossa nova chords','upright bass','soft brushes on snare and light rim clicks','nylon guitar','sunny, sophisticated and relaxed','leaves room for a narrator','F major']),
+ ('[Chorus]\n{flute and brass enter with the main melody}',19200,['bright samba jazz chorus','flute, trumpet and trombone play a catchy melody together','swinging samba drums on ride cymbal','piano comping','bouncy upright bass','joyful, elegant, brazilian','F major']),
+ ('[Solo]',14400,['cool piano solo','bass and brushes','light nylon guitar','lower volume','smooth and warm']),
+ ('[Last chorus]',21600,['full band returns','flute and brass with the main melody','lively samba drums','exuberant, festive, building naturally to a finish']),
+ ('[Ending]\n{tight final brass chord, piano rings out}',4800,['final chord together','natural room decay'])]}
+NEG=['vocals','singing','lyrics','spoken word','electronic','synthesizer','EDM','techno','808','drum machine','sidechain','corporate stock music','ukulele','whistling','sound effects','risers','whoosh','impacts']
 H={'xi-api-key':os.environ.get('ELEVENLABS_API_KEY','ambiente'),'content-type':'application/json'}
 def saldo(): return json.load(urllib.request.urlopen(urllib.request.Request('https://api.elevenlabs.io/v1/user/subscription',headers=H),timeout=20))['character_count']
 if __name__=='__main__':

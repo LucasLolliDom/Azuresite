@@ -4,7 +4,7 @@ Situação: **plano aprovado, vídeo aguardando aprovação**. Gerado por `node 
 
 Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: as diversas telas antigas do CMSys foram atualizadas, e agora é um lugar só, fácil de entender.
 
-Duração 1:14, voz Fernanda, música: o jazz do vídeo da gs1, recortado para este, 0 créditos do Higgsfield.
+Duração 1:14, voz Fernanda, música: swing com clarinete e vibrafone, feito para este vídeo, 0 créditos do Higgsfield.
 
 ## O que ficou combinado
 
@@ -12,6 +12,8 @@ Duração 1:14, voz Fernanda, música: o jazz do vídeo da gs1, recortado para e
 - **Como se fala CMSys** Cê-eme-sis.
 - **Para quem** Já está liberado para todos os clientes.
 - **O boleto no lançamento** A voz diz “se quiser”, porque a tela pede um banco de cobrança.
+- **O som** Uma música nova a cada vídeo, no gosto do jazz, e nenhum efeito sonoro.
+- **O fecho** Sem o código de barras, que é do vídeo da GS1. Agora a frase vira o nome, e isso vale para todos.
 - **O visual** Sem o fundo azul. O sistema ocupa a tela inteira, e as cenas de texto ficam em branco.
 
 ## As três perguntas
@@ -38,7 +40,7 @@ Janelas cinza vão se abrindo umas sobre as outras, no ritmo da música. É um d
 
 > Agora elas foram atualizadas, e está tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender.
 
-As janelas se juntam e viram uma só. Ela some no branco, o nome entra grande, em preto, e a banda entra junto.
+Um movimento só, sem parar: as janelas viram uma, a câmera entra nela, e as três cores do cartão viram as três cores do nome. A banda entra junto.
 
 - [Claude, Salesforce in Claude, em 0:00](https://www.youtube.com/watch?v=t6z0Ea0GwSk): A frase que entra palavra por palavra e termina na marca.
 
@@ -118,9 +120,9 @@ Cada resposta conta até o valor, no tempo da música. São os números da consu
 
 > Novo Contas a Receber, no Azure Sistemas.
 
-A mesma assinatura que você aprovou: ponto, símbolo e o nome letra por letra, com o logo todo preto. Embaixo, onde a tela fica no menu.
+A frase já nasce com o logo no lugar da palavra Azure. As outras palavras saem e o nome desliza até o centro, todo preto. É o fecho padrão dos próximos vídeos. Embaixo, onde a tela fica no menu.
 
-- [Claude, Salesforce in Claude, em 0:00](https://www.youtube.com/watch?v=t6z0Ea0GwSk): A animação final do vídeo.
+- [Claude, Salesforce in Claude, em 0:00](https://www.youtube.com/watch?v=t6z0Ea0GwSk): A frase que termina na marca.
 
 ## O que veio do Contas a Pagar
 
