@@ -2,7 +2,7 @@
 
 Situação: **vídeo pronto, aguardando a sua aprovação**. Nada foi publicado.
 
-Duração 1:33, voz Fernanda, música jazz, custo de 0 créditos do Higgsfield.
+Duração 1:36, voz Fernanda, música jazz, custo de 0 créditos do Higgsfield.
 
 ## Roteiro e referências
 
@@ -55,7 +55,7 @@ A janela flutua sobre o azul e a câmera desce até o código de barras. O curso
 - [Claude, Getting started with connectors, em 0:16](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=16s): Janela solta sobre a cor da marca.
 - [Claude, Getting started with connectors, em 0:51](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=51s): Aproximação até o campo, com cursor natural.
 
-**0:41 a 0:56, Lado a lado** (`img/cena6.jpg`)
+**0:41 a 0:54, Lado a lado** (`img/cena6.jpg`)
 
 > O sistema mostra, lado a lado, o que está no seu cadastro e o que o fabricante registrou.
 > Você marca o que quer levar, confere e salva. Produto novo? O botão é o mesmo.
@@ -65,27 +65,39 @@ As linhas entram uma a uma. Clique em Aplicar, o aviso verde aparece e os campos
 - [Notion, Notetaker, em 0:00](https://www.youtube.com/watch?v=cpGUz4a8W1A&t=0s): Cursor grande e aproximações curtas em cada clique.
 - [Notion, Database Syncs, em 0:31](https://www.youtube.com/watch?v=h0nbsLqruF8&t=31s): O estado muda na tela: de "buscando" para "pronto".
 
-**0:56 a 1:10, Confira antes de usar** (`img/cena7.jpg`)
+**0:54 a 1:02, Confira e salve** (`img/cena7.jpg`)
 
-> Só um cuidado: quem informa esses dados é o fabricante, não a Azure. Por isso, confira com o seu contador antes de usar. Ou use a nossa integração com o iMendes, na mesma tela, que pesquisa a tributação do produto.
+> Os dados vêm do fabricante: confira e salve. E, na mesma tela, o iMendes ajuda com a tributação.
 
-A música baixa. Dois cartões mostram o papel de cada um, com o aviso de responsabilidade logo abaixo. Depois a câmera desce do botão da GS1 para o bloco do iMendes, na mesma tela.
+Sem cena de alerta: o produto novo se preenche na própria tela e a câmera desce até o bloco do iMendes. O aviso de responsabilidade fica embaixo, em letra pequena.
 
-- [Claude, Getting started with connectors, em 1:21](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=81s): Cartão que apresenta as duas partes e o que cada uma faz.
+- [Claude, Getting started with connectors, em 0:51](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=51s): Aproximação até o campo, com cursor natural.
 
-### Por que importa
+### O que a GS1 gera de valor
 
-Ainda no azul, só com letra grande. Fecha na marca.
+Ainda no azul, com letra grande. Um ganho por vez, cada um no tempo da música. Fecha na marca.
 
-**1:10 a 1:22, Direto de quem fabrica** (`img/cena8.jpg`)
+**1:02 a 1:06, A pergunta ao lojista** (`img/cena8.jpg`)
 
-> E por que isso importa? Porque o cadastro começa em quem fez o produto. Menos digitação, menos erro. E, se o código de barras for de outro produto, você percebe antes da nota.
+> E o que a GS1 gera de valor pra você, lojista?
 
-A palavra marcada troca no ritmo da música: Marca, Peso, NCM, Foto. Depois, dois cartões lado a lado: tinta no cadastro, cimento na GS1.
+A pergunta aparece no tempo da voz, com “valor” em destaque. A banda volta logo depois dela.
 
-- [Claude, Introducing Whiteboards, Sheets, and Data, em 0:47](https://www.youtube.com/watch?v=YewAJPawE7I&t=47s): Uma frase fixa em que só a palavra em destaque muda.
+- [Apple Support, What is two-factor authentication, em 0:00](https://www.youtube.com/watch?v=TI7cNT5aSbE&t=0s): Uma pergunta no centro, respondida em seguida.
 
-**1:22 a 1:33, Fecho** (`img/cena9.jpg`)
+**1:06 a 1:25, Os quatro ganhos** (`img/cena8b.jpg`)
+
+> Mais tempo: menos coisa pra digitar.
+> Cadastro completo, com nome, marca, foto e peso.
+> Menos erro: o NCM vem direto de quem fabrica.
+> E código trocado? Você percebe antes da nota.
+
+Uma mesma ficha muda a cada ganho: a luz do leitor preenche nove campos, a foto cresce, o NCM digitado errado é corrigido e, no fim, tinta e cimento aparecem lado a lado.
+
+- [Claude, Introducing Whiteboards, Sheets, and Data, em 0:47](https://www.youtube.com/watch?v=YewAJPawE7I&t=47s): A frase fica no lugar e só a parte importante muda.
+- [Notion, Database Syncs, em 0:49](https://www.youtube.com/watch?v=h0nbsLqruF8&t=49s): Dados que se encaixam nas linhas.
+
+**1:25 a 1:36, Fecho** (`img/cena9.jpg`)
 
 > Integração GS1, no Azure Sistemas. O dado de quem fabrica, no cadastro da sua loja.
 
@@ -120,15 +132,15 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 
 ## Decisões em aberto
 
-- **Aviso de responsabilidade** Texto que fica na tela na cena “Confira antes de usar”: “Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo. Na dúvida, fale com o seu contador.” Vale passar pelo jurídico ou pelo contador de vocês.
+- **Aviso de responsabilidade** Texto em letra pequena, no rodapé, enquanto o cadastro novo se preenche: “Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo. Na dúvida, fale com o seu contador.” Vale passar pelo jurídico ou pelo contador de vocês.
 - **A busca já está liberada para todos os clientes?** No sistema, o botão depende de uma liberação no Painel GS1 e da permissão de cadastrar produto. Na empresa de demonstração ele aparece. Se nem todos tiverem, eu incluo “fale com o suporte para liberar”.
-- **O iMendes é contratado à parte?** A tela de configurações fala em contrato por filial, com mínimo de 12 meses. Se for isso, coloco “contratação à parte” no cartão, para ninguém achar que já está incluso.
+- **O iMendes é contratado à parte?** A tela de configurações fala em contrato por filial, com mínimo de 12 meses. Se for isso, coloco “contratação à parte” no rodapé, para ninguém achar que já está incluso.
 
 ## Custo
 
 | O quê | Com o quê | Observação | Custo |
 |---|---|---|---|
-| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 494 créditos, já dentro do seu plano | R$ 0 a mais |
+| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 637 créditos no total, já dentro do seu plano | R$ 0 a mais |
 | A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
 | Música original | ElevenLabs, no seu plano | jazz, a que você escolheu, com os bips do leitor | R$ 0 a mais |

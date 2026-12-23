@@ -47,6 +47,11 @@ if M.get('trilha'):
     if M['falas']: # a trilha abaixa sob a voz
         e=np.sqrt(np.convolve((voz**2).mean(1),np.ones(2400)/2400,'same')); alvo=np.where(e>.012,.42,1.); b=600; a=np.repeat(alvo[::b],b)[:N]; g=np.empty(len(alvo[::b])); v=1.
         for i,x in enumerate(alvo[::b]): v+=(x-v)*(.16 if x<v else .025); g[i]=v
+        if M.get('vozAcima'): # a voz fica sempre N dB acima da trilha: onde a banda cresce, a trilha desce mais, e já começa a descer antes da fala
+            m=(mus**2).mean(1); m=np.add.reduceat(m,np.arange(0,N,b))[:len(g)]/b; m=np.sqrt(np.convolve(m,np.ones(32)/32,'same')); fala=np.zeros(len(g),bool)
+            for f in M['falas']: fala[int((f['t']-.2)*SR/b):int((f['t']+f['d']-.12)*SR/b)]=True
+            alvo2=np.where(fala,np.clip(.115/10**(M['vozAcima']/20)/np.maximum(m,1e-4),.2,.42),1.); v=1.
+            for i,x in enumerate(alvo2): v+=(x-v)*(.26 if x<v else .03); g[i]=v
         mus*=np.interp(np.arange(N),np.arange(len(g))*b,g)[:,None]
     for f in M.get('trilhaPausas',[]): # respiros da trilha: [inicio, fim]
         i0,i1=int(f[0]*SR),int(f[1]*SR); r=int(.12*SR); w=np.ones(N); w[i0:i1]=.06; w=np.convolve(w,np.ones(r)/r,'same'); mus*=w[:,None]

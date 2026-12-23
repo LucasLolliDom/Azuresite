@@ -11,9 +11,19 @@ def tom(y):
     return int(np.argmax([np.corrcoef(np.roll(MA,q),h)[0,1] for q in range(12)]))
 #            bpm, batidas entre bips, bips sozinhos, estouro (s no original), mudo (s no original)
 C={'C':('gs1-jazz',150,2,6,25.6,(22.4,24.0)),'D':('gs1-rock',140,2,4,27.43,None),'E':('gs1-classica',120,2,4,28.0,None)}
+# o jazz segue o roteiro: calmaria curta (6 compassos), a banda volta para os ganhos (12) e fecha. Compassos do original, emendados no tempo forte
+FORMA={'C':(1.6,[(0,34),(44,52),(24,32),(48,99)])}
+def monta(y,c,partes):
+    r=int(.09*SR); o=np.zeros((0,2))
+    for a,z in partes:
+        i=int(round(a*c*SR)); s=y[i:min(len(y),int(round(z*c*SR))+r)].copy() # sobra um rabicho, que some por baixo da parte seguinte
+        if len(o): s[:240]*=np.linspace(0,1,240)[:,None]; cauda=o[-r:]*np.linspace(1,0,r)[:,None]**1.5; o=o[:-r]; s[:r]+=cauda
+        o=np.vstack([o,s])
+    return o
 for k,(nome,bpm,p,n0,dro,mudo) in C.items():
     y=le(M+k+'.mp3'); q=60/bpm; t0=tom(y); op=[(261.63*2**(((t0+g)%12)/12+o_),(t0+g)%12) for g in (0,4,7) for o_ in (2,3,4)]; f,alvo=min(op,key=lambda z:abs(np.log2(z[0]/f0))); r=f/f0; x=np.interp(np.arange(0,len(b)-1,r),np.arange(len(b)),b)
     y/=np.sqrt((y[int(5*SR):int(20*SR)]**2).mean())/.09
+    if k in FORMA: y=monta(y,*FORMA[k])
     if mudo: a,z=[int(v*SR) for v in mudo]; e=np.ones(len(y)); e[a:z]=0; w=int(.35*SR); e[a:a+w]=np.linspace(1,0,w)**2; w=int(.02*SR); e[z-w:z]=np.linspace(0,1,w); y*=e[:,None]
     e=np.ones(len(y)); d=int((dro-.03)*SR); e[:d]={'C':.95,'D':.68,'E':.95}[k]; y*=e[:,None]
     lead=n0*p*q; o=np.zeros((int(lead*SR)+len(y),2)); o[int(lead*SR):]+=y

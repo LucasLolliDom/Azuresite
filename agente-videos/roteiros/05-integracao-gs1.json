@@ -45,11 +45,27 @@
     },
     {
       "id": "g09",
-      "texto": "Só um cuidado: quem informa esses dados é o fabricante, não a Azure. Por isso, confira com o seu contador antes de usar. Ou use a nossa integração com o iMendes, na mesma tela, que pesquisa a tributação do produto."
+      "texto": "Os dados vêm do fabricante: confira e salve. E, na mesma tela, o iMendes ajuda com a tributação."
     },
     {
       "id": "g10",
-      "texto": "E por que isso importa? Porque o cadastro começa em quem fez o produto. Menos digitação, menos erro. E, se o código de barras for de outro produto, você percebe antes da nota."
+      "texto": "E o que a GS1 gera de valor pra você, lojista?"
+    },
+    {
+      "id": "g10a",
+      "texto": "Mais tempo: menos coisa pra digitar."
+    },
+    {
+      "id": "g10b",
+      "texto": "Cadastro completo, com nome, marca, foto e peso."
+    },
+    {
+      "id": "g10c",
+      "texto": "Menos erro: o NCM vem direto de quem fabrica."
+    },
+    {
+      "id": "g10d",
+      "texto": "E código trocado? Você percebe antes da nota."
     },
     {
       "id": "g11",
