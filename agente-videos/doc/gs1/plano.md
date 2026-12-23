@@ -132,7 +132,7 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 | Voz da Fernanda | ElevenLabs, sotaque brasileiro | até 2.000 créditos, já dentro do seu plano | R$ 0 a mais |
 | A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
-| Música | Uma das três trilhas que já temos | sem gerar nada novo | 0 |
+| Música original | ElevenLabs, no seu plano | duas opções: 2.584 créditos de 131.000 | R$ 0 a mais |
 | Abertura | Animação, no lugar da cena filmada |  | 0 |
 
 ### Para onde foram os créditos até aqui

@@ -92,11 +92,11 @@ $$('.malha i',FUNDOS[3].el).forEach(i=>{const x=+i.style.left.slice(0,-2),y=+i.s
 const T=6.7, SR=new Serra('#az',COD,{t:T}); gsap.set($('.malha',A.el),{autoAlpha:0}); $('.atras',SR.el).append($('#topo4')); A.respira(6,22);
 tl.fromTo(['#az .seda','#az .grao'],{autoAlpha:0},{autoAlpha:1,duration:2.1,ease:'power1.inOut'},T+1.15).fromTo('#az .bruma',{autoAlpha:0},{autoAlpha:1,duration:2.4,ease:'power1.inOut'},T+1);
 [[90,-30],[-120,-24],[70,-34]].forEach(([x,y],i)=>tl.fromTo($$('#az .bruma i')[i],{x:-x,y:0},{x,y,duration:8,ease:'none'},T));
-SR.monta(T+.8,{fps:30,n:96}); SR.passa(T+4.4,2.3);
-[[-4.3,1.15,'Peso: 50 kg',4.95],[-2.75,3.3,'Foto',5.3],[.2,2.2,'NCM',5.6],[3.05,1.3,'Marca',6]].forEach(([c,r,x,q])=>A.etiqueta(c,r,x,T+q,0));
-som('bip',T+.3,1); som('sobe',T+.55,1); [1.55,1.72,1.86,2.05,2.17,2.36,2.5,2.66,2.79,2.95,3.1,3.32].forEach((q,i)=>som('baque',T+q,.35+.04*i)); som('grave',T+2.3,.8); tl.fromTo('#lg4',{y:700},{y:112,duration:2,ease:'expo.out'},T+2.2).fromTo('#lg4',{autoAlpha:0},{autoAlpha:1,duration:.12,ease:'none'},T+2.2);
-tl.fromTo('#az .sol',{autoAlpha:0,scale:.45,y:160},{autoAlpha:1,scale:1,y:0,duration:1.1,ease:'power2.out'},T+1.75).to('#az .sol',{autoAlpha:.34,scale:1.12,duration:2.2,ease:'power1.inOut'},T+2.95);
-entra('#h4',T+3.05,{s:.1,d:.95}); entra('#p4',T+3.5,{s:.045,y:18});
+SR.monta(T+.8,{fps:30,n:96}); SR.passa(T+4.5,2.5);
+[[-4.3,1.15,'Peso: 50 kg',5],[-2.75,3.3,'Foto',5.5],[.2,2.2,'NCM',6],[3.05,1.3,'Marca',6.5]].forEach(([c,r,x,q])=>A.etiqueta(c,r,x,T+q,0));
+som('bip',T+.3,1); som('sobe',T+.55,1); [1.55,1.72,1.86,2.05,2.17,2.36,2.5,2.66,2.79,2.95,3.1,3.32].forEach((q,i)=>som('baque',T+q,.2+.02*i)); som('grave',T+2,.6); tl.fromTo('#lg4',{y:700},{y:112,duration:2,ease:'expo.out'},T+2).fromTo('#lg4',{autoAlpha:0},{autoAlpha:1,duration:.1,ease:'none'},T+2);
+tl.fromTo('#az .sol',{autoAlpha:0,scale:.45,y:160},{autoAlpha:1,scale:1,y:0,duration:1,ease:'power2.out'},T+1.7).to('#az .sol',{autoAlpha:.34,scale:1.12,duration:2.2,ease:'power1.inOut'},T+2.75);
+entra('#h4',T+3,{s:.1,d:.95}); entra('#p4',T+3.5,{s:.045,y:18});
 const C5=new Cursor('#s5',64), C6=new Cursor('#s6',64), C8=new Cursor('#s8',74); gsap.set(C5.el,{autoAlpha:0}); C5.em(300+1.98*548,-420+1.98*499,15.95); gsap.set([C6.el,C8.el],{autoAlpha:0}); C6.em(140+1.64*930,58+1.64*566,16); C8.em(705,440,20);
-pronto(24.5,{trilha:'tutorial',volume:.8});
+pronto(24.5,{trilha:'gs1-a',trilhaDe:31.02-T,fade:.8}); // a música para quando o leitor passa (31,0 s) e estoura quando o logo sobe (33,0 s)
 </script></html>
