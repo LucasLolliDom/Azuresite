@@ -1,8 +1,8 @@
 # Vídeo 05: Integração GS1
 
-Situação: **aguardando aprovação**. Nada foi gravado nem publicado.
+Situação: **vídeo pronto, aguardando a sua aprovação**. Nada foi publicado.
 
-Duração 1:32, voz Fernanda, custo de 0 créditos do Higgsfield.
+Duração 1:33, voz Fernanda, música jazz, custo de 0 créditos do Higgsfield.
 
 ## Roteiro e referências
 
@@ -10,16 +10,16 @@ Duração 1:32, voz Fernanda, custo de 0 créditos do Higgsfield.
 
 Fundo branco, uma ideia por tela, letra grande. O jeito da Apple de explicar.
 
-**0:00 a 0:09, A pergunta** (`img/cena1.jpg`)
+**0:00 a 0:10, A pergunta** (`img/cena1.jpg`)
 
 > Esse bip se repete mais de dez bilhões de vezes por dia, no mundo inteiro.
 > Por trás dele está a GS1.
 
-Abre em animação: a luz do leitor cruza um código de barras e toca o bip do caixa. Corta seco para a pergunta entre dois ícones.
+Os produtos passam no caixa, um a um, e cada bip é um código lido. A câmera se afasta e vira uma parede de materiais. Depois, a pergunta entre dois ícones.
 
 - [Apple Support, What is two-factor authentication, em 0:00](https://www.youtube.com/watch?v=TI7cNT5aSbE&t=0s): Dois ícones e uma pergunta no centro, respondida em uma frase.
 
-**0:09 a 0:19, Um número só dele** (`img/cena2.jpg`)
+**0:10 a 0:19, Um número só dele** (`img/cena2.jpg`)
 
 > A GS1 é a organização, sem fins lucrativos, que cuida do código de barras. É por ela que cada produto tem um número só dele.
 
@@ -39,14 +39,14 @@ As informações saem da lata e entram na ficha, cada uma na hora em que a voz f
 
 Aqui o branco dá lugar ao azul do site. A tela é a do sistema, com um produto fictício.
 
-**0:28 a 0:34, A virada** (`img/cena4.jpg`)
+**0:28 a 0:35, A virada** (`img/cena4.jpg`)
 
 > Agora, essa ficha chega até o Azure.
 
-O leitor passa no código de barras e apaga o branco. As barras acendem, giram e viram riscos de luz, que assentam no fundo azul do site. Enquanto isso, cimento, tubos, blocos, latas e tijolos sobem do chão como uma serra, e o logo da Azure nasce por trás do pico. No fim, a luz do leitor corre pelos materiais e mostra o que vem da GS1. O movimento segue o da montanha no vídeo “Azure Integrações” que você mandou. É o vídeo do topo desta página.
+O leitor passa no código de barras e apaga o branco. As barras acendem, giram e viram riscos de luz, que assentam no fundo azul do site. Enquanto isso, cimento, tubos, blocos, latas e tijolos sobem do chão como uma serra, e o logo da Azure nasce por trás do pico. No fim, etiquetas mostram o que vem da GS1. O movimento segue o da montanha no vídeo “Azure Integrações” que você mandou.
 
 
-**0:34 a 0:40, Buscar na GS1** (`img/cena5.jpg`)
+**0:35 a 0:41, Buscar na GS1** (`img/cena5.jpg`)
 
 > No cadastro do produto, digite o código de barras e clique em Buscar na GS1.
 
@@ -55,7 +55,7 @@ A janela flutua sobre o azul e a câmera desce até o código de barras. O curso
 - [Claude, Getting started with connectors, em 0:16](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=16s): Janela solta sobre a cor da marca.
 - [Claude, Getting started with connectors, em 0:51](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=51s): Aproximação até o campo, com cursor natural.
 
-**0:40 a 0:54, Lado a lado** (`img/cena6.jpg`)
+**0:41 a 0:56, Lado a lado** (`img/cena6.jpg`)
 
 > O sistema mostra, lado a lado, o que está no seu cadastro e o que o fabricante registrou.
 > Você marca o que quer levar, confere e salva. Produto novo? O botão é o mesmo.
@@ -65,11 +65,11 @@ As linhas entram uma a uma. Clique em Aplicar, o aviso verde aparece e os campos
 - [Notion, Notetaker, em 0:00](https://www.youtube.com/watch?v=cpGUz4a8W1A&t=0s): Cursor grande e aproximações curtas em cada clique.
 - [Notion, Database Syncs, em 0:31](https://www.youtube.com/watch?v=h0nbsLqruF8&t=31s): O estado muda na tela: de "buscando" para "pronto".
 
-**0:54 a 1:11, Confira antes de usar** (`img/cena7.jpg`)
+**0:56 a 1:10, Confira antes de usar** (`img/cena7.jpg`)
 
 > Só um cuidado: quem informa esses dados é o fabricante, não a Azure. Por isso, confira com o seu contador antes de usar. Ou use a nossa integração com o iMendes, na mesma tela, que pesquisa a tributação do produto.
 
-A música baixa. A câmera desce do botão da GS1 para o bloco do iMendes, que fica logo abaixo no cadastro novo, e os dois viram cartões.
+A música baixa. Dois cartões mostram o papel de cada um, com o aviso de responsabilidade logo abaixo. Depois a câmera desce do botão da GS1 para o bloco do iMendes, na mesma tela.
 
 - [Claude, Getting started with connectors, em 1:21](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=81s): Cartão que apresenta as duas partes e o que cada uma faz.
 
@@ -77,19 +77,19 @@ A música baixa. A câmera desce do botão da GS1 para o bloco do iMendes, que f
 
 Ainda no azul, só com letra grande. Fecha na marca.
 
-**1:11 a 1:25, Direto de quem fabrica** (`img/cena8.jpg`)
+**1:10 a 1:22, Direto de quem fabrica** (`img/cena8.jpg`)
 
 > E por que isso importa? Porque o cadastro começa em quem fez o produto. Menos digitação, menos erro. E, se o código de barras for de outro produto, você percebe antes da nota.
 
-A palavra marcada troca no ritmo da música: Marca, Peso, NCM, Foto.
+A palavra marcada troca no ritmo da música: Marca, Peso, NCM, Foto. Depois, dois cartões lado a lado: tinta no cadastro, cimento na GS1.
 
 - [Claude, Introducing Whiteboards, Sheets, and Data, em 0:47](https://www.youtube.com/watch?v=YewAJPawE7I&t=47s): Uma frase fixa em que só a palavra em destaque muda.
 
-**1:25 a 1:32, Fecho** (`img/cena9.jpg`)
+**1:22 a 1:33, Fecho** (`img/cena9.jpg`)
 
 > Integração GS1, no Azure Sistemas. O dado de quem fabrica, no cadastro da sua loja.
 
-As etiquetas e os pontos correm para o centro e formam a marca.
+A serra de materiais sobe outra vez, com o logo por trás. A luz do leitor atravessa a tela e toca o último bip.
 
 - [Apple Support, What is two-factor authentication, em 0:44](https://www.youtube.com/watch?v=TI7cNT5aSbE&t=44s): Tudo converge para a marca no último compasso.
 
@@ -120,7 +120,6 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 
 ## Decisões em aberto
 
-- **Roteiro e cenas** São 208 palavras, em 11 falas. Pode mudar qualquer frase agora, sem custo. Depois de gravar também dá, mas gasta créditos de voz.
 - **Aviso de responsabilidade** Texto que fica na tela na cena “Confira antes de usar”: “Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo. Na dúvida, fale com o seu contador.” Vale passar pelo jurídico ou pelo contador de vocês.
 - **A busca já está liberada para todos os clientes?** No sistema, o botão depende de uma liberação no Painel GS1 e da permissão de cadastrar produto. Na empresa de demonstração ele aparece. Se nem todos tiverem, eu incluo “fale com o suporte para liberar”.
 - **O iMendes é contratado à parte?** A tela de configurações fala em contrato por filial, com mínimo de 12 meses. Se for isso, coloco “contratação à parte” no cartão, para ninguém achar que já está incluso.
@@ -129,10 +128,10 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 
 | O quê | Com o quê | Observação | Custo |
 |---|---|---|---|
-| Voz da Fernanda | ElevenLabs, sotaque brasileiro | até 2.000 créditos, já dentro do seu plano | R$ 0 a mais |
+| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 494 créditos, já dentro do seu plano | R$ 0 a mais |
 | A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
-| Música original | ElevenLabs, no seu plano | jazz, rock ou clássica, sempre com os bips do leitor | R$ 0 a mais |
+| Música original | ElevenLabs, no seu plano | jazz, a que você escolheu, com os bips do leitor | R$ 0 a mais |
 | Abertura | Animação, no lugar da cena filmada |  | 0 |
 
 ### Para onde foram os créditos até aqui
@@ -149,9 +148,10 @@ Os 60 lançamentos mais recentes do extrato, de 22 e 23/12/2026, somam cerca de 
 
 ## Arquivos
 
-- `videos/05-integracao-gs1.html`: quadros de estilo e a virada animada
+- `videos/05-integracao-gs1.html`: o vídeo completo
 - `base/azul.js` e `base/azul.css`: o fundo azul do site para vídeo
 - `base/serra.js` e `base/serra.css`: a virada (leitor, riscos de luz, entrada do logo)
 - `tresd/materiais.py`: os materiais em 3D, feitos no Blender
+- `tresd/produtos.py`: os produtos da abertura, no mesmo Blender
 - `clipes/serra.webm`: os quadros já prontos, com fundo transparente
 - `roteiros/05-integracao-gs1.json`: falas
