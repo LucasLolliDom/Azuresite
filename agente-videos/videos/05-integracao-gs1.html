@@ -39,7 +39,7 @@
 .jan .gs{color:#212529}.cmp .hl{position:absolute;z-index:2;border:2.4px solid #1f6bff;border-radius:7px;background:rgba(31,107,255,.09)}
 #to{position:absolute;left:1290px;top:128px;width:560px;border-radius:10px;background:#47a447;color:#fff;padding:24px 28px 26px 84px;font:400 25px/1.35 "Open Sans",Inter;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}#to b{display:block;font-size:28px;margin-bottom:4px}#to .i{position:absolute;left:26px;top:28px;width:38px;height:38px}
 /* aviso discreto */
-#av{position:absolute;left:0;top:966px;width:1920px;height:116px;background:#070b16;display:grid;place-content:center;text-align:center;font:500 26px/1.42 Inter;letter-spacing:-.015em;color:#dfe5f3}
+#av{position:absolute;left:0;top:872px;width:1920px;height:210px;background:#070b16;display:grid;place-content:center;text-align:center;color:#fff}#av b{display:block;font:500 58px/1.2 "Funnel Sans";letter-spacing:-.035em}#av span{display:block;margin-top:16px;font:500 26px/1.3 Inter;letter-spacing:-.015em;color:#aeb9d6}
 /* o valor para o lojista */
 #q8{top:270px;color:#fafafa;font-size:162px;line-height:1.1}.mk{position:relative;display:inline-block;z-index:0}.mk:before{content:"";position:absolute;inset:.06em -.09em .0em;border-radius:22px;background:#1f6bff;z-index:-1;transform:scaleX(var(--k,0));transform-origin:0 50%}
 .tv{position:absolute;left:150px;top:300px;width:900px;color:#fafafa}.tv h2{font:500 196px/.98 "Funnel Sans";letter-spacing:-.055em}.tv p{font:500 46px/1.3 Inter;letter-spacing:-.03em;color:#cbd7f3;margin-top:44px}.tv p b{font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
@@ -50,8 +50,8 @@
 #fx{position:absolute;left:0;right:0;top:0;height:7px;background:#1f6bff;box-shadow:0 0 16px 4px rgba(31,107,255,.75),0 0 60px 18px rgba(31,107,255,.42);z-index:4}
 #l2{text-align:center}#l2 h3{position:absolute;left:30px;right:30px;top:500px;font:600 47px/1.14 "Funnel Sans";letter-spacing:-.04em}.fx2{position:absolute;left:48px;right:48px;height:84px;border-top:1.5px solid #eceef3;display:flex;align-items:center;justify-content:space-between;font:500 32px Inter;letter-spacing:-.025em;color:#8a8f9b}.fx2 b{font-weight:600;color:#1d2733}
 #l3 .n{position:absolute;left:170px;top:58px;font:500 34px/1.3 Inter;letter-spacing:-.03em;color:#6b7482}#l3 .n b{display:block;font-weight:600;color:#1d2733}
-#nc3{position:absolute;left:46px;top:206px;font:600 134px/1.1 "Funnel Sans";letter-spacing:-.045em;white-space:nowrap;display:flex}#nc3 .u{position:relative;display:block;width:1.16em;height:1.1em;overflow:hidden}#nc3 .u span{position:absolute;left:0;top:0}
-#nc3 .w{position:relative}#trc{position:absolute;left:0;bottom:-6px;width:1.09em;height:9px;border-radius:5px;background:#ffad0a;transform-origin:0 50%}
+#nc3{position:absolute;left:46px;top:206px;font:600 134px/1.1 "Funnel Sans";letter-spacing:-.045em;white-space:nowrap;display:flex}#nc3 .u{position:relative;display:block;width:1.01em;height:1.1em;overflow:hidden}#nc3 .u span{position:absolute;left:0;top:0}
+#nc3 .w{position:relative}#trc{position:absolute;left:0;bottom:-6px;width:.97em;height:9px;border-radius:5px;background:#ffad0a;transform-origin:0 50%}
 .tg{position:absolute;left:48px;top:392px;height:66px;border-radius:33px;padding:0 28px;display:flex;align-items:center;gap:14px;font:600 28px Inter;letter-spacing:-.02em}
 .cx{position:absolute;top:214px;width:600px;height:560px;border-radius:44px;background:#fff;color:#1d2733;text-align:center;box-shadow:0 70px 120px -30px rgba(0,0,0,.6)}.cx img{position:absolute;left:135px;top:88px;width:330px;height:330px}.cx small,#l4 small{position:absolute;left:0;right:0;top:36px;font:600 28px Inter;letter-spacing:-.02em;color:#6b7482}.cx b,#l4 b{position:absolute;left:0;right:0;bottom:44px;font:600 36px Inter;letter-spacing:-.03em}#l4{text-align:center}.cx:after{content:"";position:absolute;inset:0;border-radius:44px;box-shadow:inset 0 0 0 7px #ffad0a;opacity:var(--k,0)}
 #dif{position:absolute;left:895px;top:430px;width:130px;height:130px;border-radius:50%;background:#ffad0a;color:#1d1d1f;display:grid;place-items:center;box-shadow:0 24px 50px -12px rgba(0,0,0,.6)}
@@ -90,11 +90,11 @@
     <h1 class="az-t" id="h4">Integração GS1</h1><p class="az-t" id="p4">Os dados do fabricante, direto no seu cadastro.</p>
     <h1 class="az-t" id="h9">Integração GS1</h1><h1 class="az-t" id="d9">O dado de quem fabrica,<br>no cadastro da sua loja.</h1>
     <div class="claro"><div class="abs" id="b4" style="left:480px;top:210px;color:#111"></div><div class="num" id="n4"></div></div></div>
-  <div class="cena" id="s5" style="perspective:2400px"><div class="jan" id="jan"></div><div class="jan" id="jan2"></div><div id="to"></div><div id="veu5"></div><div class="cmp" id="cmp"></div><div class="cmp" id="cmp2"></div><div id="av"><span>Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo.<br>Na dúvida, fale com o seu contador.</span></div></div>
+  <div class="cena" id="s5" style="perspective:2400px"><div class="jan" id="jan"></div><div class="jan" id="jan2"></div><div id="to"></div><div id="veu5"></div><div class="cmp" id="cmp"></div><div class="cmp" id="cmp2"></div><div id="av"><b>Dados tributários: recomendamos um contador ou o iMendes.</b><span>Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo.</span></div></div>
   <div class="cena" id="s8"><div class="meio g" id="q8">E o que a GS1 gera<br>de <span class="mk">valor</span> pra você,<br>lojista?</div>
-    <div id="vals"><div class="tv" id="t1"><h2>Mais<br>tempo.</h2><p><b id="cn">0</b> campos preenchidos de uma vez.</p></div><div class="tv" id="t2"><h2>Cadastro<br>completo.</h2><p>Nome, marca, foto e peso.</p></div><div class="tv" id="t3"><h2>Menos<br>erro.</h2><p>O NCM vem direto de quem fabrica.</p></div>
+    <div id="vals"><div class="tv" id="t1"><h2>Mais<br>tempo.</h2><p><b id="cn">0</b> campos preenchidos de uma vez.</p></div><div class="tv" id="t2"><h2>Cadastro<br>completo.</h2><p>Nome, marca, foto e peso.</p></div><div class="tv" id="t3"><h2>Menos<br>erro.</h2><p>Peso e medidas vêm<br>direto de quem fabrica.</p></div>
     <div id="vc"><div class="l" id="l1"></div><div class="l" id="l2"><h3>Tinta acrílica<br>fosca branca 18 L</h3><div class="fx2" style="top:640px">Marca<b>Marca Exemplo</b></div><div class="fx2" style="top:724px">Peso bruto<b>25,3 kg</b></div></div>
-      <div class="l" id="l3"><div class="n">Tinta acrílica fosca 18 L<b>NCM</b></div><div id="nc3"><span id="nd"></span><span class="w"><span class="u"><span id="ua">01</span><span id="ub">10</span></span><i id="trc"></i></span></div><div class="tg" id="g1" style="background:#fff3da;color:#7a5200">Digitado à mão</div><div class="tg" id="g2" style="background:#e4edff;color:#1450d6"></div></div>
+      <div class="l" id="l3"><div class="n">Tinta acrílica fosca 18 L<b>Peso bruto</b></div><div id="nc3"><span class="w"><span class="u"><span id="ua">52</span><span id="ub">25</span></span><i id="trc"></i></span><span id="nd"></span></div><div class="tg" id="g1" style="background:#fff3da;color:#7a5200">Digitado à mão</div><div class="tg" id="g2" style="background:#e4edff;color:#1450d6"></div></div>
       <div class="l" id="l4"><small>No seu cadastro</small><b>Tinta acrílica fosca 18 L</b></div><img id="vf" src="../tresd/produtos/lata.webp"><div id="fx"></div></div>
     <div class="cx" id="x2" style="left:1030px"><small>Na GS1</small><img src="../tresd/produtos/saco.webp"><b>Cimento 50 kg</b></div><div id="dif"><svg viewBox="0 0 24 24" width="74" height="74" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 9.500h14M5 14.500h14M15.500 5l-7 14"/></svg></div>
     <div class="meio g" id="n8" style="top:852px;color:#fafafa;font-size:84px">Código trocado? Você percebe antes da nota.</div></div></div>
@@ -104,7 +104,7 @@
 <script>
 const COD='7891234567895', dig=[...COD].map(d=>`<span>${d}</span>`).join(''), T=28.4, FIM=96.2;
 /* a voz: cada fala no seu lugar da música */
-Object.entries({g01:1,g02:6.85,g03:9.9,g04:19.3,g05:27.5,g06:35.3,g07:41.5,g08:47.9,g09:54.15,g09b:57.66,g10:61.75,g10a:66.05,g10b:70.6,g10c:75.4,g10d:80.15,g11:85.9}).forEach(([i,t])=>fala(i,t));
+Object.entries({g01:1,g02:6.85,g03:9.9,g04:19.3,g05:27.5,g06:35.3,g07:41.5,g08:47.9,g08b:51.3,g08c:55.65,g10:61.75,g10a:66.05,g10b:70.6,g10c:75.4,g10d:80.15,g11:85.9}).forEach(([i,t])=>fala(i,t));
 const Q=quando, pousa=(el,t,o={})=>tl.fromTo(el,{autoAlpha:0,y:o.y??60,scale:o.s??.94},{autoAlpha:1,y:0,scale:1,duration:o.d??.7,ease:o.e??'mola'},t);
 /* texto que entra junto com a voz: uma palavra de cada vez, no instante em que é dita */
 function dito(el,id,k=0,adianta=.08){const f=FALAS.find(f=>f.id===id); palavras(el).forEach((e,i)=>tl.fromTo(e,{autoAlpha:0,y:30,filter:'blur(9px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.55},f.t+f.p[Math.min(f.p.length-1,i+k)][1]-adianta))}
@@ -217,51 +217,50 @@ gsap.set(['#veu5','#cmp2 .hl','#av'],{autoAlpha:0}); abreJanela('#cmp',39.78,.7)
  tl.to('#cmp',{...C0,duration:.7,ease:'azure'},48.98).set('#jan',{...J0},48.9); K.vai(ponto('#cmp [data-apl]','#cmp',C0),49,.72); K.clica(49.78,'#cmp [data-apl]');
  tl.to('#cmp',{autoAlpha:0,y:C0.y+40,scale:C0.scale*.97,duration:.28,ease:'power2.in'},49.92).to('#veu5',{autoAlpha:0,duration:.3,ease:'none'},49.94)}
 gsap.set('#fj',{autoAlpha:0}); tl.fromTo('#fj',{autoAlpha:0,scale:.7},{autoAlpha:1,scale:1,duration:.5,ease:'mola',immediateRender:false},50.06); [['#mar','MARCA EXEMPLO'],['#pc','25,3 Kg'],['#pv','24,1 Kg'],['#ncm','32091010'],['#cest','2400100']].forEach(([i,x],k)=>{preenche(i,x,50.08+k*.07); som('tique',50.08+k*.07,.8)});
-$('#to').innerHTML=ic('circle-check')+'<b>Dados da GS1 aplicados</b>8 campos vieram da GS1. Confira e salve o produto para gravar.'; tl.fromTo('#to',{autoAlpha:0,x:120},{autoAlpha:1,x:0,duration:.5},50.12).to('#to',{autoAlpha:0,x:60,duration:.25,ease:'power2.in'},51.62);
+$('#to').innerHTML=ic('circle-check')+'<b>Dados da GS1 aplicados</b>8 campos vieram da GS1. Confira e salve o produto para gravar.'; tl.fromTo('#to',{autoAlpha:0,x:120},{autoAlpha:1,x:0,duration:.5},50.12).to('#to',{autoAlpha:0,x:60,duration:.25,ease:'power2.in'},51.2);
 K.vai(ponto('#sv','#jan',J0),50.12,.72); K.clica(50.92,'#sv'); som('sucesso',51,.9); {const s=$('#sv'); s.insertAdjacentHTML('afterbegin',`<i id="svk" style="position:absolute;left:17px;top:10px;color:#fff">${ic('check','width:16px;height:16px;stroke-width:3.4')}</i>`); gsap.set('#svk',{autoAlpha:0}); tl.to(s,{backgroundColor:'#3c9b46',duration:.2},51).to($('#sv>.i'),{autoAlpha:0,duration:.1},51).fromTo('#svk',{autoAlpha:0,scale:.3},{autoAlpha:1,scale:1,duration:.3,ease:'back.out(3)',immediateRender:false},51.03)}
 /* produto novo: o mesmo botão */
-K.vai(ponto('#jan .bt.v','#jan',J0),51.2,.6); K.clica(51.84,'#jan .bt.v');
-const N0={x:80,y:70,scale:1.4}, N1={x:176,y:-1010,scale:2.3}; gsap.set('#jan2',{transformOrigin:'0 0'}); tl.set('#jan',{autoAlpha:0},52.16).fromTo('#jan2',{autoAlpha:0},{autoAlpha:1,duration:.2,ease:'none'},51.94).fromTo('#jan2',{...N0,y:104},{...N0,duration:.34},51.94).to('#jan2',{...N1,duration:.95,ease:'azure'},52.2); som('whoosh',52.1,.6); codigo('#cod2',52.55,22);
+K.some(51.3); K.em(1180,760,55.3); K.mostra(55.35); K.vai(ponto('#jan .bt.v','#jan',J0),55.4,.62); K.clica(56.09,'#jan .bt.v');
+const N0={x:80,y:70,scale:1.4}, N1={x:176,y:-1010,scale:2.3}; gsap.set('#jan2',{transformOrigin:'0 0'}); tl.set('#jan',{autoAlpha:0},56.41).fromTo('#jan2',{autoAlpha:0},{autoAlpha:1,duration:.2,ease:'none'},56.19).fromTo('#jan2',{...N0,y:104},{...N0,duration:.34},56.19).to('#jan2',{...N1,duration:.95,ease:'azure'},56.45); som('whoosh',56.35,.6); codigo('#cod2',56.8,22);
 const anel=(alvo,raiz,t,d)=>{const r=pos($(alvo),$(raiz)), a=document.createElement('div'); a.className='anel'; Object.assign(a.style,{left:r.x-3+'px',top:r.y-3+'px',width:r.w+6+'px',height:r.h+6+'px'}); $(raiz).append(a); gsap.set(a,{autoAlpha:0}); tl.fromTo(a,{autoAlpha:0,scale:1.3},{autoAlpha:1,scale:1,duration:.45,ease:'mola',immediateRender:false},t).to(a,{autoAlpha:0,duration:.25,ease:'none'},t+d)};
-anel('#bg2','#jan2',Q('g08','botao'),.9); K.vai(ponto('#bg2','#jan2',N1),52.25,.95); K.clica(53.5,'#bg2'); K.some(53.75); abreJanela('#cmp2',53.84,.4);
-/* o que vem do fabricante entra no cadastro novo; o aviso fica embaixo, pequeno */
-{const tb=$('#cmp2 .tb'), hl=$('#cmp2 .hl'), cab=$$('#cmp2 .r.t span'), l=$$('#cmp2 .r'), b=pos(cab[3],tb), u=pos(l[l.length-1],tb), y=pos(l[0],tb).y; gsap.set(hl,{left:b.x-8,top:y,width:278,height:u.y+u.h-y});
- tl.fromTo(hl,{autoAlpha:0,scale:1.04},{autoAlpha:1,scale:1,duration:.35,immediateRender:false},Q('g09','fabricante')-.05).to(hl,{autoAlpha:0,duration:.25,ease:'none'},55.95); som('tique',Q('g09','fabricante')-.05,1)}
-const N2={x:80,y:10,scale:1.4}, M1={x:-359,y:-1130,scale:2.1};
-K.em(1500,1010,55.2); K.mostra(55.25); K.vai(ponto('#cmp2 [data-apl]','#cmp2',C0),55.3,.7); K.clica(56.08,'#cmp2 [data-apl]'); K.some(56.5);
-tl.set('#jan2',{...N2},55).to('#cmp2',{autoAlpha:0,y:C0.y+40,scale:C0.scale*.97,duration:.28,ease:'power2.in'},56.2).to('#veu5',{autoAlpha:0,duration:.3,ease:'none'},56.22);
-gsap.set('#fj2',{autoAlpha:0}); tl.fromTo('#fj2',{autoAlpha:0,scale:.7},{autoAlpha:1,scale:1,duration:.5,ease:'mola',immediateRender:false},56.4);
-[['#nd2','TINTA ACRILICA FOSCA BRANCA 18L'],['#nmar','MARCA EXEMPLO'],['#npc','25,3 Kg'],['#npv','24,1 Kg'],['#nncm','32091010'],['#ncest','2400100']].forEach(([i,x],k)=>{preenche(i,x,56.42+k*.1); som('tique',56.42+k*.1,.8)}); som('sucesso',56.95,.7);
-tl.fromTo('#av',{autoAlpha:1,y:120},{autoAlpha:1,y:0,duration:.5,immediateRender:false},56.55).to('#av',{y:120,duration:.28,ease:'power2.in'},61.42);
-tl.to('#jan2',{...M1,duration:1.05,ease:'azure'},57.94); som('whoosh',57.99,.5); anel('#bim','#jan2',59.54,1.5); som('tique',59.54,1);
-tl.to('#jan2',{autoAlpha:0,y:M1.y+90,duration:.3,ease:'power2.in'},61.44);
+anel('#bg2','#jan2',Q('g08c','botao'),.9); K.vai(ponto('#bg2','#jan2',N1),56.5,.95); K.clica(57.72,'#bg2'); K.some(57.95); abreJanela('#cmp2',58.04,.34);
+/* no meio do preenchimento, um aviso simples: a parte tributária é com o contador ou com o iMendes */
+{const a=pos($('#ncm'),$('#jan')), b=pos($('#cest'),$('#jan')), e=2.15, FX={scale:e,x:960-e*(a.x+b.x+b.w)/2,y:470-e*(a.y+a.h/2)};
+ tl.to('#jan',{...FX,duration:.95,ease:'azure'},51.2).to('#jan',{...J0,duration:.8,ease:'azure'},54.95); som('whoosh',51.2,.45); [['#ncm',51.95],['#cest',52.07]].forEach(([i,t])=>{anel(i,'#jan',t,54.8-t); som('tique',t,1)});
+ tl.fromTo('#av',{autoAlpha:1,y:214},{autoAlpha:1,y:0,duration:.55,immediateRender:false},51.35).to('#av',{y:214,duration:.3,ease:'power2.in'},55.1)}
+/* o mesmo botão preenche o produto novo */
+const N2={x:80,y:10,scale:1.4}; K.em(1500,1010,58.85); K.mostra(58.9); K.vai(ponto('#cmp2 [data-apl]','#cmp2',C0),58.95,.62); K.clica(59.68,'#cmp2 [data-apl]'); K.some(60.05);
+tl.set('#jan2',{...N2},59.2).to('#cmp2',{autoAlpha:0,y:C0.y+40,scale:C0.scale*.97,duration:.28,ease:'power2.in'},59.8).to('#veu5',{autoAlpha:0,duration:.3,ease:'none'},59.82);
+gsap.set('#fj2',{autoAlpha:0}); tl.fromTo('#fj2',{autoAlpha:0,scale:.7},{autoAlpha:1,scale:1,duration:.5,ease:'mola',immediateRender:false},59.98);
+[['#nd2','TINTA ACRILICA FOSCA BRANCA 18L'],['#nmar','MARCA EXEMPLO'],['#npc','25,3 Kg'],['#npv','24,1 Kg'],['#nncm','32091010'],['#ncest','2400100']].forEach(([i,x],k)=>{preenche(i,x,60+k*.08); som('tique',60+k*.08,.8)}); som('sucesso',60.45,.7);
+tl.to('#jan2',{scale:N2.scale*1.03,x:N2.x-26,y:N2.y-14,duration:1.5,ease:'none'},59.98).to('#jan2',{autoAlpha:0,y:N2.y+80,duration:.3,ease:'power2.in'},61.48);
 
 /* ---------- 1:02 O que a GS1 gera de valor pra você, lojista? ---------- */
 gsap.set($('.malha',A.el),{autoAlpha:1}); $$('.malha i',A.el).forEach(i=>{gsap.set(i,{autoAlpha:0}); const x=+i.style.left.slice(0,-2), y=+i.style.top.slice(0,-2); if(x>200&&x<1720&&y>250&&y<830) i.style.display='none'}); // como no site, a malha nunca encosta no texto
 A.onda(61.7,.6); dito('#q8','g10'); tl.fromTo('.mk',{'--k':0},{'--k':1,duration:.45,ease:'azure'},Q('g10','valor')-.06); som('pop',Q('g10','valor'),.6);
 tl.to('#q8',{autoAlpha:0,y:-150,filter:'blur(12px)',duration:.2,ease:'power2.in'},65.39);
 /* um ganho a cada três compassos, na mesma ficha, que vai mudando */
-{const V=[65.6,70.4,75.2,80], CX=[{x:1030,y:112,width:740,height:856},{x:1030,y:112,width:740,height:856},{x:1030,y:270,width:740,height:510},{x:290,y:214,width:600,height:560}];
- const L=[['Descrição','Tinta acrílica fosca 18 L'],['Marca','Marca Exemplo'],['NCM','3209.10.10'],['CEST','24.001.00'],['Peso bruto','25,3 kg'],['Peso líquido','24,1 kg'],['Altura','38 cm'],['Largura','30 cm'],['Foto','']], Y=i=>132+i*78;
+{const V=[65.6,70.4,75.2,80], CX=[{x:1030,y:190,width:740,height:700},{x:1030,y:112,width:740,height:856},{x:1030,y:270,width:740,height:510},{x:290,y:214,width:600,height:560}];
+ const L=[['Descrição','Tinta acrílica fosca 18 L'],['Marca','Marca Exemplo'],['Peso bruto','25,3 kg'],['Peso líquido','24,1 kg'],['Altura','38 cm'],['Largura','30 cm'],['Foto','']], Y=i=>132+i*78;
  $('#l1').innerHTML=`<div class="c">${barrasSvg(COD,150,62)}${COD}</div>`+L.map(([a,b],i)=>`<div class="vr" style="top:${Y(i)}px"><span>${a}</span><i></i><b>${b}</b></div>`).join('');
- const img=(x,y,w)=>({x,y,scale:w/430}), F=[img(262,Y(8)+6,66),img(155,38,430),img(44,48,104),img(135,88,330)];
+ const img=(x,y,w)=>({x,y,scale:w/430}), F=[img(262,Y(6)+6,66),img(155,38,430),img(44,48,104),img(135,88,330)];
  gsap.set(['#l2','#l3','#l4'],{autoAlpha:0}); gsap.set('#vc',{...CX[0],autoAlpha:0}); gsap.set('#vf',{...F[0],autoAlpha:0});
  tl.fromTo('#vals',{scale:1},{scale:1.022,duration:19,ease:'none',transformOrigin:'50% 50%'},65.6);
  const titulo=(id,t,ate)=>{entra(id+' h2',t,{s:.09,d:.6,y:70}); entra(id+' p',t+.42,{s:.045,d:.55,y:22}); tl.to(id,{autoAlpha:0,y:-80,filter:'blur(10px)',duration:.26,ease:'power2.in'},ate-.24)};
  titulo('#t1',V[0]+.05,V[1]); titulo('#t2',V[1]+.02,V[2]); titulo('#t3',V[2]+.02,V[3]);
  som('grave',V[0],.55); V.forEach(t=>som('whoosh',t-.1,.55));
- /* 1: a luz do leitor desce e preenche os nove campos */
+ /* 1: a luz do leitor desce e preenche os campos */
  tl.fromTo('#vc',{y:CX[0].y+420,rotation:3,autoAlpha:0},{y:CX[0].y,rotation:0,autoAlpha:1,duration:.75,ease:'mola',immediateRender:false},V[0]-.04);
- const a=66.55, dur=1.45, passa=y=>a+dur*y/856; gsap.set('#fx',{autoAlpha:0}); tl.set('#fx',{autoAlpha:1},a).fromTo('#fx',{y:-10},{y:862,duration:dur,ease:'none',immediateRender:false},a).set('#fx',{autoAlpha:0},a+dur); som('whoosh',a+.1,.4);
+ const a=66.55, dur=1.45, passa=y=>a+dur*y/700; gsap.set('#fx',{autoAlpha:0}); tl.set('#fx',{autoAlpha:1},a).fromTo('#fx',{y:-10},{y:706,duration:dur,ease:'none',immediateRender:false},a).set('#fx',{autoAlpha:0},a+dur); som('whoosh',a+.1,.4);
  $$('#l1 .vr').forEach((e,i)=>{const t=passa(Y(i)+44); gsap.set($('b',e),{autoAlpha:0}); tl.to($('i',e),{autoAlpha:0,duration:.08,ease:'none'},t).fromTo($('b',e),{autoAlpha:0,x:-16},{autoAlpha:1,x:0,duration:.35},t).fromTo(e,{'--b':0},{'--b':1,duration:.08,ease:'none'},t).to(e,{'--b':0,duration:.7,ease:'power1.out'},t+.14); som('tique',t,1); troca('#cn',String(i+1),t)});
- tl.fromTo('#vf',{autoAlpha:0,scale:.06},{autoAlpha:1,scale:F[0].scale,duration:.4,ease:'mola',immediateRender:false},passa(Y(8)+44)); som('sucesso',a+dur+.02,.6);
+ tl.fromTo('#vf',{autoAlpha:0,scale:.06},{autoAlpha:1,scale:F[0].scale,duration:.4,ease:'mola',immediateRender:false},passa(Y(6)+44)); som('sucesso',a+dur+.02,.6);
  /* 2: a foto cresce e a ficha se completa */
- tl.to('#l1',{autoAlpha:0,duration:.22,ease:'none'},V[1]-.06).to('#vf',{...img(88,140,564),duration:.75,ease:'azure'},V[1]-.04).to('#vf',{...F[1],duration:.6,ease:'azure'},Q('g10b','nome')-.34).set('#l2',{autoAlpha:1},V[1]);
+ tl.to('#l1',{autoAlpha:0,duration:.22,ease:'none'},V[1]-.06).to('#vc',{...CX[1],duration:.7,ease:'azure'},V[1]-.04).to('#vf',{...img(88,140,564),duration:.75,ease:'azure'},V[1]-.04).to('#vf',{...F[1],duration:.6,ease:'azure'},Q('g10b','nome')-.34).set('#l2',{autoAlpha:1},V[1]);
  const pq=(e,t)=>{tl.fromTo(e,{autoAlpha:0,y:26},{autoAlpha:1,y:0,duration:.5},t); som('tique',t,1)}; pq('#l2 h3',Q('g10b','nome')-.08); pq($$('#l2 .fx2')[0],Q('g10b','marca')-.08); pq($$('#l2 .fx2')[1],Q('g10b','peso')-.12);
  tl.to('#vf',{scale:F[1].scale*1.07,x:F[1].x-15,y:F[1].y-15,duration:.16,ease:'power2.out'},Q('g10b','foto')-.03).to('#vf',{...F[1],duration:.4,ease:'azure'},Q('g10b','foto')+.13); som('pop',Q('g10b','foto'),.7);
  /* 3: o número digitado errado dá lugar ao do fabricante */
  tl.to('#l2',{autoAlpha:0,duration:.2,ease:'none'},V[2]-.06).to('#vc',{...CX[2],duration:.7,ease:'azure'},V[2]-.04).to('#vf',{...F[2],duration:.7,ease:'azure'},V[2]-.04).fromTo('#l3',{autoAlpha:0},{autoAlpha:1,duration:.3,ease:'none',immediateRender:false},V[2]+.2);
- const NC='3209.10.', q={n:0}, dg=V[2]+.42; $('#nd').textContent=$('#ua').textContent=''; tl.fromTo(q,{n:0},{n:10,duration:.7,ease:'none',immediateRender:false,onUpdate(){$('#nd').textContent=NC.slice(0,Math.min(8,Math.round(q.n))); $('#ua').textContent='01'.slice(0,Math.max(0,Math.round(q.n)-8))}},dg); [0,1,2,3,5,6,8,9].forEach(i=>som('tecla',dg+i*.07,.8));
+ const NC='52,3 kg', q={n:0}, dg=V[2]+.42; $('#nd').textContent=$('#ua').textContent=''; tl.fromTo(q,{n:0},{n:7,duration:.7,ease:'none',immediateRender:false,onUpdate(){const k=Math.round(q.n); $('#ua').textContent=NC.slice(0,Math.min(2,k)); $('#nd').textContent=NC.slice(2,Math.max(2,k))}},dg); [0,1,2,3,5,6].forEach(i=>som('tecla',dg+i*.1,.8));
  gsap.set(['#g1','#g2','#trc','#ub'],{autoAlpha:0}); gsap.set('#g2',{autoAlpha:0}); $('#g2').innerHTML=ic('check','width:32px;height:32px;stroke-width:3')+'Informado pelo fabricante';
  const er=dg+.8, ok=Q('g10c','direto')-.12; tl.fromTo('#trc',{autoAlpha:1,scaleX:0},{autoAlpha:1,scaleX:1,duration:.3,ease:'azure',immediateRender:false},er).fromTo('#g1',{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.4,immediateRender:false},er+.04); som('teclao',er,.55);
  tl.fromTo('#ua',{yPercent:0},{yPercent:-110,duration:.42,ease:'azure',immediateRender:false},ok).fromTo('#ub',{yPercent:110,autoAlpha:1,color:'#1450d6'},{yPercent:0,autoAlpha:1,color:'#1450d6',duration:.42,ease:'azure',immediateRender:false},ok).to('#trc',{backgroundColor:'#1f6bff',duration:.25},ok).to('#g1',{autoAlpha:0,y:-16,duration:.2,ease:'power2.in'},ok-.04).fromTo('#g2',{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.45,ease:'mola',immediateRender:false},ok+.12); som('sucesso',ok+.1,.8);

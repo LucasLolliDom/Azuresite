@@ -55,22 +55,22 @@ A janela flutua sobre o azul e a câmera desce até o código de barras. O curso
 - [Claude, Getting started with connectors, em 0:16](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=16s): Janela solta sobre a cor da marca.
 - [Claude, Getting started with connectors, em 0:51](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=51s): Aproximação até o campo, com cursor natural.
 
-**0:41 a 0:54, Lado a lado** (`img/cena6.jpg`)
+**0:41 a 0:51, Lado a lado** (`img/cena6.jpg`)
 
 > O sistema mostra, lado a lado, o que está no seu cadastro e o que o fabricante registrou.
-> Você marca o que quer levar, confere e salva. Produto novo? O botão é o mesmo.
+> Você marca o que quer levar, confere e salva.
 
-As linhas entram uma a uma. Clique em Aplicar, o aviso verde aparece e os campos se preenchem. No fim, o mesmo botão em um produto em branco.
+As linhas entram uma a uma. Clique em Aplicar, o aviso verde aparece e os campos se preenchem.
 
 - [Notion, Notetaker, em 0:00](https://www.youtube.com/watch?v=cpGUz4a8W1A&t=0s): Cursor grande e aproximações curtas em cada clique.
 - [Notion, Database Syncs, em 0:31](https://www.youtube.com/watch?v=h0nbsLqruF8&t=31s): O estado muda na tela: de "buscando" para "pronto".
 
-**0:54 a 1:02, Confira e salve** (`img/cena7.jpg`)
+**0:51 a 1:02, O aviso, no meio do preenchimento** (`img/cena7.jpg`)
 
-> Os dados vêm do fabricante: confira e salve.
-> E, para a tributação, tem o iMendes, na mesma tela.
+> Para dados tributários, recomendamos um contador ou o iMendes.
+> Produto novo? O botão é o mesmo.
 
-Sem cena de alerta: o produto novo se preenche na própria tela e a câmera desce até o bloco do iMendes. O aviso de responsabilidade fica embaixo, em letra pequena.
+Com os campos recém-preenchidos, a câmera chega perto de NCM e CEST por cerca de quatro segundos, com o aviso embaixo. Depois, o mesmo botão preenche um produto em branco.
 
 - [Claude, Getting started with connectors, em 0:51](https://www.youtube.com/watch?v=_jjSS0qGFbI&t=51s): Aproximação até o campo, com cursor natural.
 
@@ -90,10 +90,10 @@ A pergunta aparece no tempo da voz, com “valor” em destaque. A banda volta l
 
 > Mais tempo: menos coisa pra digitar.
 > Cadastro completo, com nome, marca, foto e peso.
-> Menos erro: o NCM vem direto de quem fabrica.
+> Menos erro: peso e medidas vêm direto de quem fabrica.
 > E código trocado? Você percebe antes da nota.
 
-Uma mesma ficha muda a cada ganho: a luz do leitor preenche nove campos, a foto cresce, o NCM digitado errado é corrigido e, no fim, tinta e cimento aparecem lado a lado.
+Uma mesma ficha muda a cada ganho: a luz do leitor preenche os campos, a foto cresce, o peso digitado errado é corrigido e, no fim, tinta e cimento aparecem lado a lado.
 
 - [Claude, Introducing Whiteboards, Sheets, and Data, em 0:47](https://www.youtube.com/watch?v=YewAJPawE7I&t=47s): A frase fica no lugar e só a parte importante muda.
 - [Notion, Database Syncs, em 0:49](https://www.youtube.com/watch?v=h0nbsLqruF8&t=49s): Dados que se encaixam nas linhas.
@@ -118,7 +118,9 @@ Estoque > Cadastro de Produtos > Cadastro de Produtos. O botão **Buscar na GS1*
 
 ## Texto fixo na tela
 
-> Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo. Na dúvida, fale com o seu contador.
+> Dados tributários: recomendamos um contador ou o iMendes.
+>
+> Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo.
 
 ## O que pode ser dito
 
@@ -133,7 +135,7 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 
 ## Decisões em aberto
 
-- **Aviso de responsabilidade** Texto em letra pequena, no rodapé, enquanto o cadastro novo se preenche: “Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo. Na dúvida, fale com o seu contador.” Vale passar pelo jurídico ou pelo contador de vocês.
+- **Aviso de responsabilidade** Aparece no meio do preenchimento, por cerca de quatro segundos: “Dados tributários: recomendamos um contador ou o iMendes.” Embaixo, em letra pequena: “Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo.” Vale passar pelo jurídico ou pelo contador de vocês.
 - **A busca já está liberada para todos os clientes?** No sistema, o botão depende de uma liberação no Painel GS1 e da permissão de cadastrar produto. Na empresa de demonstração ele aparece. Se nem todos tiverem, eu incluo “fale com o suporte para liberar”.
 - **O iMendes é contratado à parte?** A tela de configurações fala em contrato por filial, com mínimo de 12 meses. Se for isso, coloco “contratação à parte” no rodapé, para ninguém achar que já está incluso.
 
@@ -141,7 +143,7 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 
 | O quê | Com o quê | Observação | Custo |
 |---|---|---|---|
-| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 660 créditos no total, já dentro do seu plano | R$ 0 a mais |
+| Voz da Fernanda | ElevenLabs, sotaque brasileiro | 1.909 créditos no total, já dentro do seu plano | R$ 0 a mais |
 | A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
 | Música original | ElevenLabs, no seu plano | jazz, a que você escolheu, com os bips do leitor | R$ 0 a mais |

@@ -41,15 +41,15 @@
     },
     {
       "id": "g08",
-      "texto": "Você marca o que quer levar, confere e salva. Produto novo? O botão é o mesmo."
+      "texto": "Você marca o que quer levar, confere e salva."
     },
     {
-      "id": "g09",
-      "texto": "Os dados vêm do fabricante: confira e salve."
+      "id": "g08b",
+      "texto": "Para dados tributários, recomendamos um contador ou o iMendes."
     },
     {
-      "id": "g09b",
-      "texto": "E, para a tributação, tem o iMendes, na mesma tela."
+      "id": "g08c",
+      "texto": "Produto novo? O botão é o mesmo."
     },
     {
       "id": "g10",
@@ -65,7 +65,7 @@
     },
     {
       "id": "g10c",
-      "texto": "Menos erro: o NCM vem direto de quem fabrica."
+      "texto": "Menos erro: peso e medidas vêm direto de quem fabrica."
     },
     {
       "id": "g10d",
