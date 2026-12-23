@@ -98,5 +98,5 @@ som('bip',T+.3,1); som('sobe',T+.55,1); [1.55,1.72,1.86,2.05,2.17,2.36,2.5,2.66,
 tl.fromTo('#az .sol',{autoAlpha:0,scale:.45,y:160},{autoAlpha:1,scale:1,y:0,duration:1,ease:'power2.out'},T+1.7).to('#az .sol',{autoAlpha:.34,scale:1.12,duration:2.2,ease:'power1.inOut'},T+2.75);
 entra('#h4',T+3,{s:.1,d:.95}); entra('#p4',T+3.5,{s:.045,y:18});
 const C5=new Cursor('#s5',64), C6=new Cursor('#s6',64), C8=new Cursor('#s8',74); gsap.set(C5.el,{autoAlpha:0}); C5.em(300+1.98*548,-420+1.98*499,15.95); gsap.set([C6.el,C8.el],{autoAlpha:0}); C6.em(140+1.64*930,58+1.64*566,16); C8.em(705,440,20);
-pronto(24.5,{trilha:'gs1-a',trilhaDe:31.02-T,fade:.8}); // a música para quando o leitor passa (31,0 s) e estoura quando o logo sobe (33,0 s)
+pronto(24.5,{trilha:'gs1-jazz',trilhaDe:28.8-2-T,fade:.8}); // o estouro da música (28,8 s) cai na subida do logo (T+2)
 </script></html>

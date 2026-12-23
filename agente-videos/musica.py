@@ -1,5 +1,6 @@
-"""Compõe trilhas originais na ElevenLabs, com as partes nos tempos do roteiro. Uso: python3 musica.py A saida   (só --saldo mostra o uso do plano)
-Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha de 94 s. Os rascunhos A e B viraram trilha/gs1-a.mp3 e trilha/gs1-b.mp3."""
+"""Compõe trilhas originais na ElevenLabs, com as partes nos tempos do roteiro. Uso: python3 musica.py C build/musica/C   (--saldo mostra o uso do plano)
+Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha. A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica.
+Depois rode bips.py, que põe os bips do leitor (tirados da A) e fecha o volume."""
 import json,sys,urllib.request,urllib.error,os
 G=['instrumental','polished modern commercial film score','tight and punchy mix','120 BPM','straight 4/4 groove']
 P={
@@ -18,8 +19,29 @@ P={
  ('[Drop]\n{full band enters at once}',24000,['big emotional release','live drums with a tight dry snare','deep bass','soaring strings','bright piano chords','stomps and claps','uplifting, proud, human, premium brand film']),
  ('[Breakdown]',16000,['only soft piano and warm strings','no drums','calm, honest and sincere','low energy']),
  ('[Return]',14000,['full drums and claps return','strings and piano melody together','joyful, confident momentum','building to a finish']),
- ('[Ending]',9000,['final big chord','clean resolved ending','piano rings out naturally'])]}
-NEG=['vocals','singing','lyrics','spoken word','harsh distortion','cheesy corporate ukulele','whistling']
+ ('[Ending]',9000,['final big chord','clean resolved ending','piano rings out naturally'])],
+'C':[ # jazz: 150 BPM, compasso de 1,6 s
+ ('[Theme]',22400,['instrumental','upbeat small-group jazz swing','150 BPM','live acoustic band recorded in a warm room','walking upright bass','brushed drums with crisp ride cymbal','playful piano comping','finger snaps','light, witty and charming','leaves room for a narrator','F major']),
+ ('[Break]\n{the band stops dead, only a short drum pickup}',3200,['sudden stop','silence','short snare and tom pickup fill','anticipation']),
+ ('[Shout chorus]\n{full horns enter at once}',25600,['joyful big band shout chorus','punchy trumpets, trombones and saxophones','swinging full drum kit with sticks','walking bass','bright piano','celebratory, stylish, energetic']),
+ ('[Quiet chorus]',16000,['drops down to upright bass, brushes and sparse piano','soft muted trumpet','relaxed and intimate','low volume']),
+ ('[Last chorus]',12800,['full big band returns','call and response horns','swinging drums','exuberant, building to a finish']),
+ ('[Ending]\n{classic jazz button ending}',8000,['tight horn hits','final short chord','clean ending'])],
+'D':[ # rock: 140 BPM, compasso de 1,714 s
+ ('[Groove]',22286,['instrumental','feel-good indie garage rock','140 BPM','live band in a room, dry vintage recording','tight punchy acoustic drum kit','picked electric bass riff','clean palm-muted electric guitar','hand claps and tambourine','cool, confident and catchy','leaves room for a narrator','E major']),
+ ('[Break]\n{the band stops dead, only drumsticks count in}',3429,['sudden stop','silence','drumstick count-in','short tom fill','anticipation']),
+ ('[Chorus]\n{full band slams in}',24000,['big joyful rock chorus','crunchy electric guitars with a catchy riff','driving live drums and open hi-hats','bouncy bass','upright rock and roll piano','hand claps','energetic, fun, uplifting']),
+ ('[Bridge]',17143,['only bass, soft hi-hat and clean guitar','laid back','low volume','calm']),
+ ('[Last chorus]',13714,['full band returns louder','guitar riff and piano together','tambourine and claps','exuberant, building to a finish']),
+ ('[Ending]\n{tight band ending}',8000,['final guitar chord hit','drum fill','clean ending'])],
+'E':[ # clássico: 120 BPM, compasso de 2 s
+ ('[Theme]',22000,['instrumental','playful light classical orchestra','120 BPM','pizzicato strings','bouncing bassoon and clarinet','staccato flute melody','triangle and woodblock ticks','witty, elegant and curious','natural concert hall recording','leaves room for a narrator','C major']),
+ ('[Break]\n{the orchestra stops, a timpani roll grows}',4000,['sudden stop','silence','growing timpani roll','rising string run','anticipation']),
+ ('[Tutti]\n{full orchestra enters at once}',24000,['grand joyful orchestral tutti in the style of a lively comic opera overture','galloping strings','bright trumpets and french horns','timpani and cymbal crashes','triumphant, festive, energetic']),
+ ('[Quiet variation]',16000,['only soft strings, harp and solo clarinet','gentle and sincere','low volume']),
+ ('[Finale]',14000,['full orchestra returns','fast strings and brass fanfare','accelerating excitement','building to a finish']),
+ ('[Ending]\n{two classic final chords}',8000,['tutti final chords','clean grand ending'])]}
+NEG=['vocals','singing','lyrics','spoken word','electronic','synthesizer','EDM','techno','808','drum machine','sidechain','corporate stock music','ukulele','whistling']
 H={'xi-api-key':os.environ.get('ELEVENLABS_API_KEY','ambiente'),'content-type':'application/json'}
 def saldo(): return json.load(urllib.request.urlopen(urllib.request.Request('https://api.elevenlabs.io/v1/user/subscription',headers=H),timeout=20))['character_count']
 if __name__=='__main__':
