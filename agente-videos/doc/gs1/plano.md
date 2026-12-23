@@ -89,7 +89,7 @@ A pergunta aparece no tempo da voz, com “valor” em destaque. A banda volta l
 **1:06 a 1:25, Os quatro ganhos** (`img/cena8b.jpg`)
 
 > Mais tempo: menos coisa pra digitar.
-> Cadastro completo, com nome, marca, foto e peso.
+> Mais detalhes, com nome, marca, foto e peso.
 > Menos erro: peso e medidas vêm direto de quem fabrica.
 > E código trocado? Você percebe antes da nota.
 
