@@ -5,8 +5,9 @@
   "descricao": "Pergunte sobre estoque, vendas e contas a pagar do jeito que você fala. A Ericka procura nos seus relatórios e responde.",
   "trilha": "lancamento",
   "voz": {
-    "motor": "elevenlabs_v4",
-    "voz": "Andre"
+    "motor": "eleven_v4",
+    "voz": "Marcos",
+    "id": "xHUwLsLfyqiYOIVTzLRW"
   },
   "falas": [
     {

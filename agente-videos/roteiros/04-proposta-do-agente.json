@@ -5,8 +5,9 @@
   "descricao": "Do código aprovado ao vídeo publicado, com o sim de uma pessoa em cada etapa.",
   "trilha": "tutorial",
   "voz": {
-    "motor": "elevenlabs_v4",
-    "voz": "Soraya"
+    "motor": "eleven_v4",
+    "voz": "Marcos",
+    "id": "xHUwLsLfyqiYOIVTzLRW"
   },
   "falas": [
     {

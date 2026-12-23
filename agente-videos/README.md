@@ -25,7 +25,8 @@ A proposta (`04`) usa trechos dos outros três: gere `01`, `02` e `03`, rode `./
 ## Onde fica cada coisa
 
 - `roteiros/`: título, descrição e falas de cada vídeo.
-- `voz/`: narração (ElevenLabs v4). Ao trocar uma fala, rode `python3 palavras.py`: ele mede o instante de cada palavra, e é isso que casa o clique com a voz.
+- `voz/`: narração gravada na ElevenLabs com vozes brasileiras nativas: **Fernanda** nos tutoriais, **Marcos** na proposta e no filme da Ericka. A voz de cada vídeo fica no campo `voz` do roteiro.
+- `voz.py`: grava a narração. `python3 voz.py grava 01` regrava as falas do roteiro 01. Depois rode `python3 palavras.py`: ele mede o instante de cada palavra, e é isso que casa o clique com a voz. Nomes que a voz erra, como Azure, ficam na tabela `PRONUNCIA` do `voz.py`: ela corrige a fala sem mudar a legenda.
 - `trilha/`: uma música por formato.
 - `clipes/`: cenas geradas no Higgsfield.
 - `base/`: marca, telas do sistema, cursor, câmera e efeitos.

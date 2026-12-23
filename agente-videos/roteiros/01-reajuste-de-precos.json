@@ -5,8 +5,9 @@
   "descricao": "Quatro passos para reajustar uma família inteira de produtos em uma única tela: filtrar, definir o reajuste, conferir e aplicar por filial, com data de vigência.",
   "trilha": "tutorial",
   "voz": {
-    "motor": "elevenlabs_v4",
-    "voz": "Soraya"
+    "motor": "eleven_v4",
+    "voz": "Fernanda",
+    "id": "KHmfNHtEjHhLK9eER20w"
   },
   "falas": [
     {

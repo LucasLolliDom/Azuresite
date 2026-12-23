@@ -13,7 +13,7 @@ async function abre(){const p=await nav.newPage({viewport:{width:1920,height:108
 const a=await abre(), meta=await a.p.evaluate('META'); fs.writeFileSync(path.join(B,id+'.json'),JSON.stringify(meta));
 if(folha!==undefined){ // folha de contato: confere o visual sem renderizar tudo
   const ts=folha.includes(',')||!folha.includes('x')?folha.split(',').map(Number):(()=>{const n=+folha.slice(1); return [...Array(n)].map((_,i)=>(i+.5)*meta.dur/n)})();
-  const d=path.join(B,'folha'); fs.rmSync(d,{recursive:true,force:true}); fs.mkdirSync(d,{recursive:true});
+  const d=path.join(B,'folha-'+id); fs.rmSync(d,{recursive:true,force:true}); fs.mkdirSync(d,{recursive:true});
   for(const [i,t] of ts.entries()) fs.writeFileSync(path.join(d,String(i).padStart(3,'0')+'.jpg'),await a.foto(Math.min(t,meta.dur-.01),88));
   const col=+arg('col',Math.min(4,ts.length)), lar=+arg('lar',Math.floor(2000/col)); spawnSync('ffmpeg',['-v','error','-y','-i',path.join(d,'%03d.jpg'),'-vf',`scale=${lar}:-1,tile=${col}x${Math.ceil(ts.length/col)}:padding=6:color=red`,'-frames:v','1',path.join(B,id+'-folha.png')],{stdio:'inherit'});
   console.log('duração',meta.dur,ts.map(t=>t.toFixed(1)).join(' ')); await nav.close(); srv.close(); process.exit()}
