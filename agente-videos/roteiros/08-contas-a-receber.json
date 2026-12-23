@@ -1,0 +1,64 @@
+{
+  "gerado": "node plano.mjs contas-a-receber",
+  "formato": "lancamento",
+  "ferramenta": "Contas a Receber",
+  "situacao": "plano, aguardando aprovação",
+  "titulo": "Novo Contas a Receber no Azure: tudo em um lugar só",
+  "descricao": "O Contas a Receber saiu do CMSys e ganhou uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar.",
+  "trilha": "gs1-jazz",
+  "voz": {
+    "motor": "eleven_v4",
+    "voz": "Fernanda",
+    "id": "KHmfNHtEjHhLK9eER20w"
+  },
+  "falas": [
+    {
+      "id": "r01",
+      "texto": "Quem falta pagar? O que vence hoje? Quanto ainda vai entrar?"
+    },
+    {
+      "id": "r02",
+      "texto": "No CMSys, cada tarefa ficava em uma tela: lançar, baixar e consultar."
+    },
+    {
+      "id": "r03",
+      "texto": "Agora é tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."
+    },
+    {
+      "id": "r04",
+      "texto": "Você abre e já vê o caminho: lançar, consultar ou acompanhar os boletos."
+    },
+    {
+      "id": "r05",
+      "texto": "Vai lançar? Escolha o cliente, e o limite de crédito dele aparece na hora."
+    },
+    {
+      "id": "r06",
+      "texto": "Divida em parcelas e, se quiser, já emita o boleto por ali mesmo."
+    },
+    {
+      "id": "r07",
+      "texto": "Na consulta, a cor avisa: vermelho está atrasado, azul-escuro vence hoje."
+    },
+    {
+      "id": "r08",
+      "texto": "Marque os títulos, e o total aparece embaixo."
+    },
+    {
+      "id": "r09",
+      "texto": "O cliente pagou? Clique em Receber. Juros, multa e desconto ficam na mesma linha."
+    },
+    {
+      "id": "r10",
+      "texto": "E o boleto pago no caixa entra em uma lista, pra você não esquecer a baixa no banco."
+    },
+    {
+      "id": "r11",
+      "texto": "Quem falta pagar, o que vence hoje e quanto vai entrar. Agora, tudo no mesmo lugar."
+    },
+    {
+      "id": "r12",
+      "texto": "Novo Contas a Receber, no Azure Sistemas."
+    }
+  ]
+}

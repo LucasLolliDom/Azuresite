@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 A=os.path.dirname(os.path.abspath(__file__)); MODELO='eleven_v4'
 FRASE='No Azure, isso leva quatro passos. Escolha a filial e a família, defina o reajuste, confira os preços e aplique. São setenta e um produtos de uma vez.'
 # Como dizer nomes que a voz erra (alfabeto fonético entre barras). Vale para todos os vídeos; a legenda não muda.
-PRONUNCIA={'Azure':'/aˈzuɾi/','Geder':'Géder','GS1':'gê ésse um','iMendes':'i Mêndes'}
+PRONUNCIA={'Azure':'/aˈzuɾi/','Geder':'Géder','GS1':'gê ésse um','iMendes':'i Mêndes','CMSys':'cê eme sis'}
 def diz(t): return re.sub(r'\b('+'|'.join(PRONUNCIA)+r')\b',lambda m:PRONUNCIA[m[0]],t)
 def fala(texto,voz,arq):
     corpo=json.dumps({'text':diz(texto),'model_id':MODELO,'language_code':'pt'}).encode()

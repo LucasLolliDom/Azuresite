@@ -1,0 +1,98 @@
+{
+ "id": "contas-a-receber",
+ "video": "08-contas-a-receber",
+ "formato": "lancamento",
+ "ferramenta": "Contas a Receber",
+ "situacao": "plano, aguardando aprovação",
+ "titulo": "Contas a Receber: o plano do vídeo",
+ "chamada": "Um vídeo de abertura em três partes. Começa com as três perguntas de todo dia, mostra a tela nova respondendo a cada uma e fecha com a marca. O recado é um só: o Contas a Receber saiu do CMSys e agora é um lugar só, fácil de entender.",
+ "abre": "c4",
+ "abreLegenda": "As imagens desta página são os quadros finais do vídeo, com dados fictícios. Depois da aprovação, só falta dar movimento e voz.",
+ "voz": {"motor": "eleven_v4", "voz": "Fernanda", "id": "KHmfNHtEjHhLK9eER20w"},
+ "trilha": "gs1-jazz",
+ "musica": "O jazz do vídeo da GS1",
+ "decidir": [
+  ["Eram mesmo três telas no CMSys?", "No menu do Azure há três opções: Lançamento, Baixa e Manutenção de títulos. Hoje as três abrem a tela nova. O servidor do CMSys não abriu daqui, então não vi a tela antiga: no vídeo ela é só um desenho cinza. Se você me mandar uma foto da tela antiga, eu uso a verdadeira."],
+  ["Como vocês falam “CMSys”?", "A voz precisa saber. Vou gravar “cê-eme-sis”, se você não disser outra coisa."],
+  ["Já está liberado para todos os clientes?", "Na empresa de demonstração está. Se for aos poucos, eu troco o final por “fale com o suporte para ativar”."],
+  ["O boleto no lançamento vale para todo mundo?", "A tela pede um banco de cobrança. Por isso a voz diz “se quiser”, e a descrição avisa que o banco precisa estar configurado."]
+ ],
+ "partes": [
+  {"titulo": "As três perguntas", "texto": "Fundo branco, letra grande, uma ideia por vez. As cores das barras são as mesmas da consulta do sistema e voltam até o fim.", "cenas": [
+   {"q": "c1", "titulo": "O que todo lojista quer saber", "falas": ["Quem falta pagar? O que vence hoje? Quanto ainda vai entrar?"], "respiro": 0.8,
+    "descricao": "Cada pergunta entra no tempo da voz e empurra a anterior, que clareia. A barra colorida cresce junto.",
+    "refs": [["TI7cNT5aSbE", 0, "Apple Support, What is two-factor authentication", "Uma pergunta no centro, respondida em seguida."]]},
+   {"q": "c2", "titulo": "Cada tarefa em uma tela", "falas": ["No CMSys, cada tarefa ficava em uma tela: lançar, baixar e consultar."], "respiro": 0.5,
+    "descricao": "O cursor pula de uma janela para a outra, e cada nome acende quando a voz fala. Sem criticar o sistema antigo.",
+    "refs": [["cpGUz4a8W1A", 0, "Notion, Notetaker", "Cursor grande, que conduz o olhar."]]},
+   {"q": "c3", "titulo": "A virada", "falas": ["Agora é tudo em um lugar só. Chegou o novo Contas a Receber, do Azure: mais fácil de usar e de entender."], "respiro": 1.6,
+    "descricao": "As três janelas deslizam, encaixam uma na outra e viram uma só. O branco dá lugar ao azul do site e a banda entra.",
+    "refs": [["t6z0Ea0GwSk", 0, "Claude, Salesforce in Claude", "A frase que entra palavra por palavra e termina na marca."]]}
+  ]},
+  {"titulo": "Como funciona", "texto": "A tela é a do sistema, sobre o azul do site. A câmera chega perto do que a voz está dizendo.", "cenas": [
+   {"q": "c4", "titulo": "Escolha e comece", "falas": ["Você abre e já vê o caminho: lançar, consultar ou acompanhar os boletos."], "respiro": 0.4,
+    "descricao": "Os quatro botões grandes do menu entram um a um. O cursor vai para Novo Lançamento.",
+    "refs": [["_jjSS0qGFbI", 16, "Claude, Getting started with connectors", "Janela solta sobre a cor da marca."]]},
+   {"q": "c5", "titulo": "O limite aparece na hora", "falas": ["Vai lançar? Escolha o cliente, e o limite de crédito dele aparece na hora."], "respiro": 0.4,
+    "descricao": "O cliente é escolhido e a câmera desce para o quadro do limite, que se preenche na palavra “limite”.",
+    "refs": [["_jjSS0qGFbI", 51, "Claude, Getting started with connectors", "Aproximação até o campo, com cursor natural."]]},
+   {"q": "c6", "titulo": "Parcelas e boleto", "falas": ["Divida em parcelas e, se quiser, já emita o boleto por ali mesmo."], "respiro": 0.5,
+    "descricao": "Um clique em Gerar Parcelas e as três linhas caem no lugar. Depois, a opção do boleto é marcada.",
+    "refs": [["h0nbsLqruF8", 49, "Notion, Database Syncs", "Dados que se encaixam nas linhas."]]},
+   {"q": "c7", "titulo": "A cor avisa", "falas": ["Na consulta, a cor avisa: vermelho está atrasado, azul-escuro vence hoje."], "respiro": 0.8,
+    "descricao": "As mesmas cores da abertura. As etiquetas aparecem na palavra certa e o resto da lista escurece um pouco.",
+    "refs": [["YewAJPawE7I", 47, "Claude, Introducing Whiteboards, Sheets, and Data", "Tudo fica no lugar e só a parte importante muda."]]},
+   {"q": "c8", "titulo": "O total embaixo", "falas": ["Marque os títulos, e o total aparece embaixo."], "respiro": 0.8,
+    "descricao": "Dois títulos são marcados e os números do total contam até o valor.",
+    "refs": [["cpGUz4a8W1A", 0, "Notion, Notetaker", "Aproximações curtas em cada clique."]]},
+   {"q": "c9", "titulo": "Receber", "falas": ["O cliente pagou? Clique em Receber. Juros, multa e desconto ficam na mesma linha."], "respiro": 0.5,
+    "descricao": "O botão Receber abre a tela com os dois títulos. Juros e multa são digitados e o saldo se atualiza.",
+    "refs": [["h0nbsLqruF8", 31, "Notion, Database Syncs", "O estado muda na tela, sem trocar de lugar."]]},
+   {"q": "c10", "titulo": "O boleto que foi pago no caixa", "falas": ["E o boleto pago no caixa entra em uma lista, pra você não esquecer a baixa no banco."], "respiro": 0.6,
+    "descricao": "A lista de boletos pendentes. Um deles é marcado e sai da lista.",
+    "refs": [["cpGUz4a8W1A", 0, "Notion, Notetaker", "Cursor grande e uma ação por vez."]]}
+  ]},
+  {"titulo": "As três respostas", "texto": "O vídeo volta ao começo: as mesmas perguntas, agora com número.", "cenas": [
+   {"q": "c11", "titulo": "Tudo no mesmo lugar", "falas": ["Quem falta pagar, o que vence hoje e quanto vai entrar. Agora, tudo no mesmo lugar."], "respiro": 1.0,
+    "descricao": "Cada resposta conta até o valor, no tempo da música. São os números da consulta mostrada antes.",
+    "refs": [["YewAJPawE7I", 47, "Claude, Introducing Whiteboards, Sheets, and Data", "Uma informação grande por vez."]]},
+   {"q": "c12", "titulo": "Fecho", "falas": ["Novo Contas a Receber, no Azure Sistemas."], "respiro": 3.6,
+    "descricao": "A mesma assinatura que você aprovou: ponto, símbolo e o nome letra por letra, com o logo todo preto. Embaixo, onde a tela fica no menu.",
+    "refs": [["t6z0Ea0GwSk", 0, "Claude, Salesforce in Claude", "A animação final do vídeo."]]}
+  ]}
+ ],
+ "tabelas": [
+  {"titulo": "O que veio do Contas a Pagar", "texto": "A Ajuda do Contas a Pagar tem oito vídeos. Usei os temas deles para escolher o que entra na abertura. Daqui eu vi os títulos e as capas, mas os vídeos não tocaram. O que ficou de fora pode virar passo a passo depois.",
+   "colunas": ["Vídeo do Contas a Pagar", "Neste vídeo", "Fica para um passo a passo"], "chave": "video", "linhas": [
+    ["Lançamento Básico", "O limite, as parcelas e o boleto", "Todos os campos, um por um"],
+    ["Lançamento Avançado", "Não entra", "Competência e dados para baixa futura"],
+    ["Consultando Títulos", "As cores e o total", "Filtros, colunas e Excel"],
+    ["Pagando, Cancelando e Reativando Títulos", "Receber, no lugar de Pagar", "Cancelar, reativar e estornar"],
+    ["Baixa com Cheque Próprio e de Terceiros", "Não entra", "Recebimento em cheque"],
+    ["Agrupamento, Controle de Boletos e Barra de Ferramentas", "Só a lista de boletos pagos no caixa", "Boleto recebido e boleto pendente"],
+    ["Rateio entre Centros de Custo", "Não entra", "O rateio"],
+    ["Permissões Avançadas", "Só o botão, no menu", "Quem pode fazer o quê"]]},
+  {"titulo": "O que o vídeo pode afirmar", "texto": "Conferi cada frase na tela da empresa de demonstração. Só olhei: nada foi gravado.",
+   "colunas": ["Confirmado na tela", "Fica de fora"], "linhas": [
+    ["As três opções do menu abrem o mesmo lugar", "“O financeiro saiu do CMSys”: os relatórios ainda abrem no antigo"],
+    ["O limite de crédito aparece ao escolher o cliente", "“Para todo cliente”: só aparece para quem tem esse controle ativo"],
+    ["Vermelho é atrasado, azul-escuro vence hoje", "“O sistema cobra sozinho”"],
+    ["Juros, multa e desconto ficam na linha do título", "“Juros calculados sozinhos”: não confirmei em todos os casos"],
+    ["O boleto pago no caixa entra na lista de pendentes", "“Baixa automática no banco”: a tela pede que você dê baixa no banco e depois marque"],
+    ["Mais fácil de usar e de entender", "Número de tempo ganho, porque não temos essa medida"]]}
+ ],
+ "youtube": {
+  "titulo": "Novo Contas a Receber no Azure: tudo em um lugar só",
+  "abre": ["O Contas a Receber saiu do CMSys e ganhou uma tela nova no Azure Sistemas. Agora você lança, consulta e recebe no mesmo lugar."],
+  "blocos": [
+   ["ONDE FICA", ["Menu Financeiro, opção Contas a Receber."]],
+   ["O QUE VOCÊ FAZ NA TELA NOVA", ["• Lança o título e vê o limite de crédito do cliente na hora.", "• Divide em parcelas e, se quiser, já emite o boleto.", "• Vê pela cor o que está atrasado e o que vence hoje.", "• Marca os títulos e confere o total embaixo.", "• Recebe com juros, multa e desconto na mesma linha.", "• Acompanha os boletos pagos no caixa que faltam baixar no banco."]]
+  ],
+  "capitulos": [["c1", "As três perguntas de todo dia"], ["c3", "O novo Contas a Receber"], ["c5", "Lançar: limite, parcelas e boleto"], ["c7", "Consultar: a cor avisa"], ["c9", "Receber: juros, multa e desconto"], ["c11", "Tudo no mesmo lugar"]],
+  "importante": "O limite de crédito aparece para clientes com esse controle ativo. Para emitir boleto, é preciso ter o banco de cobrança configurado. Os dados mostrados no vídeo são fictícios.",
+  "hashtags": "#ContasAReceber #Financeiro #AzureSistemas",
+  "tags": "contas a receber, azure sistemas, financeiro, títulos a receber, boleto, limite de crédito, baixa de títulos, erp para loja, sistema para loja, controle financeiro"
+ },
+ "capas": [["cartao", "Recomendada", "As três cores do sistema em um cartão, sobre uma cor lisa."], ["nome", "A mais limpa", "Só o nome, em branco."]],
+ "depois": ["Gravo a voz da Fernanda e meço cada palavra.", "Dou movimento a estas mesmas cenas, no tempo da voz e do jazz.", "Mando o vídeo pronto, com legenda e com os capítulos nos tempos certos.", "Nada vai para o YouTube sem o seu ok."]
+}

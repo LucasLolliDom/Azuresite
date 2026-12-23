@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Capas Contas a Receber</title>
+<link rel="stylesheet" href="../base/base.css"><style>
+.capa{position:absolute;inset:0;display:none;overflow:hidden}
+/* cartao: cor lisa e a consulta do sistema cortada na borda */
+#cartao{background:#1450d6}
+#cartao .c{position:absolute;left:150px;top:150px;width:1620px;height:1100px;border-radius:60px;background:#fff;box-shadow:0 40px 90px rgba(4,16,60,.35)}
+#cartao h1{position:absolute;left:92px;top:84px;font:600 186px/1 "Funnel Sans";letter-spacing:-.05em;color:#1d1d1f;white-space:nowrap}
+#cartao .l{position:absolute;left:92px;right:92px;height:208px;border-top:3px solid #e6e8ee;display:flex;align-items:center;font:500 116px "Funnel Sans";letter-spacing:-.04em;padding-left:76px;color:#1d1d1f}
+#cartao .l:before{content:"";position:absolute;left:0;top:38px;bottom:38px;width:28px;border-radius:14px;background:var(--c)}
+#nome{background:#fff}#nome h1{font:600 236px/1 "Funnel Sans";letter-spacing:-.05em;color:#000;white-space:nowrap}
+</style></head><body><div id="palco">
+<div class="capa" id="cartao"><div class="c"><h1>Contas a Receber</h1><div class="l" style="top:324px;--c:#e5383b">Atrasado</div><div class="l" style="top:532px;--c:#45496b">Vence hoje</div><div class="l" style="top:740px;--c:#008ac8">Em aberto</div></div></div>
+<div class="capa centro" id="nome"><h1>Contas a Receber</h1></div>
+</div><script>const v=location.hash.slice(1)||'cartao'; document.getElementById(v).style.display=v==='nome'?'flex':'block'</script></body></html>

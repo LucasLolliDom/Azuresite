@@ -1,0 +1,78 @@
+---
+name: video-modulo
+description: Cria o plano e, depois de aprovado, o vídeo de um módulo ou novidade do Azure Sistemas para o lojista, com roteiro, cenas, título, descrição e capa do YouTube. Use quando pedirem um vídeo de abertura, lançamento, passo a passo ou novidade de uma tela do Azure.
+---
+
+# Vídeo de um módulo do Azure
+
+Entrada: a tarefa e o que queremos entregar ao lojista. Saída: primeiro o plano; o vídeo só depois do ok. Tudo em `agente-videos/`. Responda em português do Brasil.
+
+## 1. Entender
+
+Tire do pedido: módulo, o que mudou, o ganho do lojista, formato, com o que se parece, o que não falar. O que faltar vira item de `decidir` no plano, com um padrão já escolhido. Só pare para perguntar se não der para começar.
+
+Formatos: **novidade** (até 30 s, sem voz), **passo a passo** (1 a 2 min, modelo `videos/01`), **lançamento** (cerca de 1 min, modelos `videos/07` e `videos/08`).
+
+## 2. Olhar a tela
+
+```bash
+AZURE_EMPRESA=.. AZURE_USUARIO=.. AZURE_SENHA=.. node olha.mjs PASTA /Rota foto:menu "clica:Texto" foto:tela
+```
+
+- PASTA fica fora do projeto. Leia os `.txt`; abra só as imagens que vai redesenhar.
+- Só olhar. Nunca salvar, baixar, cancelar ou enviar nada no sistema.
+- A senha vem do pedido ou do ambiente. Não escreva em arquivo do projeto, página, commit ou resposta. Apague as fotos e o que tiver sessão ao terminar.
+- Foto real nunca é publicada: a tela é redesenhada em HTML com dados fictícios.
+- Só entra na voz o que foi visto na tela. O resto vai para "fica de fora".
+
+## 3. Plano
+
+1. Copie `planos/contas-a-receber.json` para `planos/ID.json` e troque o conteúdo. `prefixo` são as letras das falas (`r` já está em uso: escolha outra que não exista em `voz/`).
+2. Desenhe `videos/NN-ID.html` copiando a estrutura do 08: uma `<div class="cena" id="c1">` por cena, **já no quadro final**. Telas com `base/modulo.js`. Nada de linha do tempo ainda.
+3. Copie `capas/contas-a-receber.html` para `capas/ID.html`.
+4. `node plano.mjs ID` gera tudo e avisa o que estiver errado (capítulo curto, título longo, cena sem desenho).
+5. Confira uma vez, em uma folha só: `montage build/plano-ID/img/c*.jpg -tile 3x -geometry 820x+8+8 folha.jpg`.
+6. Publique `build/plano-ID/` como página privada e **pare**. Peça a aprovação do plano.
+
+Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respondendo, fecha voltando à dúvida e à marca. Uma ideia por cena, frase curta, 900 letras no máximo para um lançamento.
+
+## 4. Vídeo, só depois do ok
+
+1. `python3 voz.py grava NN`, depois `python3 palavras.py` (tempo de cada palavra).
+2. Escreva a linha do tempo no fim do HTML e termine com `pronto(duração)`. Marque tudo por `quando(fala, palavra)`, nunca por número solto.
+3. `node render.mjs NN-ID --folha 1,5,9 --col 3` para conferir. Depois `node render.mjs NN-ID` em segundo plano e `python3 som.py NN-ID`.
+4. Mudança pequena: `python3 remenda.py NN-ID DE ATE` refaz só o trecho; depois `som.py`.
+5. `node plano.mjs ID` de novo: troca os tempos previstos pelos reais.
+6. Mande o vídeo e pare. YouTube e e-mail só com pedido.
+
+## Peças prontas (não precisa ler os arquivos)
+
+| Peça | Uso |
+|---|---|
+| `fala(id,t)` | agenda a fala e devolve quando ela acaba; `quando(id,'palavra',n)` dá o instante da palavra |
+| `cena('#c1',de,ate)` | liga e desliga a cena |
+| `entra(el,t)`, `some(el,t)` | texto palavra por palavra; saída |
+| `digita(el,txt,t)`, `conta(el,a,b,t,d)`, `troca(el,txt,t)` | digitação, número que conta, troca de texto |
+| `new Camera(el,raiz)` | `.ja(alvo,{z})`, `.vai(alvo,{z,cx,cy},t,d)` |
+| `new Cursor(raiz)` | `.em(x,y,t)`, `.vai(alvo,t,d)`, `.clica(t,alvo)` |
+| `som(nome,t,vol)` | clique, tecla, pop, sucesso |
+| `new Azul('#c4')` | fundo azul do site: `.respira(t,d)`, `.onda(t)` |
+| `new Assina(raiz,{cor,tinta}).toca(t)`, `frase(raiz,linhas)` | fecho com o logo letra por letra |
+| `Md.janela, campo, caixa, faixa, grade, bt, anel` | telas dos módulos novos, em `base/modulo.js` |
+
+## Regras da casa
+
+- Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs. Música: jazz que já temos (`trilha/gs1-jazz.mp3`), com os bips.
+- Voz bem acima da música. Nada de trilha "techzinha".
+- Serve para qualquer loja: nada que puxe para um ramo. Clientes, valores e bancos sempre de exemplo.
+- Fecho com o logo todo preto. Nada impositivo ("cadastro completo") e nada que não dê para provar (tempo ganho, "automático").
+- Dado tributário na tela: aviso simples de contador ou iMendes.
+- Capa: cor lisa e um cartão, ou só o nome. Letra grande, sem rosto e sem seta.
+- O repositório é público. Vídeo não listado, detalhe interno e dado de cliente ficam em `build/`, que não sobe.
+
+## Gastar pouco
+
+- O plano já desenha os quadros finais: o vídeo só anima.
+- Leia texto antes de imagem, e uma folha antes de quadro por quadro.
+- Reaproveite peça pronta. Se criar uma que sirva para outros módulos, ponha em `base/modulo.js`.
+- Renderize o vídeo inteiro uma vez. O resto é remendo.

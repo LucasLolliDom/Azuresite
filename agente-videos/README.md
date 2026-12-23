@@ -20,6 +20,24 @@ A integração GS1 tem dois vídeos, com as mesmas informações:
 - **06, GS1 passo a passo**: tutorial no formato do vídeo 01, 2min03. Explica o que é a GS1 e depois mostra os quatro passos na tela. Aguardando aprovação.
 - **07, GS1 para qualquer loja**: o vídeo 05 sem a pilha de materiais e com embalagens neutras no lugar dos produtos, para não puxar para nenhum ramo, 1min36. Mesma voz e mesma música, sem gasto novo. Aguardando aprovação.
 
+- **08, Novo Contas a Receber**: lançamento, 1min13 previsto. O plano está em `doc/contas-a-receber/plano.md`, com os quadros finais de todas as cenas. Aguardando aprovação; o vídeo ainda não foi gerado.
+
+## Pedir um vídeo novo
+
+O agente está em `.claude/skills/video-modulo/SKILL.md`. No Claude Code, escreva `/video-modulo` e o pedido:
+
+```
+Módulo: nome e onde fica no menu
+O que mudou: antes era assim, agora é assim
+O que o lojista ganha: em uma ou duas frases
+Formato: lançamento, passo a passo ou novidade
+Parecido com: um vídeo nosso ou do canal
+Não falar: o que evitar
+Liberado para: todos ou alguns clientes
+```
+
+Ele olha a tela sem gravar nada (`olha.mjs`), monta o plano em `planos/ID.json` e gera a página com cenas, tempos, referências, título, descrição e capa (`node plano.mjs ID`). O vídeo só é feito depois da aprovação, em cima dos mesmos quadros.
+
 ## Os três formatos
 
 | Formato | Quando usar | Duração | Voz | Modelo |
