@@ -59,7 +59,7 @@ class Fecho{
     const d=this.el=document.createElement('div'); Object.assign(d.style,{position:'absolute',inset:0,color:'#1d1d1f',willChange:'transform'}); $(raiz).append(d);
     const f=`font:500 ${corpo}px/1 'Funnel Sans';letter-spacing:-.045em;white-space:nowrap;position:absolute`, k=this.k=.8, cy=524, y1=462, y2=600;
     d.innerHTML=`<div class="l1" style="${f};left:0;right:0;text-align:center;top:${y1-corpo/2}px">${linha}</div><div class="no" style="${f};left:0;top:0">${antes}</div>
-      <div class="nome" style="position:absolute;left:0;top:0;display:flex;align-items:center;gap:26px;white-space:nowrap;transform-origin:0 0;color:${tinta}"><span class="lg" style="display:flex">${marca(w)}</span><span class="ex" style="font:400 120px/1 'Funnel Sans';letter-spacing:-.05em">${extra}</span></div>
+      <div class="nome" style="position:absolute;left:0;top:0;display:flex;align-items:center;gap:${extra?26:0}px;white-space:nowrap;transform-origin:0 0;color:${tinta}"><span class="lg" style="display:flex">${marca(w)}</span><span class="ex" style="font:400 120px/1 'Funnel Sans';letter-spacing:-.05em">${extra}</span></div>
       <div class="onde" style="position:absolute;left:0;right:0;top:${cy+150}px;text-align:center;font:500 44px Inter;letter-spacing:-.03em;color:#7b808c">${onde}</div>`;
     const no=$('.no',d), n=$('.nome',d), vao=corpo*.27, W=no.offsetWidth+vao+n.offsetWidth*k, x0=960-W/2;
     const t=document.createElement('span'); t.style.cssText='display:inline-block;width:0;height:0'; no.append(t); const r=(t.offsetTop-corpo/2)/corpo; t.remove(); // linha de base: "no" assenta junto do nome

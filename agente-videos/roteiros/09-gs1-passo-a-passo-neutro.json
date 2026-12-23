@@ -1,0 +1,103 @@
+{
+  "formato": "passo-a-passo",
+  "ferramenta": "Integração GS1",
+  "titulo": "Como cadastrar produtos com a GS1 no Azure",
+  "descricao": "O que é a GS1 e, em quatro passos, como trazer para o cadastro os dados que o próprio fabricante informou: abrir, buscar, comparar e salvar.",
+  "trilha": "gs1-jazz-guia",
+  "voz": {
+    "motor": "eleven_v4",
+    "voz": "Fernanda",
+    "id": "KHmfNHtEjHhLK9eER20w"
+  },
+  "falas": [
+    {
+      "id": "h01",
+      "texto": "Ainda cadastra produto digitando campo por campo?"
+    },
+    {
+      "id": "h02",
+      "texto": "No Azure, você digita o código de barras, e os dados do fabricante vêm da GS1."
+    },
+    {
+      "id": "h03",
+      "texto": "Mas o que é a GS1? É a organização, sem fins lucrativos, que cuida do código de barras no mundo inteiro."
+    },
+    {
+      "id": "n04",
+      "texto": "Cada produto tem um número só dele. O mesmo produto, em outro tamanho, já tem outro número."
+    },
+    {
+      "id": "h05",
+      "texto": "E quem preenche a ficha desse número é o próprio fabricante: nome, marca, foto, peso e medidas."
+    },
+    {
+      "id": "h06",
+      "texto": "É essa ficha que o Azure busca pra você. Veja como fazer, em quatro passos."
+    },
+    {
+      "id": "h07",
+      "texto": "Primeiro, abra o menu Estoque, e entre em Cadastro de Produtos. Depois, escolha o produto que você quer completar."
+    },
+    {
+      "id": "h08",
+      "texto": "Segundo: digite o código de barras, e clique em Buscar na GS1."
+    },
+    {
+      "id": "h09",
+      "texto": "Terceiro, compare. De um lado, o que está no seu cadastro. Do outro, o que o fabricante informou."
+    },
+    {
+      "id": "h10",
+      "texto": "Os campos vazios já vêm marcados. Nos outros, quem decide é você."
+    },
+    {
+      "id": "h11",
+      "texto": "E o que o fabricante não informou, o sistema avisa."
+    },
+    {
+      "id": "h12",
+      "texto": "Clique em Aplicar. Os dados vão para a tela, mas nada foi gravado ainda."
+    },
+    {
+      "id": "h13",
+      "texto": "Para dados tributários, recomendamos um contador ou o iMendes."
+    },
+    {
+      "id": "h14",
+      "texto": "Por último, confira tudo, e clique em Salvar Dados Gerais."
+    },
+    {
+      "id": "h15",
+      "texto": "Pronto. Oito campos preenchidos de uma vez, com a foto do produto."
+    },
+    {
+      "id": "h16",
+      "texto": "Produto novo? O caminho é o mesmo: digite o código, busque na GS1, e aplique."
+    },
+    {
+      "id": "n10",
+      "texto": "E o que a GS1 gera de valor pra você?"
+    },
+    {
+      "id": "g10a",
+      "texto": "Mais tempo: menos coisa pra digitar."
+    },
+    {
+      "id": "g10b",
+      "texto": "Mais detalhes, com nome, marca, foto e peso."
+    },
+    {
+      "id": "g10c",
+      "texto": "Menos erro: peso e medidas vêm direto de quem fabrica."
+    },
+    {
+      "id": "g10d",
+      "texto": "E código trocado? Você percebe antes da nota."
+    },
+    {
+      "id": "h17",
+      "texto": "Digitar. Buscar. Conferir. Salvar. Simples assim, no Azure."
+    }
+  ],
+  "nota": "Vídeo 06 em versão neutra: embalagens sem ramo, sem falar em lojista, sem efeitos sonoros e com o fecho padrão."
+}

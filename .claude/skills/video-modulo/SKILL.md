@@ -66,6 +66,7 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 ## Regras da casa
 
 - Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs.
+- Produto neutro: use `tresd/produtos/g-*.webp` e "Produto Exemplo". Nada de tinta, cimento ou outro ramo, e nada de chamar quem assiste de "lojista": diga "você".
 - Som: só voz e música. **Nenhum efeito sonoro** (whoosh, pop, clique, bip): `pronto(…,{efeitos:false})`.
 - Voz bem acima da música. Nada de trilha "techzinha".
 - Serve para qualquer loja: nada que puxe para um ramo. Clientes, valores e bancos sempre de exemplo.
