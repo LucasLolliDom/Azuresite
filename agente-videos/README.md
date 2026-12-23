@@ -18,7 +18,7 @@ A integração GS1 tem dois vídeos, com as mesmas informações:
 
 - **05, Integração GS1**: lançamento, 1min36. O plano está em `doc/gs1/plano.md`.
 - **06, GS1 passo a passo**: tutorial no formato do vídeo 01, 2min03. Explica o que é a GS1 e depois mostra os quatro passos na tela. Aguardando aprovação.
-- **07, GS1 para qualquer loja**: o vídeo 05 sem a pilha de materiais e com produtos de vários ramos (autopeças, maquiagem, tinta), 1min36. Mesma voz e mesma música, sem gasto novo. Aguardando aprovação.
+- **07, GS1 para qualquer loja**: o vídeo 05 sem a pilha de materiais e com embalagens neutras no lugar dos produtos, para não puxar para nenhum ramo, 1min36. Mesma voz e mesma música, sem gasto novo. Aguardando aprovação.
 
 ## Os três formatos
 

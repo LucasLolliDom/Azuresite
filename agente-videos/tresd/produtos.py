@@ -1,10 +1,10 @@
 """Retrato de cada produto da serra, em fundo transparente (a sombra é do vídeo), para a abertura, a ficha e a comparação do vídeo 05.
-As peças de autopeças e maquiagem, do vídeo 07, vêm de pecas.py.
+As embalagens neutras do vídeo 07 vêm de genericos.py (g-caixa,g-larga,g-frasco,g-pote,g-cilindro,g-pacote); as de autopeças e maquiagem, de pecas.py.
 Uso: python produtos.py SAIDA lata,saco,tijolo,tubo,bloco,vergalhao,pneu,oleo,bateria,batom,base,paleta [amostras]"""
 import sys,os
 AQ=os.path.dirname(os.path.abspath(__file__)); sai,nomes,am=sys.argv[1],sys.argv[2].split(','),int((sys.argv+['24'])[3]); sys.argv=['materiais.py',sai]
 fonte=open(AQ+'/materiais.py').read().split('# ---------- montagem')[0].replace('os.path.abspath(__file__)',repr(AQ+'/materiais.py')); exec(fonte)
-exec(open(AQ+'/pecas.py').read())
+exec(open(AQ+'/pecas.py').read()); exec(open(AQ+'/genericos.py').read())
 FRENTE=mat('saco frente','',img=AQ+'/saco-frente.png',rug=.62,ruido=14,relevo=.35)
 def ob(me,loc=(0,0,0),rot=(0,0,0),filhos=()):
     o=bpy.data.objects.new(me.name,me); S.collection.objects.link(o); o.location=loc; o.rotation_euler=[math.radians(r) for r in rot]
@@ -12,6 +12,7 @@ def ob(me,loc=(0,0,0),rot=(0,0,0),filhos=()):
     return o
 def monta(n):
     """devolve (centro do olhar, altura do quadro em metros)"""
+    if n in GEN: a,fs,g,alvo,alt=GEN[n]; ob(a,rot=(0,0,g),filhos=fs); return alvo,alt
     if n=='lata': ob(CORPO,rot=(0,0,192),filhos=(FAIXA,)); return (0,0,.18),.50
     if n=='saco':
         s=SAC.copy(); u=s.uv_layers.active; s.materials.clear(); s.materials.append(FRENTE)

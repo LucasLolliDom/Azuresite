@@ -29,3 +29,5 @@ def carton(nome,fundo,fita,etq,tinta,cod):
         d.polygon([(x+45,560),(x+90,620),(x+62,620),(x+62,716),(x+28,716),(x+28,620),(x,620)],fill=tinta if fundo!='#1450d6' else '#fff')
     im.save(f'{A}/{nome}.png')
 carton('caixa-parda','#b98a58','#a97b4b','#fff','#5b3d1f','7891234567123'); carton('caixa-branca','#e9edf4',None,'#fff','#1450d6','7891234567246'); carton('caixa-azul','#1450d6',None,'#fff','#12235c','7891234567369')
+# etiqueta neutra: só dois traços no lugar do texto e o código de barras
+im,d=nova(1000,620,'#ffffff'); d.rounded_rectangle((80,76,620,112),18,fill='#c3ccda'); d.rounded_rectangle((80,140,430,170),15,fill='#dde3ec'); barras(d,80,250,840,290,'#ffffff'); im.save(A+'/etiqueta.png')
