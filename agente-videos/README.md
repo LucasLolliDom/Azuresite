@@ -37,7 +37,8 @@ A integração GS1 tem dois vídeos, com as mesmas informações:
 - `clipes/`: cenas filmadas e quadros em 3D já prontos (`serra.webm`, com fundo transparente).
 - `tresd/`: a pilha de materiais em 3D, feita no Blender, sem crédito. Para mudar: `pip install bpy`, edite e rode `python tresd/materiais.py SAIDA --de 1 --ate 96 --escala 75`. São uns 25 minutos sem placa de vídeo.
 - `base/`: marca, telas do sistema, cursor, câmera e efeitos. O `assina.js` é a assinatura animada (frase, ponto, símbolo e nome letra por letra) e serve para qualquer vídeo.
-- `doc/`: imagem do fluxo.
+- `capas/`: capas do YouTube. `node capa.mjs gs1 cartao nome barras` gera as três opções em `build/`.
+- `doc/`: imagem do fluxo, plano da GS1 e o texto do YouTube (`doc/gs1/youtube.md`).
 
 ## Regras
 

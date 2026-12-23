@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Capas GS1</title>
+<link rel="stylesheet" href="../base/base.css"><style>
+.capa{position:absolute;inset:0;display:none;overflow:hidden}
+/* cartao: uma cor lisa e a tela do produto cortada na borda */
+#cartao{background:#c5d9f6}
+#cartao .fundo{position:absolute;left:0;top:0;color:#cbddf7}
+#cartao .c{position:absolute;left:150px;top:190px;width:1620px;height:1100px;border-radius:60px;background:#fff;box-shadow:0 40px 90px rgba(20,50,110,.16)}
+#cartao .campo{position:absolute;left:84px;right:84px;top:84px;height:236px;border-radius:44px;box-shadow:inset 0 0 0 4px #dfe3ea;display:flex;align-items:center;padding:0 28px 0 52px;justify-content:space-between}
+#cartao .bt{height:180px;border-radius:32px;background:#1450d6;color:#fff;font:600 84px/180px "Funnel Sans";letter-spacing:-.03em;padding:0 60px;white-space:nowrap}
+#cartao .l{position:absolute;left:96px;right:96px;height:132px;border-bottom:3px solid #eceef2;display:flex;align-items:center;gap:36px;font:500 76px "Funnel Sans";letter-spacing:-.03em}
+#cartao .l b{width:76px;height:76px;border-radius:50%;background:#1450d6;color:#fff;display:grid;place-items:center;font-size:46px}#cartao .l svg{stroke-width:3}#cartao .l:last-child{border:0}
+/* nome: branco, só o nome no centro */
+#nome{background:#fff}#nome h1{font:600 232px/1 "Funnel Sans";letter-spacing:-.05em;color:#000;white-space:nowrap}
+/* barras: a frase e o código de barras subindo da base */
+#barras{background:#fff}#barras h1{position:absolute;left:120px;top:110px;font:600 184px/1.02 "Funnel Sans";letter-spacing:-.045em;color:#000}
+#barras i{position:absolute;bottom:0;background:#1450d6}#barras .marca{position:absolute;left:126px;top:546px;color:#000}
+</style></head><body><div id="palco">
+<div class="capa" id="cartao"><div class="fundo"></div><div class="c"><div class="campo"><span id="cb"></span><span class="bt">Buscar na GS1</span></div><div id="ls"></div></div></div>
+<div class="capa centro" id="nome"><h1>Integração GS1</h1></div>
+<div class="capa" id="barras"><h1>Integração<br>GS1</h1></div>
+</div><script src="../base/gsap.min.js"></script><script src="../base/CustomEase.min.js"></script><script src="../base/icones.js"></script><script src="../base/kit.js"></script><script src="../base/azul.js"></script><script>
+const COD='7891234567895', v=location.hash.slice(1)||'cartao'; $('#'+v).style.display=v==='nome'?'flex':'block';
+$('#cartao .fundo').innerHTML=barrasSvg(COD,1995,1080); $('#cb').innerHTML=barrasSvg(COD,570,136);
+$('#ls').innerHTML=['Nome','Marca','Foto','Peso'].map((n,i)=>`<div class="l" style="top:${342+i*134}px"><b>${ic('check')}</b>${n}</div>`).join('');
+{const B=ean13(COD), m=1920/95, h=x=>90+870*Math.pow(x,2.1); $('#barras').insertAdjacentHTML('beforeend',B.map(([x,n])=>`<i style="left:${x*m}px;width:${n*m-1}px;height:${h((x+n/2)/95)}px"></i>`).join('')+marca(470))}
+</script></body></html>
