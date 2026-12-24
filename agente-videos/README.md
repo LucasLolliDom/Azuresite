@@ -21,7 +21,7 @@ A integração GS1 tem dois vídeos, com as mesmas informações:
 - **07, GS1 para qualquer loja**: o vídeo 05 sem a pilha de materiais e com embalagens neutras no lugar dos produtos, para não puxar para nenhum ramo, 1min36. Mesma voz e mesma música, sem gasto novo. Aguardando aprovação.
 
 - **08, Novo Contas a Receber**: lançamento, 1min14. Texto no branco, o sistema ocupando a tela inteira, só voz e música, e o fecho padrão novo (a frase vira o nome). Música `receber-jazz-quente`, feita para ele. Plano em `doc/contas-a-receber/plano.md`. Aprovado em 23/12/2026.
-- **09, GS1 passo a passo, versão neutra**: o vídeo 06 com embalagens sem ramo, sem falar em lojista, só voz e música, e com o fecho padrão, 2min04. Duas frases regravadas (`n04` e `n10`); o resto da voz e o jazz são os mesmos. Aguardando aprovação.
+- **09, GS1 passo a passo, versão neutra**: o vídeo 06 com embalagens sem ramo, sem falar em lojista, só voz e música, e com o fecho padrão, 2min04. Duas frases regravadas (`n04` e `n10`); o resto da voz e o jazz são os mesmos. Aprovado em 24/12/2026. Substitui o 06, que tem uma falha no campo "Mais detalhes" perto de 1:48.
 
 ## Pedir um vídeo novo
 

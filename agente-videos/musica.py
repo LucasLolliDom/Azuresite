@@ -1,5 +1,5 @@
 """Compõe trilhas originais na ElevenLabs, com as partes nos tempos do roteiro. Uso: python3 musica.py C build/musica/C   (--saldo mostra o uso do plano)
-Gasta créditos do plano da ElevenLabs, cerca de 1.300 por trilha. A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica. F: swing com clarinete e violino, recusada por ser aguda. G: samba-jazz, com flauta. H: jazz quente de piano, sax tenor e trombone.
+Gasta créditos do plano da ElevenLabs, até 2.800 por trilha de 75 s (o contador da ElevenLabs atrasa: confira com --saldo no dia seguinte). A e B: primeiras versões, eletrônicas, recusadas. C: jazz. D: rock. E: clássica. F: swing com clarinete e violino, recusada por ser aguda. G: samba-jazz, com flauta. H: jazz quente de piano, sax tenor e trombone.
 Melodia sempre no grave ou no médio: nada de violino, flauta ou clarinete na frente (lista AGUDO).
 Cada vídeo tem a sua música: copie a mais próxima, troque instrumentos, tom e melodia, e acerte as durações pelos tempos da voz.
 Depois rode bips.py, que põe os bips do leitor (tirados da A) e fecha o volume."""
