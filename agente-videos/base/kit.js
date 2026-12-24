@@ -1,4 +1,4 @@
-/* Kit dos vídeos: linha do tempo única, câmera, cursor, sons e sincronia com a voz.
+/* Kit dos vídeos: linha do tempo única, câmera, cursor e sincronia com a voz.
    Tudo é função do tempo: seek(t) sempre desenha o mesmo quadro. */
 gsap.registerPlugin(CustomEase);
 CustomEase.create('sai','.16,1,.3,1');        // entrada viva, chegada macia (cartões, textos)
@@ -7,12 +7,12 @@ CustomEase.create('mola','M0,0 C0.18,0.72 0.32,1.03 0.52,1.024 0.7,1.018 0.82,1 
 gsap.defaults({ease:'sai',duration:.7,overwrite:false});
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const tl=gsap.timeline({paused:true});
-const SONS=[], FALAS=[], CLIPES=[];
+const FALAS=[], CLIPES=[];
 const ic=(n,st='')=>`<svg class="i" viewBox="0 0 24 24" style="${st}">${ICONES[n]||''}</svg>`;
 const MARCA='<path d="M243 0H159L4 133H70L102 103H158L134 73L171 38L172 133H243V0Z"/><path d="M269 0V32H346L269 103V133H429V105H342L429 27V0H269Z"/><path d="M453 1V102L464 112L484 122L508 129L540 133L583 132L629 122L653 110L660 103L661 30H734L756 36L761 41V45L749 53L708 56L709 88L762 133H842L779 77L795 74L809 68L820 59L828 43L826 21L816 9L807 4L792 0H599L596 93L574 102L544 104L531 101L512 91L513 0H453Z"/><path d="M876 8L871 17L868 31L870 132L1019 133V106H948L939 104L940 76L1019 75V47L940 48L939 24H1019V0H889L876 8Z"/>';
 const marca=(w,st='')=>`<svg class="marca" viewBox="0 0 1024 134" style="width:${w}px;${st}">${MARCA}</svg>`;
 const brl=(n,c=2)=>n.toLocaleString('pt-BR',{minimumFractionDigits:c,maximumFractionDigits:c});
-const som=(n,t,v=1)=>SONS.push({n,t:+t.toFixed(3),v});
+const som=()=>{}; /* regra da casa: só voz e música. Os vídeos antigos ainda chamam som(), e nada acontece */
 
 /* Fala: agenda um trecho da narração. quando() devolve o instante exato em que uma palavra é dita. */
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
@@ -60,7 +60,7 @@ function troca(el,txt,t){el=typeof el==='string'?$(el):el; const a=el._u??el.tex
 /* Trecho filmado: quadros já extraídos, mostrados na cadência certa */
 function clipe(el,nome,t0,{de=0,passo=2,fps=60}={}){el=typeof el==='string'?$(el):el; const n=QUADROS[nome]; CLIPES.push(t=>{const k=Math.max(0,Math.min(n-1,Math.round(de*24)+Math.floor(Math.max(0,t-t0)*fps/passo+1e-6))); const vis=t>=t0-.5&&t<=t0+20; if(!vis) return; const src=`../build/clipes/${nome}/${String(k+1).padStart(4,'0')}.jpg`; if(el.dataset.s!==src){el.dataset.s=src; el.src=src; return el.decode()}})}
 
-/* Fim: publica o que o renderizador precisa. efeitos:false deixa só voz e música: é a regra dos vídeos novos */
-function pronto(dur,extra={}){window.DUR=dur; window.META={dur,sons:extra.efeitos===false?[]:SONS,falas:FALAS.map(({p,...f})=>({...f,p})),...extra}; tl.set({}, {}, dur);
+/* Fim: publica o que o renderizador precisa */
+function pronto(dur,extra={}){window.DUR=dur; window.META={dur,falas:FALAS.map(({p,...f})=>({...f,p})),...extra}; tl.set({}, {}, dur);
   window.seek=async t=>{tl.time(t,false); await Promise.all(CLIPES.map(f=>f(t)))};
   document.fonts.ready.then(async()=>{await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode().catch(()=>{}))); await seek(0); window.OK=true; if(location.hash==='#ver'){tl.play()}})}

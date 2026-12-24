@@ -21,7 +21,7 @@ COMO USAR
 3. Compare o que está no seu cadastro com o que o fabricante informou.
 4. Marque o que quer levar, confira e salve.
 
-O QUE A GS1 GERA DE VALOR PRA VOCÊ, LOJISTA
+O QUE A GS1 GERA DE VALOR PRA VOCÊ
 • Mais tempo: menos coisa pra digitar.
 • Mais detalhes: nome, marca, foto e peso.
 • Menos erro: peso e medidas vêm direto de quem fabrica.

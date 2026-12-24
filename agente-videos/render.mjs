@@ -1,5 +1,5 @@
 /* Uso: node render.mjs 01-reajuste-de-precos [--fps 60] [--folha t1,t2,...] [--de 0 --ate 10]
-   Abre o HTML do vídeo, pede cada quadro a seek(t) e entrega ao ffmpeg. Depois som.py junta voz, trilha e efeitos. */
+   Abre o HTML do vídeo, pede cada quadro a seek(t) e entrega ao ffmpeg. Depois som.py junta voz e música. */
 import {createRequire} from 'module'; import http from 'http'; import fs from 'fs'; import path from 'path'; import {spawn,spawnSync} from 'child_process'; import {fileURLToPath} from 'url'; import os from 'os';
 const require=createRequire(import.meta.url), {chromium}=require('playwright');
 const aqui=path.dirname(fileURLToPath(import.meta.url)), arg=(n,d)=>{const i=process.argv.indexOf('--'+n); return i<0?d:process.argv[i+1]};

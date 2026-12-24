@@ -39,7 +39,7 @@
 #to{position:absolute;left:1290px;top:128px;width:560px;border-radius:10px;background:#47a447;color:#fff;padding:24px 28px 26px 84px;font:400 25px/1.35 "Open Sans",Inter;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}#to b{display:block;font-size:28px;margin-bottom:4px}#to .i{position:absolute;left:26px;top:28px;width:38px;height:38px}
 /* aviso discreto */
 #av{position:absolute;left:0;top:872px;width:1920px;height:210px;background:#070b16;display:grid;place-content:center;text-align:center;color:#fff}#av b{display:block;font:500 58px/1.2 "Funnel Sans";letter-spacing:-.035em}#av span{display:block;margin-top:16px;font:500 26px/1.3 Inter;letter-spacing:-.015em;color:#aeb9d6}
-/* o valor para o lojista */
+/* o valor para a loja */
 #q8{top:270px;color:#fafafa;font-size:162px;line-height:1.1}.mk{position:relative;display:inline-block;z-index:0}.mk:before{content:"";position:absolute;inset:.06em -.09em .0em;border-radius:22px;background:#1f6bff;z-index:-1;transform:scaleX(var(--k,0));transform-origin:0 50%}
 .tv{position:absolute;left:150px;top:300px;width:900px;color:#fafafa}.tv h2{font:500 196px/.98 "Funnel Sans";letter-spacing:-.055em}.tv p{font:500 46px/1.3 Inter;letter-spacing:-.03em;color:#cbd7f3;margin-top:44px}.tv p b{font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
 #vc{position:absolute;left:0;top:0;border-radius:44px;background:#fff;color:#1d2733;box-shadow:0 80px 140px -36px rgba(0,0,0,.65);overflow:hidden}#vc .l{position:absolute;inset:0}
@@ -88,7 +88,7 @@
   </div>
   <div class="cena" id="s4"><div id="az"></div><div class="abs" id="v4" style="inset:0"><h1 class="az-t" id="h4">Integração GS1</h1><p class="az-t" id="p4">Os dados do fabricante, direto no seu cadastro.</p></div></div>
   <div class="cena" id="s5" style="perspective:2400px"><div class="jan" id="jan"></div><div class="jan" id="jan2"></div><div id="to"></div><div id="veu5"></div><div class="cmp" id="cmp"></div><div class="cmp" id="cmp2"></div><div id="av"><b>Dados tributários: recomendamos um contador ou o iMendes.</b><span>Dados informados pelo fabricante à GS1. A Azure não altera e não se responsabiliza pelo conteúdo.</span></div></div>
-  <div class="cena" id="s8"><div class="meio g" id="q8">E o que a GS1 gera<br>de <span class="mk">valor</span> pra você,<br>lojista?</div>
+  <div class="cena" id="s8"><div class="meio g" id="q8">E o que a GS1 gera<br>de <span class="mk">valor</span> pra você?</div>
     <div id="vals"><div class="tv" id="t1"><h2>Mais<br>tempo.</h2><p><b id="cn">0</b> campos preenchidos de uma vez.</p></div><div class="tv" id="t2"><h2>Mais<br>detalhes.</h2><p>Nome, marca, foto e peso.</p></div><div class="tv" id="t3"><h2>Menos<br>erro.</h2><p>Peso e medidas vêm<br>direto de quem fabrica.</p></div>
     <div id="vc"><div class="l" id="l1"></div><div class="l" id="l2"><h3>Produto Exemplo<br>caixa 500 g</h3><div class="fx2" style="top:640px">Marca<b>Marca Exemplo</b></div><div class="fx2" style="top:724px">Peso bruto<b>0,55 kg</b></div></div>
       <div class="l" id="l3"><div class="n">Produto Exemplo<b>Peso bruto</b></div><div id="nc3"><span class="w"><span class="u"><span id="ua">5,50</span><span id="ub">0,55</span></span><i id="trc"></i></span><span id="nd"></span></div><div class="tg" id="g1" style="background:#fff3da;color:#7a5200">Digitado à mão</div><div class="tg" id="g2" style="background:#e4edff;color:#1450d6"></div></div>
@@ -100,7 +100,7 @@
 <script>
 const COD='7891234567895', dig=[...COD].map(d=>`<span>${d}</span>`).join(''), CODN='7891234569035', T=29.62, FIM=96.2;
 /* a voz: cada fala no seu lugar da música */
-Object.entries({g01:1,g02:6.85,g03:9.9,g04:19.3,g05:27.5,g06:35.3,g07:41.5,g08:47.9,g08b:51.3,g08c:55.65,g10:61.75,g10a:66.05,g10b:70.6,g10c:75.4,g10d:80.15,g11:85.9}).forEach(([i,t])=>fala(i,t));
+Object.entries({g01:1,g02:6.85,g03:9.9,g04:19.3,g05:27.5,g06:35.3,g07:41.5,g08:47.9,g08b:51.3,g08c:55.65,n10:62.05,g10a:66.05,g10b:70.6,g10c:75.4,g10d:80.15,g11:85.9}).forEach(([i,t])=>fala(i,t));
 const Q=quando, pousa=(el,t,o={})=>tl.fromTo(el,{autoAlpha:0,y:o.y??60,scale:o.s??.94},{autoAlpha:1,y:0,scale:1,duration:o.d??.7,ease:o.e??'mola'},t);
 /* texto que entra junto com a voz: uma palavra de cada vez, no instante em que é dita */
 function dito(el,id,k=0,adianta=.08){const f=FALAS.find(f=>f.id===id); palavras(el).forEach((e,i)=>tl.fromTo(e,{autoAlpha:0,y:30,filter:'blur(9px)'},{autoAlpha:1,y:0,filter:'blur(0px)',duration:.55},f.t+f.p[Math.min(f.p.length-1,i+k)][1]-adianta))}
@@ -229,9 +229,9 @@ gsap.set('#fj2',{autoAlpha:0}); tl.fromTo('#fj2',{autoAlpha:0,scale:.7},{autoAlp
 [['#nd2','NOVO PRODUTO EXEMPLO 300ML'],['#nmar','MARCA EXEMPLO'],['#npc','0,34 Kg'],['#npv','0,30 Kg'],['#nncm','87654321'],['#ncest','7654321']].forEach(([i,x],k)=>{preenche(i,x,60+k*.08); som('tique',60+k*.08,.8)}); som('sucesso',60.45,.7);
 tl.to('#jan2',{scale:N2.scale*1.03,x:N2.x-26,y:N2.y-14,duration:1.5,ease:'none'},59.98).to('#jan2',{autoAlpha:0,y:N2.y+80,duration:.3,ease:'power2.in'},61.48);
 
-/* ---------- 1:02 O que a GS1 gera de valor pra você, lojista? ---------- */
+/* ---------- 1:02 O que a GS1 gera de valor pra você? ---------- */
 gsap.set($('.malha',A.el),{autoAlpha:1}); $$('.malha i',A.el).forEach(i=>{gsap.set(i,{autoAlpha:0}); const x=+i.style.left.slice(0,-2), y=+i.style.top.slice(0,-2); if(x>200&&x<1720&&y>250&&y<830) i.style.display='none'}); // como no site, a malha nunca encosta no texto
-A.onda(61.7,.6); dito('#q8','g10'); tl.fromTo('.mk',{'--k':0},{'--k':1,duration:.45,ease:'azure'},Q('g10','valor')-.06); som('pop',Q('g10','valor'),.6);
+A.onda(61.7,.6); dito('#q8','n10'); tl.fromTo('.mk',{'--k':0},{'--k':1,duration:.45,ease:'azure'},Q('n10','valor')-.06); som('pop',Q('n10','valor'),.6);
 tl.to('#q8',{autoAlpha:0,y:-150,filter:'blur(12px)',duration:.2,ease:'power2.in'},65.39);
 /* um ganho a cada três compassos, na mesma ficha, que vai mudando */
 {const V=[65.6,70.4,75.2,80], CX=[{x:1030,y:190,width:740,height:700},{x:1030,y:112,width:740,height:856},{x:1030,y:270,width:740,height:510},{x:290,y:214,width:600,height:560}];

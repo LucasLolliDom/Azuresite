@@ -102,7 +102,7 @@ Uma mesma ficha muda a cada ganho: a luz do leitor preenche os campos, a foto cr
 
 > Integração GS1, no Azure Sistemas. O dado de quem fabrica, no cadastro da sua loja.
 
-A serra de materiais sobe outra vez, com o logo por trás. A luz do leitor atravessa a tela e toca o último bip.
+A serra de materiais sobe outra vez, com o logo por trás. A luz do leitor atravessa a tela e fecha o vídeo.
 
 - [Apple Support, What is two-factor authentication, em 0:44](https://www.youtube.com/watch?v=TI7cNT5aSbE&t=44s): Tudo converge para a marca no último compasso.
 
@@ -146,7 +146,7 @@ Materiais de construção entram na conferência do código de barras em 01/04/2
 | Voz da Fernanda | ElevenLabs, sotaque brasileiro | 1.909 créditos no total, já dentro do seu plano | R$ 0 a mais |
 | A virada em 3D | Blender, gratuito, feito aqui | materiais, luz e movimento | 0 |
 | Animação, telas, legenda e montagem | Código | sem custo por vídeo | 0 |
-| Música original | ElevenLabs, no seu plano | jazz, a que você escolheu, com os bips do leitor | R$ 0 a mais |
+| Música original | ElevenLabs, no seu plano | jazz, a que você escolheu | R$ 0 a mais |
 | Abertura | Animação, no lugar da cena filmada |  | 0 |
 
 ### Para onde foram os créditos até aqui

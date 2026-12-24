@@ -42,7 +42,7 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 1. `python3 tomada.py NN` (leitura corrida, cortada por frase: fica mais natural), depois `python3 palavras.py` (tempo de cada palavra).
    Música: **uma nova por vídeo**, no gosto da casa (jazz e swing quentes, com piano, contrabaixo, sax tenor, trombone; banda de verdade). **Nunca violino, flauta ou clarinete na frente**: melodia aguda atrás da voz já foi recusada. Em `musica.py`, parta da receita H, mude instrumentos, tom e melodia, e rode `python3 musica.py LETRA build/musica/LETRA`. Depois `python3 trilha.py LETRA nome VIRADA FIM` corta no compasso para a banda entrar na virada e o último acorde cair quando o nome chega ao centro. `python3 instrumentos.py trilha/nome.mp3` confirma que não entrou violino.
 2. Escreva a linha do tempo no fim do HTML, dentro do `document.fonts.load(…)` como no 08, e termine com `pronto(duração,{fotos:{c1:4.9,…}})`: são os instantes que viram imagem no plano. Marque tudo por `quando(fala, palavra)`, nunca por número solto.
-3. `node render.mjs NN-ID --folha 1,5,9 --col 3` para conferir. Depois `node render.mjs NN-ID` em segundo plano e `python3 som.py NN-ID`.
+3. `node render.mjs NN-ID --folha 1,5,9 --col 3` para conferir. Depois `node render.mjs NN-ID` em segundo plano, `python3 som.py NN-ID`, que confere o som sozinho e não fecha o mp4 se acusar efeito.
 4. Mudança pequena: `python3 remenda.py NN-ID DE ATE` refaz só o trecho; depois `som.py`.
 5. `node plano.mjs ID` de novo: troca os tempos previstos pelos reais.
 6. Mande o vídeo e pare. YouTube e e-mail só com pedido.
@@ -67,7 +67,7 @@ Roteiro: abre com a dúvida do lojista, vira para o Azure, mostra a tela respond
 
 - Higgsfield: zero crédito, a não ser que peçam. Voz da Fernanda na ElevenLabs.
 - Produto neutro: use `tresd/produtos/g-*.webp` e "Produto Exemplo". Nada de tinta, cimento ou outro ramo, e nada de chamar quem assiste de "lojista": diga "você".
-- Som: só voz e música. **Nenhum efeito sonoro** (whoosh, pop, clique, bip): `pronto(…,{efeitos:false})`.
+- Som: só voz e música. **Nenhum efeito sonoro, nunca** (whoosh, pop, clique, tecla, bip, sininho): nem no vídeo, nem dentro da música, nem em prévia ou amostra. Já foi pedido mais de três vezes. O `som.py` não tem mais esses sons: só junta voz e música. O que pode escapar vem de dentro da música, então confira cada trilha e amostra com `python3 instrumentos.py ARQUIVO`. Ele pega bip e sininho, mas não garante tecla, clique e whoosh baixos.
 - Voz bem acima da música. Nada de trilha "techzinha".
 - Serve para qualquer loja: nada que puxe para um ramo. Clientes, valores e bancos sempre de exemplo.
 - Nada de fundo azul atrás do sistema ou do texto: só branco ou o próprio sistema.
