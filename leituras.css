@@ -65,3 +65,31 @@
 .post-go{display:inline-block;margin-top:12px;font-size:14px;line-height:18px;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){.post:hover img,.post:hover .post-cover::before{transform:scale(1.04)}}
 @media (max-width:880px){.post h2{font-size:23px;line-height:28px}}
+
+/* Capa da lata: cada item ganha a sua etiqueta, e a soma aparece embaixo. */
+.cover-paint{background:#dc5340}
+.cover-paint::before{background:linear-gradient(20deg,rgba(92,18,8,.42),transparent 38%),url(blog/tinta.webp) center/cover}
+.cover-paint b,.cover-paint>i{position:absolute;white-space:nowrap}
+.cover-paint b{color:#fff;font:300 5.600cqw/1 var(--display);letter-spacing:-.05em}
+.paint-can{left:22.600cqw;top:36.400cqw;transform:translate(-50%,-50%)}
+.cover-paint .paint-all{left:5.500cqw;bottom:5.500cqw;font-size:12.500cqw}
+.cover-paint>i{left:calc(var(--x)*1cqw);top:calc(var(--y)*1cqw);transform:translate(-50%,-50%);padding:.9cqw 1.700cqw;border-radius:9cqw;background:#fff;color:#171719;font:500 1.900cqw/1.2 var(--text);letter-spacing:-.02em;box-shadow:0 .8cqw 2cqw rgba(80,12,4,.3);transition:translate .7s cubic-bezier(.16,1,.3,1)}
+/* Capa do quadro: o nome de cada ajuste impresso no próprio disjuntor. */
+.cover-panel{background:#1f4434}
+.cover-panel::before{background:linear-gradient(transparent 60%,rgba(3,18,11,.62)),var(--photo) center/cover}
+.cover-panel>svg{position:absolute;left:5.900cqw;top:6cqw;width:20cqw;fill:#fff}
+.cover-panel>i{position:absolute;top:49.800cqw;width:13cqw;color:#1d2023;font:500 1.850cqw/1.3 var(--text);letter-spacing:-.03em;text-align:center;transform:translateX(-50%)}
+.cover-panel>i:nth-of-type(1){left:29.300cqw}
+.cover-panel>i:nth-of-type(2){left:43.100cqw}
+.cover-panel>i:nth-of-type(3){left:56.800cqw}
+.cover-panel>i:nth-of-type(4){left:70.600cqw}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .post:hover .cover-paint>i{translate:0 -1.400cqw}
+  .cover-paint>i:nth-of-type(2){transition-delay:.04s}
+  .cover-paint>i:nth-of-type(3){transition-delay:.08s}
+  .cover-paint>i:nth-of-type(4){transition-delay:.12s}
+  .cover-paint>i:nth-of-type(5){transition-delay:.16s}
+  .cover-paint>i:nth-of-type(6){transition-delay:.2s}
+  .cover-paint>i:nth-of-type(7){transition-delay:.24s}
+  .post:hover .cover-panel::before{transform:none}
+}

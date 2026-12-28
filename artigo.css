@@ -57,6 +57,50 @@
 .stock-months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:16px 0 10px}
 .stock-months i{height:22px;border-radius:3px;background:#1b56cf}
 
+/* Fala do convidado, com o minuto do vídeo */
+.say{margin:44px 0}
+.say p{font:300 30px/37px var(--display);letter-spacing:-.04em;color:#171719;text-wrap:balance}
+.say footer{margin-top:14px;font-size:14px;line-height:20px;letter-spacing:-.01em;color:#66666a}
+.say a{margin-left:8px;color:#171719;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* As duas notas do balcão */
+.slips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px;padding:36px;border-radius:8px;background:#dd5642}
+.slip{--bite:9px;padding:22px 20px 30px;background:#fffdf9;color:#171719;font:400 14px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:-.02em;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--bite)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--bite)) 100%}
+.slip h3{padding-bottom:10px;border-bottom:1px dashed #bdb8ae;font:inherit}
+.story-text .slip ul{padding:10px 0;list-style:none}
+.slip p{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-top:12px;border-top:1px dashed #bdb8ae}
+.slip b{font:300 32px/1 var(--display);letter-spacing:-.05em;white-space:nowrap}
+
+/* O quadro de disjuntores */
+.board{padding:28px;border-radius:8px;background:#1f4434;color:#fff}
+.board-now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:20px}
+.board-now p{font-size:15px;line-height:21px;color:rgba(255,255,255,.78)}
+.board output{display:block;margin-top:4px;color:#fff;font:300 40px/1.1 var(--display);letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.board [data-result]{color:#ffd45c}
+.board-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px 0 24px}
+.breaker{position:relative;display:block;cursor:pointer;font-size:13px;line-height:18px}
+.breaker input{position:absolute;inset:0;z-index:1;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.breaker-case{display:block;aspect-ratio:302/464;margin-bottom:14px;border-radius:5px;background:url(blog/disjuntor.webp) 0 0/200% 100%;box-shadow:0 14px 22px rgba(3,18,11,.42);transition:transform .16s}
+.breaker :checked+.breaker-case{background-position:100% 0}
+.breaker :active+.breaker-case{transform:scale(.98)}
+.breaker :focus-visible+.breaker-case{outline:2px solid #ffd45c;outline-offset:4px}
+.story-text .breaker b{display:block;font-size:15px;line-height:20px;color:#fff}
+.breaker small{display:block;margin-top:3px;font-size:13px;line-height:17px;color:rgba(255,255,255,.78)}
+.board-end{padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:15px;line-height:21px;color:#fff}
+
+/* Antes e depois */
+.deal{width:100%;border-collapse:collapse;font-size:15px;line-height:21px;font-variant-numeric:tabular-nums}
+.deal :is(th,td){padding:11px 0;border-bottom:1px solid #e2e2e4;font-weight:400;text-align:right;vertical-align:baseline}
+.deal :is(th,td):first-child{text-align:left}
+.deal td,.deal thead th{padding-left:16px}
+.deal thead th{font-size:14px;color:#66666a}
+.deal .is-sum :is(th,td){font-weight:600;color:#171719}
+.deal .is-end td{white-space:nowrap}
+.deal .is-end td:last-child{color:#1c6b45}
+.gain-row+.gain-row{margin-top:20px}
+.gain .stock-credit b{color:#c0402c}
+.gain input{accent-color:#dd5642}
+
 /* Pedidos prontos e o vídeo */
 .asks{margin:26px 0 34px;padding:0;list-style:none}
 .asks li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 24px;padding:20px 0;border-top:1px solid #e2e2e4}
@@ -104,6 +148,20 @@
   .year-bar i{padding:3px 0;font-size:min(11px,3vw);line-height:14px}
   .years b{font-size:min(15px,3.900vw)}
   .stock{padding:20px 16px}
+  .say{margin:36px 0}
+  .say p{font-size:25px;line-height:31px}
+  .say a{display:block;width:max-content;margin:4px 0 0}
+  .slips{gap:10px;padding:18px 12px}
+  .slip{padding:16px 12px 26px;font-size:12px}
+  .slip p{display:block}
+  .slip b{display:block;font-size:28px}
+  .board{padding:20px 16px}
+  .board output{font-size:min(30px,7.600vw)}
+  .board-row{gap:8px;margin-top:24px}
+  .story-text .breaker b{font-size:12px;line-height:16px;letter-spacing:-.03em}
+  .breaker small{font-size:11px;line-height:15px}
+  .deal{font-size:14px;line-height:19px}
+  .deal td,.deal thead th{padding-left:10px}
   .asks li{grid-template-columns:minmax(0,1fr)}
   .asks button{justify-self:start;margin-top:8px}
   .more ul{grid-template-columns:minmax(0,1fr)}
