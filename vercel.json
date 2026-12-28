@@ -12,9 +12,19 @@
   ],
   "redirects": [
     {
-      "source": "/torq",
-      "destination": "/torq/",
-      "permanent": true
+      "source": "/torq(.*)",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/integracoes.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/construhub-(.*).html",
+      "destination": "/construhub.html",
+      "permanent": false
     }
   ]
 }

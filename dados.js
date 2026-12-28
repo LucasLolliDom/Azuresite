@@ -78,7 +78,7 @@
     });
     $('panel-region').textContent = r.name;
     $('panel-home').hidden = !isHome;
-    $('panel-sample').textContent = `${r.dev ? `${r.n} lojas` : 'Menos de 5 lojas'} na amostra · ${products[product]}`;
+    $('panel-sample').textContent = products[product];
     const thin = !r.dev;
     $('panel-body').hidden = thin;
     $('panel-thin').hidden = !thin;
